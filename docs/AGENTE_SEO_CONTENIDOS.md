@@ -105,11 +105,10 @@ funda dental precio
 funda-dental-precio, endodoncia-que-es-precio, invisalign-precio, flemon-dental,
 carillas-dentales-precio, implantes-dentales-precio, implantes-dentales-sin-tornillos,
 periodontitis-piorrea-tratamiento, diastema-separacion-dientes, empaste-dental-precio,
-encias-retraidas-tratamiento, blanqueamiento-dental-precio (20/11), alveolitis-seca (23/11), sonrisa-gingival (25/11), mordida-cruzada (27/11), limpieza-dental-precio (30/11), composite-dental (02/12),
+encias-retraidas-tratamiento, blanqueamiento-dental-precio (20/11), alveolitis-seca (23/11), sonrisa-gingival (25/11), mordida-cruzada (27/11), limpieza-dental-precio (30/11), composite-dental (02/12), mal-aliento-causas (04/12), dientes-amarillos-causas (07/12),
 además de los 9 canónicos antiguos.
 
-**Prioridad alta (investigación de competencia, 12/11/2026):** mal-aliento-causas (1.600) ·
-dientes-amarillos-causas (1.300) · puente-dental-precio (2.900; ojo, roza el de prótesis) ·
+**Prioridad alta (investigación de competencia, 12/11/2026):** puente-dental-precio (2.900; ojo, roza el de prótesis) ·
 ferula-de-descarga-precio (880; ojo, roza el de bruxismo).
 
 **Competencia:** las clínicas locales (Puigdemasa, Dental Pla, Dr. Gallegos, Baldrich) casi no
