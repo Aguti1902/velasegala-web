@@ -23,7 +23,7 @@ export const metadata: Metadata = {
   alternates: {
     canonical: '/tratamientos',
   },
-  title: "Tratamientos Dentales en Viladecans | Clínica Vela-Segalà",
+  title: { absolute: "Tratamientos Dentales en Viladecans | Clínica Vela-Segalà" },
   description:
     "Todos los tratamientos dentales en Viladecans. Implantes dentales, ortodoncia invisible, estética dental, blanqueamiento, periodoncia, endodoncia y más.",
   keywords: [

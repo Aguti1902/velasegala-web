@@ -123,7 +123,7 @@ export function Footer() {
               </li>
               <li>
                 <Link
-                  href="/politica-privacidad"
+                  href="/aviso-legal#politica-privacidad"
                   className="text-sm hover:text-white transition-colors"
                 >
                   Política de Privacidad

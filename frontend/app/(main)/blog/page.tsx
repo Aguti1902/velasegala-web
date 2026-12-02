@@ -7,7 +7,7 @@ import { API_URL } from "@/lib/config";
 export const revalidate = 300;
 
 export const metadata: Metadata = {
-  title: "Blog de Salud Dental en Viladecans | Consejos de tu Dentista",
+  title: { absolute: "Blog de Salud Dental en Viladecans | Consejos de tu Dentista" },
   description:
     "Consejos de salud bucodental, guías de tratamientos y respuestas a tus dudas dentales escritas por el equipo de la Clínica Dental Vela-Segalà en Viladecans.",
   alternates: { canonical: "/blog" },

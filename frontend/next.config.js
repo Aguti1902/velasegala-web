@@ -18,8 +18,12 @@ const nextConfig = {
     NEXT_PUBLIC_API_URL: process.env.NEXT_PUBLIC_API_URL,
   },
   async redirects() {
+    // La política de privacidad vive dentro del aviso legal
+    const legal = [
+      { source: '/politica-privacidad', destination: '/aviso-legal#politica-privacidad', permanent: true },
+    ];
     // 301 de artículos duplicados -> url canónica (ver blog-redirects.js)
-    return BLOG_REDIRECTS.flatMap(([from, to]) => {
+    return legal.concat(BLOG_REDIRECTS.flatMap(([from, to]) => {
       const encoded = encodeURI(from);
       const sources = encoded === from ? [from] : [from, encoded];
       return sources.map((src) => ({
@@ -27,7 +31,7 @@ const nextConfig = {
         destination: to,
         permanent: true,
       }));
-    });
+    }));
   },
   async rewrites() {
     // Solo añadir rewrites si la API URL está definida
