@@ -189,7 +189,7 @@ export default function AvisoLegalPage() {
         {/* ─────────────────────────────────────
             POLÍTICA DE PRIVACIDAD
         ───────────────────────────────────── */}
-        <section className="mb-14">
+        <section id="politica-privacidad" className="mb-14 scroll-mt-32">
           <h2 className="text-2xl font-bold text-black mb-6 pb-3 border-b border-gray-200">
             POLÍTICA DE PRIVACIDAD
           </h2>
