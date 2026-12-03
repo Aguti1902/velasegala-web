@@ -105,14 +105,14 @@ funda dental precio
 funda-dental-precio, endodoncia-que-es-precio, invisalign-precio, flemon-dental,
 carillas-dentales-precio, implantes-dentales-precio, implantes-dentales-sin-tornillos,
 periodontitis-piorrea-tratamiento, diastema-separacion-dientes, empaste-dental-precio,
-encias-retraidas-tratamiento, blanqueamiento-dental-precio (20/11), alveolitis-seca (23/11), sonrisa-gingival (25/11), mordida-cruzada (27/11), limpieza-dental-precio (30/11), composite-dental (02/12), mal-aliento-causas (04/12), dientes-amarillos-causas (07/12),
+encias-retraidas-tratamiento, blanqueamiento-dental-precio (20/11), alveolitis-seca (23/11), sonrisa-gingival (25/11), mordida-cruzada (27/11), limpieza-dental-precio (30/11), composite-dental (02/12), mal-aliento-causas (04/12), dientes-amarillos-causas (07/12), lengua-geografica (09/12),
 además de los 9 canónicos antiguos.
 
 **Prioridad alta (investigación de competencia, 12/11/2026):** puente-dental-precio (2.900; ojo, roza el de prótesis) ·
 ferula-de-descarga-precio (880; ojo, roza el de bruxismo).
 
 **Nuevos temas (auditoría 02/12/2026, gap frente a Abaden, Puigdemasa y Baldrich):**
-lengua-geografica (12.100) · mucocele (9.900) · tonsilolitos (9.900; enlazar con mal aliento) ·
+mucocele (9.900) · tonsilolitos (9.900; enlazar con mal aliento) ·
 colutorios-tipos-cual-usar (6.600) · cuantos-dientes-tenemos (6.600; enlazar con odontopediatría) ·
 hongos-en-la-boca (5.400; candidiasis oral) · boca-seca-xerostomia (4.400; "componentes de la saliva") ·
 aftas-bucales (investigar) · cuando-se-caen-los-dientes-de-leche (investigar) · sensibilidad-dental (investigar).
