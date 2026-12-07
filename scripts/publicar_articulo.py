@@ -49,6 +49,7 @@ def calentar(url, veces=2):
 
 def main():
     art = json.load(open(sys.argv[1]))
+    art.pop("imagePrompt", None)  # la API rechaza campos que no conoce
     for k in ("title", "slug", "content", "excerpt", "metaTitle", "metaDescription", "publishAt"):
         assert art.get(k), f"Falta el campo {k}"
     assert len(art["metaTitle"]) <= 60, "metaTitle > 60 caracteres"
