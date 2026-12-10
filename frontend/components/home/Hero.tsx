@@ -1,12 +1,12 @@
 import Link from "next/link";
-import { CLINIC_INFO } from "@/lib/constants";
 import { Calendar, Award, Shield } from "lucide-react";
 import { HeroVideo } from "@/components/home/HeroVideo";
 import { CountUp } from "@/components/ui/CountUp";
 import { ScrollProgressVar } from "@/components/ui/ScrollProgressVar";
 
 export function Hero() {
-  const years = new Date().getFullYear() - parseInt(CLINIC_INFO.founded);
+  // La clínica comunica "más de 25 años" en toda la web (antes salía 16 por un cálculo automático)
+  const years = 25;
 
   const stats = [
     { icon: <Calendar className="w-6 h-6" />, value: <CountUp end={years} suffix="+" />, label: "Años de Experiencia" },
