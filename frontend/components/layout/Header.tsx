@@ -64,14 +64,18 @@ export function Header() {
 
   return (
     <header
-      className={`fixed lg:sticky top-0 z-[60] w-full text-white transition-all duration-500 ${
+      className={`fixed top-0 z-[60] w-full text-white transition-all duration-500 ${
         scrolled || mobileMenuOpen
           ? "bg-neutral-950/90 backdrop-blur-xl shadow-[0_10px_40px_-10px_rgba(0,0,0,0.6)]"
           : "bg-neutral-950"
       }`}
     >
       {/* Barra superior con datos de contacto */}
-      <div className="border-b border-white/10">
+      <div
+        className={`overflow-hidden border-b border-white/10 transition-all duration-500 ease-out ${
+          scrolled ? "max-h-0 opacity-0 border-transparent" : "max-h-9 opacity-100"
+        }`}
+      >
         <div className="container-custom">
           <div className="flex h-9 items-center justify-between text-xs text-white/60">
             <div className="hidden items-center gap-6 md:flex">
@@ -219,7 +223,11 @@ export function Header() {
 
       {/* Menú móvil a pantalla completa */}
       {mobileMenuOpen && (
-        <div className="lg:hidden absolute inset-x-0 top-full h-[calc(100dvh-120px)] overflow-y-auto bg-neutral-950">
+        <div
+          className={`lg:hidden absolute inset-x-0 top-full overflow-y-auto bg-neutral-950 ${
+            scrolled ? "h-[calc(100dvh-84px)]" : "h-[calc(100dvh-120px)]"
+          }`}
+        >
           <div className="container-custom flex min-h-full flex-col pt-4 pb-10">
             <div className="flex-1">
               {MAIN_NAV.map((item, i) =>

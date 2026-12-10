@@ -15,7 +15,7 @@ export default function MainLayout({
     <>
       <Header />
       <AutoReveal />
-      <main className="min-h-screen pt-[120px] lg:pt-0">{children}</main>
+      <main className="min-h-screen pt-[120px]">{children}</main>
       <PagePhotoStrip>
         <PhotoStrip className="bg-[#f5f2ec]" />
       </PagePhotoStrip>

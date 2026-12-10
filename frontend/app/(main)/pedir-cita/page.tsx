@@ -3,7 +3,8 @@ import Image from "next/image";
 import { Breadcrumbs } from "@/components/layout/Breadcrumbs";
 import { MultiStepContactForm } from "@/components/forms/MultiStepContactForm";
 import { CLINIC_INFO } from "@/lib/constants";
-import { Calendar, Clock, CheckCircle, Phone, Award } from "lucide-react";
+import { Clock, CheckCircle, Phone, MapPin, ArrowUpRight } from "lucide-react";
+import { Reveal } from "@/components/ui/Reveal";
 
 export const metadata: Metadata = {
   alternates: {
@@ -28,268 +29,232 @@ export const metadata: Metadata = {
 };
 
 export default function PedirCitaPage() {
+  const benefits = [
+    { title: "Revisión Completa", text: "Examen exhaustivo de tu salud bucodental" },
+    { title: "Diagnóstico Digital", text: "Tecnología 3D para un diagnóstico preciso" },
+    { title: "Plan Personalizado", text: "Tratamiento adaptado a tus necesidades" },
+    { title: "Sin Compromiso", text: "Decide con toda la información" },
+  ];
+  const steps = [
+    { title: "Revisamos tu solicitud", text: "En menos de 2 horas laborables" },
+    { title: "Te llamamos", text: "Para confirmar fecha y hora" },
+    { title: "¡Listo!", text: "Tu cita está confirmada" },
+  ];
+  const includes = [
+    "Revisión completa bucodental",
+    "Diagnóstico con tecnología 3D",
+    "Plan de tratamiento personalizado",
+    "Presupuesto sin compromiso",
+  ];
+
   return (
     <>
-      {/* Hero */}
-      <section className="section-padding page-hero">
-        <div className="container-custom">
-          <Breadcrumbs
-            items={[
-              { name: "Pedir Cita", href: "/pedir-cita" },
-            ]}
-            centered={true}
-          />
+      {/* Cabecera + formulario */}
+      <section className="relative overflow-hidden bg-neutral-950 text-white">
+        <Image
+          src="/images/fotos-2023/0Q1A7761.jpg"
+          alt=""
+          fill
+          sizes="100vw"
+          quality={60}
+          className="object-cover opacity-25"
+          aria-hidden="true"
+          priority
+        />
+        <div className="absolute inset-0 bg-gradient-to-r from-black via-black/85 to-black/60" aria-hidden="true" />
 
-          <div className="mt-8 text-center max-w-4xl mx-auto">
-            <h1 className="text-4xl md:text-6xl font-bold text-black mb-6">
-              Pide tu Cita
-            </h1>
-            <p className="text-xl text-slate-700 leading-relaxed">
-              Agenda tu visita en nuestra <strong>clínica dental en Viladecans</strong>. 
-              Diagnóstico completo, plan de tratamiento personalizado y sin compromiso.
-            </p>
-          </div>
-        </div>
-      </section>
+        <div className="container-custom relative py-12 md:py-20">
+          <div className="grid lg:grid-cols-[1fr_minmax(0,560px)] gap-x-14 gap-y-10 items-start">
+            {/* Presentación */}
+            <div className="page-hero !bg-none !bg-transparent !overflow-visible lg:col-start-1 lg:row-start-1">
+              <Breadcrumbs items={[{ name: "Pedir Cita", href: "/pedir-cita" }]} />
 
-      {/* Beneficios de la Primera Visita */}
-      <section className="section-padding bg-white">
-        <div className="container-custom">
-          <div className="max-w-6xl mx-auto">
-            <h2 className="text-3xl md:text-4xl font-bold text-black mb-12 text-center">
-              ¿Qué Incluye tu Visita?
-            </h2>
-
-            <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6 mb-12">
-              {/* Beneficio 1 */}
-              <div className="bg-gradient-to-br from-gray-50 to-white rounded-2xl p-6 shadow-lg border border-gray-100 hover:shadow-xl transition-all">
-                <div className="w-14 h-14 bg-black rounded-xl flex items-center justify-center mb-4">
-                  <CheckCircle className="w-8 h-8 text-white" />
-                </div>
-                <h3 className="text-lg font-bold text-black mb-2">
-                  Revisión Completa
-                </h3>
-                <p className="text-sm text-slate-600">
-                  Examen exhaustivo de tu salud bucodental
-                </p>
-              </div>
-
-              {/* Beneficio 2 */}
-              <div className="bg-gradient-to-br from-gray-50 to-white rounded-2xl p-6 shadow-lg border border-gray-100 hover:shadow-xl transition-all">
-                <div className="w-14 h-14 bg-black rounded-xl flex items-center justify-center mb-4">
-                  <CheckCircle className="w-8 h-8 text-white" />
-                </div>
-                <h3 className="text-lg font-bold text-black mb-2">
-                  Diagnóstico Digital
-                </h3>
-                <p className="text-sm text-slate-600">
-                  Tecnología 3D para un diagnóstico preciso
-                </p>
-              </div>
-
-              {/* Beneficio 3 */}
-              <div className="bg-gradient-to-br from-gray-50 to-white rounded-2xl p-6 shadow-lg border border-gray-100 hover:shadow-xl transition-all">
-                <div className="w-14 h-14 bg-black rounded-xl flex items-center justify-center mb-4">
-                  <CheckCircle className="w-8 h-8 text-white" />
-                </div>
-                <h3 className="text-lg font-bold text-black mb-2">
-                  Plan Personalizado
-                </h3>
-                <p className="text-sm text-slate-600">
-                  Tratamiento adaptado a tus necesidades
-                </p>
-              </div>
-
-              {/* Beneficio 4 */}
-              <div className="bg-gradient-to-br from-gray-50 to-white rounded-2xl p-6 shadow-lg border border-gray-100 hover:shadow-xl transition-all">
-                <div className="w-14 h-14 bg-black rounded-xl flex items-center justify-center mb-4">
-                  <CheckCircle className="w-8 h-8 text-white" />
-                </div>
-                <h3 className="text-lg font-bold text-black mb-2">
-                  Sin Compromiso
-                </h3>
-                <p className="text-sm text-slate-600">
-                  Decide con toda la información
-                </p>
-              </div>
+              <h1 className="mt-8 text-5xl md:text-6xl lg:text-7xl font-bold text-black mb-6 leading-[1.02]">
+                Pide tu Cita
+              </h1>
+              <p className="text-xl text-slate-700 leading-relaxed max-w-xl">
+                Agenda tu visita en nuestra <strong>clínica dental en Viladecans</strong>.
+                Diagnóstico completo, plan de tratamiento personalizado y sin compromiso.
+              </p>
             </div>
-          </div>
-        </div>
-      </section>
 
-      {/* Formulario y Métodos de Contacto */}
-      <section className="section-padding bg-gray-50">
-        <div className="container-custom">
-          <div className="grid lg:grid-cols-[1fr_400px] gap-12 max-w-6xl mx-auto items-start">
             {/* Formulario */}
-            <div className="flex flex-col h-full">
-              <div className="mb-8">
-                <h2 className="text-3xl md:text-4xl font-bold text-black mb-4">
+            <div className="lg:col-start-2 lg:row-start-1 lg:row-span-2 lg:sticky lg:top-[110px]">
+              <div className="bg-white text-neutral-900 rounded-[2rem] shadow-[0_40px_100px_-30px_rgba(0,0,0,0.9)] p-6 md:p-9">
+                <h2 className="text-2xl md:text-3xl font-bold text-black mb-2">
                   Reserva tu Cita Online
                 </h2>
-                <p className="text-lg text-slate-600">
+                <p className="text-slate-600 mb-7">
                   Rellena el formulario y nos pondremos en contacto contigo en menos de 24 horas para confirmar tu cita.
                 </p>
-              </div>
-
-              <div className="bg-white rounded-3xl shadow-xl p-8 flex-1">
                 <MultiStepContactForm />
               </div>
             </div>
 
-            {/* Sidebar - Información y Contacto */}
-            <aside>
-              <div className="sticky top-32 space-y-4">
-                {/* Llamar Ahora */}
-                <div className="bg-gradient-to-br from-black to-gray-900 rounded-2xl p-5 shadow-xl text-white">
-                  <Phone className="w-8 h-8 mb-3" />
-                  <h3 className="text-lg font-bold mb-2">
-                    ¿Prefieres Llamar?
-                  </h3>
-                  <p className="text-gray-200 text-xs mb-3">
-                    Llámanos y te atenderemos enseguida
-                  </p>
+            {/* Qué incluye + llamar */}
+            <div className="page-hero !bg-none !bg-transparent !overflow-visible lg:col-start-1 lg:row-start-2">
+              <h2 className="text-2xl md:text-3xl font-bold text-black mb-6">
+                ¿Qué Incluye tu Visita?
+              </h2>
+              <div className="grid sm:grid-cols-2 gap-3 mb-8">
+                {benefits.map((b, i) => (
+                  <div key={b.title} className="rounded-2xl p-5">
+                    <div className="flex items-center gap-3 mb-2">
+                      <span className="text-xs font-semibold tabular-nums text-white/40">
+                        {String(i + 1).padStart(2, "0")}
+                      </span>
+                      <h3 className="text-base font-bold text-black">{b.title}</h3>
+                    </div>
+                    <p className="text-sm text-slate-600">{b.text}</p>
+                  </div>
+                ))}
+              </div>
+
+              {/* Llamar */}
+              <div className="rounded-2xl p-6">
+                <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-5">
+                  <div>
+                    <h3 className="text-lg font-bold text-black mb-1 flex items-center gap-2">
+                      <Phone className="w-5 h-5" />
+                      ¿Prefieres Llamar?
+                    </h3>
+                    <p className="text-sm text-slate-600">Llámanos y te atenderemos enseguida</p>
+                  </div>
                   <a
                     href={`tel:${CLINIC_INFO.phone}`}
-                    className="block bg-white text-black text-center px-5 py-3 rounded-xl font-bold hover:shadow-2xl hover:scale-105 transition-all text-base mb-3"
+                    className="inline-flex items-center justify-center gap-2 bg-white px-7 py-3 rounded-full font-bold text-lg hover:-translate-y-0.5 hover:shadow-2xl transition-all duration-300"
+                    style={{ color: "#0a0a0a" }}
                   >
                     {CLINIC_INFO.phoneDisplay}
                   </a>
-
-                  {/* Horario */}
-                  <div className="pt-3 border-t border-gray-700">
-                    <div className="flex items-center gap-2 mb-2">
-                      <Clock className="w-4 h-4" />
-                      <span className="font-bold text-xs">Horario de Atención</span>
-                    </div>
-                    <div className="space-y-1 text-xs text-gray-300">
-                      <p><span className="font-medium">Lunes a Jueves:</span><br />9:00 - 14:00 y 15:00 - 20:00</p>
-                      <p><span className="font-medium">Viernes:</span><br />9:00 - 15:00</p>
-                    </div>
+                </div>
+                <div className="mt-5 pt-5 border-t">
+                  <div className="flex items-center gap-2 mb-2">
+                    <Clock className="w-4 h-4" />
+                    <span className="font-bold text-sm text-black">Horario de Atención</span>
+                  </div>
+                  <div className="grid sm:grid-cols-2 gap-2 text-sm text-slate-600">
+                    <p><span className="font-medium text-black">Lunes a Jueves:</span><br />9:00 - 14:00 y 15:00 - 20:00</p>
+                    <p><span className="font-medium text-black">Viernes:</span><br />9:00 - 15:00</p>
                   </div>
                 </div>
-
-                {/* Qué Esperar */}
-                <div className="bg-gradient-to-br from-neutral-50 to-white rounded-2xl p-5 shadow-lg border border-neutral-100">
-                  <h3 className="text-base font-bold text-black mb-3">
-                    ¿Qué Ocurre Después?
-                  </h3>
-                  <div className="space-y-3">
-                    <div className="flex gap-2">
-                      <div className="flex-shrink-0 w-7 h-7 bg-neutral-900 text-white rounded-full flex items-center justify-center font-bold text-xs">
-                        1
-                      </div>
-                      <div>
-                        <p className="text-xs font-semibold text-black">Revisamos tu solicitud</p>
-                        <p className="text-xs text-slate-600">En menos de 2 horas laborables</p>
-                      </div>
-                    </div>
-                    <div className="flex gap-2">
-                      <div className="flex-shrink-0 w-7 h-7 bg-neutral-900 text-white rounded-full flex items-center justify-center font-bold text-xs">
-                        2
-                      </div>
-                      <div>
-                        <p className="text-xs font-semibold text-black">Te llamamos</p>
-                        <p className="text-xs text-slate-600">Para confirmar fecha y hora</p>
-                      </div>
-                    </div>
-                    <div className="flex gap-2">
-                      <div className="flex-shrink-0 w-7 h-7 bg-neutral-900 text-white rounded-full flex items-center justify-center font-bold text-xs">
-                        3
-                      </div>
-                      <div>
-                        <p className="text-xs font-semibold text-black">¡Listo!</p>
-                        <p className="text-xs text-slate-600">Tu cita está confirmada</p>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-
-                {/* Primera Visita Incluye */}
-                <div className="bg-gradient-to-br from-neutral-50 to-white rounded-2xl p-5 shadow-lg border border-neutral-100">
-                  <h3 className="text-base font-bold text-black mb-3">
-                    Primera Visita Incluye
-                  </h3>
-                  <div className="space-y-2.5">
-                    <div className="flex items-start gap-2">
-                      <CheckCircle className="w-4 h-4 text-neutral-900 flex-shrink-0 mt-0.5" />
-                      <p className="text-xs text-slate-700">Revisión completa bucodental</p>
-                    </div>
-                    <div className="flex items-start gap-2">
-                      <CheckCircle className="w-4 h-4 text-neutral-900 flex-shrink-0 mt-0.5" />
-                      <p className="text-xs text-slate-700">Diagnóstico con tecnología 3D</p>
-                    </div>
-                    <div className="flex items-start gap-2">
-                      <CheckCircle className="w-4 h-4 text-neutral-900 flex-shrink-0 mt-0.5" />
-                      <p className="text-xs text-slate-700">Plan de tratamiento personalizado</p>
-                    </div>
-                    <div className="flex items-start gap-2">
-                      <CheckCircle className="w-4 h-4 text-neutral-900 flex-shrink-0 mt-0.5" />
-                      <p className="text-xs text-slate-700">Presupuesto sin compromiso</p>
-                    </div>
-                  </div>
-                </div>
-
               </div>
-            </aside>
+            </div>
           </div>
         </div>
       </section>
 
-      {/* Imagen de las Instalaciones */}
+      {/* Qué ocurre después */}
+      <section className="section-padding bg-[#f5f2ec]">
+        <div className="container-custom">
+          <div className="grid lg:grid-cols-[1fr_380px] gap-12 lg:gap-16 max-w-6xl mx-auto">
+            <div>
+              <Reveal>
+                <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold text-black mb-10 leading-[1.1]">
+                  ¿Qué Ocurre Después?
+                </h2>
+              </Reveal>
+              <div className="border-t border-neutral-300">
+                {steps.map((step, i) => (
+                  <Reveal key={step.title} delay={i * 120}>
+                    <div className="group grid grid-cols-[auto_1fr] gap-6 md:gap-10 py-8 border-b border-neutral-300 transition-colors duration-500 hover:border-black">
+                      <span className="text-4xl md:text-6xl font-bold leading-none text-neutral-300 tabular-nums transition-colors duration-500 group-hover:text-black">
+                        {String(i + 1).padStart(2, "0")}
+                      </span>
+                      <div>
+                        <p className="text-xl md:text-2xl font-bold text-black mb-1">{step.title}</p>
+                        <p className="text-slate-600">{step.text}</p>
+                      </div>
+                    </div>
+                  </Reveal>
+                ))}
+              </div>
+            </div>
+
+            <Reveal delay={200}>
+              <div className="bg-neutral-950 text-white rounded-[2rem] p-8 lg:sticky lg:top-[120px]">
+                <h3 className="text-xl font-bold mb-5">Primera Visita Incluye</h3>
+                <div className="space-y-4">
+                  {includes.map((item) => (
+                    <div key={item} className="flex items-start gap-3">
+                      <CheckCircle className="w-5 h-5 flex-shrink-0 mt-0.5" />
+                      <p className="text-gray-200">{item}</p>
+                    </div>
+                  ))}
+                </div>
+              </div>
+            </Reveal>
+          </div>
+        </div>
+      </section>
+
+      {/* Dónde estamos */}
       <section className="section-padding bg-white">
         <div className="container-custom">
           <div className="max-w-6xl mx-auto">
-            <h2 className="text-3xl md:text-4xl font-bold text-black mb-8 text-center">
-              Te Esperamos en Viladecans
-            </h2>
-            <div className="relative aspect-[16/9] rounded-3xl overflow-hidden shadow-2xl">
-              <Image
-                src="/images/cabina-dentista-viladecans.jpg"
-                alt="Instalaciones Clínica Dental Vela-Segalà Viladecans"
-                fill
-                className="object-cover"
-                priority
-              />
-            </div>
-            <div className="mt-8 text-center">
-              <p className="text-lg text-slate-700 mb-6">
-                <strong>📍 {CLINIC_INFO.address.street}</strong><br />
-                {CLINIC_INFO.address.postalCode} {CLINIC_INFO.address.city}, {CLINIC_INFO.address.region}
-              </p>
-              <a
-                href="https://maps.app.goo.gl/UHo15sKZYEH34pe76"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex items-center gap-2 bg-black text-white px-8 py-4 rounded-xl font-bold hover:shadow-2xl hover:scale-105 transition-all"
-              >
-                Ver en Google Maps
-              </a>
-            </div>
+            <Reveal direction="clip">
+              <div className="relative aspect-[16/10] md:aspect-[21/9] rounded-3xl overflow-hidden">
+                <Image
+                  src="/images/fachada-clinica-vela-segala-viladecans.jpg"
+                  alt="Instalaciones Clínica Dental Vela-Segalà Viladecans"
+                  fill
+                  sizes="(min-width: 1280px) 1152px, 100vw"
+                  className="object-cover"
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-black/85 via-black/20 to-transparent" />
+                <div className="absolute inset-x-0 bottom-0 p-6 md:p-10 text-white flex flex-col md:flex-row md:items-end md:justify-between gap-6">
+                  <div>
+                    <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold mb-3 leading-[1.1]">
+                      Te Esperamos en Viladecans
+                    </h2>
+                    <p className="text-base md:text-lg text-white/85 flex items-start gap-2">
+                      <MapPin className="w-5 h-5 mt-1 shrink-0" />
+                      <span>
+                        <strong>{CLINIC_INFO.address.street}</strong><br />
+                        {CLINIC_INFO.address.postalCode} {CLINIC_INFO.address.city}, {CLINIC_INFO.address.region}
+                      </span>
+                    </p>
+                  </div>
+                  <a
+                    href="https://maps.app.goo.gl/UHo15sKZYEH34pe76"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="group inline-flex items-center gap-3 self-start md:self-auto bg-white text-black pl-7 pr-2 py-2 rounded-full font-semibold hover:-translate-y-0.5 hover:shadow-2xl transition-all duration-300"
+                  >
+                    Ver en Google Maps
+                    <span className="flex h-10 w-10 items-center justify-center rounded-full bg-black text-white transition-transform duration-500 group-hover:rotate-45">
+                      <ArrowUpRight className="h-5 w-5" />
+                    </span>
+                  </a>
+                </div>
+              </div>
+            </Reveal>
           </div>
         </div>
       </section>
 
       {/* Por qué elegirnos */}
-      <section className="section-padding bg-gradient-to-br from-gray-50 to-white">
+      <section className="section-padding bg-neutral-950 text-white">
         <div className="container-custom">
-          <div className="max-w-4xl mx-auto text-center">
-            <h2 className="text-3xl md:text-4xl font-bold text-black mb-6">
-              ¿Por Qué Elegirnos?
-            </h2>
-            <div className="grid md:grid-cols-3 gap-8 mt-12">
-              <div>
-                <div className="text-5xl font-bold text-black mb-2">+25</div>
-                <p className="text-slate-700 font-medium">Años de Experiencia</p>
-              </div>
-              <div>
-                <div className="text-5xl font-bold text-black mb-2">100%</div>
-                <p className="text-slate-700 font-medium">Pacientes Satisfechos</p>
-              </div>
-              <div>
-                <div className="text-5xl font-bold text-black mb-2">24h</div>
-                <p className="text-slate-700 font-medium">Respuesta Garantizada</p>
-              </div>
+          <div className="max-w-5xl mx-auto text-center">
+            <Reveal>
+              <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold mb-6 leading-[1.1]">
+                ¿Por Qué Elegirnos?
+              </h2>
+            </Reveal>
+            <div className="grid md:grid-cols-3 mt-12 md:divide-x divide-white/15">
+              {[
+                { n: "+25", l: "Años de Experiencia" },
+                { n: "100%", l: "Pacientes Satisfechos" },
+                { n: "24h", l: "Respuesta Garantizada" },
+              ].map((x, i) => (
+                <Reveal key={x.l} delay={i * 120}>
+                  <div className="px-4 py-6">
+                    <div className="text-6xl md:text-7xl font-bold mb-3 tabular-nums">{x.n}</div>
+                    <p className="text-gray-300 font-medium">{x.l}</p>
+                  </div>
+                </Reveal>
+              ))}
             </div>
           </div>
         </div>
@@ -297,4 +262,3 @@ export default function PedirCitaPage() {
     </>
   );
 }
-
