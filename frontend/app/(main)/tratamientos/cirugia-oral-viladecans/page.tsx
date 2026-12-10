@@ -173,7 +173,7 @@ export default function CirugiaOralPage() {
               </h3>
               <p className="text-slate-700 leading-relaxed mb-3">
                 La <strong>extracción de cordales o muelas del juicio</strong> es una de las cirugías orales más 
-                frecuentes. Las muelas del juicio suelen erupcionar entre los 17-15 años y muchas veces no tienen 
+                frecuentes. Las muelas del juicio suelen erupcionar entre los 17-25 años y muchas veces no tienen 
                 espacio suficiente, quedando impactadas o en mala posición.
               </p>
               <p className="text-slate-700 leading-relaxed">
@@ -355,7 +355,7 @@ export default function CirugiaOralPage() {
                 <ul className="space-y-2">
                   {section.recommendations.map((rec, recIndex) => (
                     <li key={recIndex} className="flex items-start gap-2 text-slate-700">
-                      <CheckCircle className="w-5 h-5 flex-shrink-0 text-green-600 mt-0.5" />
+                      <CheckCircle className="w-5 h-5 flex-shrink-0 text-neutral-900 mt-0.5" />
                       <span>{rec}</span>
                     </li>
                   ))}

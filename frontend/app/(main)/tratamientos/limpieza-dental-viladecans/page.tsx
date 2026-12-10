@@ -341,7 +341,7 @@ export default function LimpiezaDentalPage() {
                 <ul className="space-y-2">
                   {section.tips.map((tip, tipIndex) => (
                     <li key={tipIndex} className="flex items-start gap-2 text-slate-700 text-sm">
-                      <CheckCircle className="w-5 h-5 flex-shrink-0 text-green-600 mt-0.5" />
+                      <CheckCircle className="w-5 h-5 flex-shrink-0 text-neutral-900 mt-0.5" />
                       <span>{tip}</span>
                     </li>
                   ))}

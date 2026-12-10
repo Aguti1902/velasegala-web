@@ -1,4 +1,5 @@
 import type { Config } from "tailwindcss";
+import colors from "tailwindcss/colors";
 
 const config: Config = {
   content: [
@@ -26,6 +27,9 @@ const config: Config = {
         DEFAULT: '#e7e5e4',
       },
       colors: {
+        // Colores corporativos: negro, blanco y grises neutros (sin el tinte azul de gray/slate)
+        gray: colors.neutral,
+        slate: colors.neutral,
         // Colores en blanco y negro para la clínica dental
         primary: {
           50: '#f9fafb',
@@ -60,11 +64,11 @@ const config: Config = {
         DEFAULT: {
           css: {
             maxWidth: 'none',
-            color: '#334155',
+            color: '#404040',
             a: {
-              color: '#0ea5e9',
+              color: '#0a0a0a',
               '&:hover': {
-                color: '#0284c7',
+                color: '#525252',
               },
             },
             h1: {

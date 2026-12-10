@@ -242,6 +242,9 @@
     from { clip-path: inset(100% 0 0 0 round 1.25rem); }
     to { clip-path: inset(0 0 0 0 round 1.25rem); }
   }
+  /* Enlaces y correos largos no desbordan en móvil */
+  main p a, main li a, main td a { overflow-wrap: anywhere; }
+
   /* Botones de los bloques finales, en píldora */
   .cta-photo a.rounded-2xl, .cta-photo a.rounded-xl { border-radius: 9999px; }
 

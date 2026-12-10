@@ -30,18 +30,6 @@ export const metadata: Metadata = {
     default: `${CLINIC_INFO.name} - Tu Dentista de Confianza en Viladecans`,
     template: `%s | ${CLINIC_INFO.name}`,
   },
-  icons: {
-    icon: [
-      { url: "/images/Logos/Isotipo.png", sizes: "32x32", type: "image/png" },
-      { url: "/images/Logos/Isotipo.png", sizes: "16x16", type: "image/png" },
-      { url: "/images/Logos/Isotipo.png", sizes: "192x192", type: "image/png" },
-      { url: "/images/Logos/Isotipo.png", sizes: "512x512", type: "image/png" },
-    ],
-    apple: [
-      { url: "/images/Logos/Isotipo.png", sizes: "180x180", type: "image/png" },
-    ],
-    shortcut: "/images/Logos/Isotipo.png",
-  },
   description:
     "Clínica dental en Viladecans con más de 25 años de experiencia. Implantes, ortodoncia invisible y estética dental. ¡Pide tu cita!",
   keywords: [

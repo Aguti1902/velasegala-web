@@ -324,7 +324,7 @@ export function MultiStepContactForm() {
               key={step}
               className={`flex items-center justify-center w-10 h-10 rounded-full font-bold transition-all duration-300 ${
                 step < currentStep
-                  ? "bg-green-500 text-white"
+                  ? "bg-neutral-900 text-white"
                   : step === currentStep
                   ? "bg-black text-white scale-110"
                   : "bg-gray-200 text-gray-400"
@@ -433,8 +433,8 @@ export function MultiStepContactForm() {
             </div>
 
             {formData.treatment && formData.treatment !== "Otro / No lo sé" && (
-              <div className="bg-blue-50 border border-blue-200 rounded-xl p-4">
-                <p className="text-sm text-blue-800">
+              <div className="bg-neutral-50 border border-neutral-200 rounded-xl p-4">
+                <p className="text-sm text-neutral-900">
                   <strong>ℹ️ Horarios disponibles:</strong>{" "}
                   {(() => {
                     const availability = TREATMENT_AVAILABILITY[formData.treatment];
@@ -580,7 +580,7 @@ export function MultiStepContactForm() {
         {currentStep === 5 && (
           <div className="space-y-6 animate-in fade-in slide-in-from-right duration-300">
             <div className="text-center mb-8">
-              <div className="inline-flex items-center justify-center w-16 h-16 bg-green-500 rounded-2xl mb-4">
+              <div className="inline-flex items-center justify-center w-16 h-16 bg-neutral-900 rounded-2xl mb-4">
                 <Check className="w-8 h-8 text-white" />
               </div>
               <h3 className="text-2xl font-bold text-black mb-2">
@@ -735,8 +735,8 @@ export function MultiStepContactForm() {
               )}
             </div>
 
-            <div className="bg-blue-50 border border-blue-200 rounded-xl p-4">
-              <p className="text-sm text-blue-800">
+            <div className="bg-neutral-50 border border-neutral-200 rounded-xl p-4">
+              <p className="text-sm text-neutral-900">
                 <strong>📞 Te llamaremos pronto:</strong> Nos pondremos en contacto contigo
                 en menos de 24 horas para confirmar tu cita.
               </p>
@@ -770,7 +770,7 @@ export function MultiStepContactForm() {
           <button
             onClick={handleSubmit}
             disabled={isSubmitting}
-            className="flex-1 inline-flex items-center justify-center gap-2 px-6 py-4 bg-gradient-to-r from-green-600 to-green-500 text-white rounded-xl font-bold hover:shadow-xl hover:scale-105 transition-all disabled:opacity-50"
+            className="flex-1 inline-flex items-center justify-center gap-2 px-6 py-4 bg-gradient-to-r from-neutral-900 to-neutral-900 text-white rounded-xl font-bold hover:shadow-xl hover:scale-105 transition-all disabled:opacity-50"
           >
             {isSubmitting ? (
               <>

@@ -25,7 +25,7 @@ export const metadata: Metadata = {
     title: "Clínica Dental en Viladecans - Tu Dentista de Confianza",
     description:
       `Clínica dental especializada en Viladecans. Implantes, ortodoncia invisible, estética dental.`,
-    images: ["/images/clinica-exterior.jpg"],
+    images: ["/images/fachada-clinica-vela-segala-viladecans.jpg"],
   },
 };
 

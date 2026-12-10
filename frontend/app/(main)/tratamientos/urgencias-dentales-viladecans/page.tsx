@@ -81,7 +81,7 @@ export default function UrgenciasDentalesPage() {
 
           <div className="mt-8 grid lg:grid-cols-2 gap-12 items-center">
             <div>
-              <div className="inline-block bg-red-600 text-white px-4 py-2 rounded-lg text-sm font-bold mb-4">
+              <div className="inline-block bg-neutral-900 text-white px-4 py-2 rounded-lg text-sm font-bold mb-4">
                 URGENCIAS DENTALES
               </div>
               <h1 className="text-4xl md:text-5xl font-bold text-black mb-6">
@@ -97,13 +97,13 @@ export default function UrgenciasDentalesPage() {
                 25 años de experiencia atendiendo urgencias dentales en Viladecans con rapidez y eficacia.
               </p>
               
-              <div className="bg-gradient-to-br from-red-50 to-white rounded-2xl p-6 shadow-lg mb-6 border-2 border-red-200">
+              <div className="bg-gradient-to-br from-neutral-50 to-white rounded-2xl p-6 shadow-lg mb-6 border-2 border-neutral-200">
                 <div className="mb-4">
                   <div className="flex items-center gap-2 text-sm text-slate-600 mb-1">
                     <Clock className="w-4 h-4" />
                     Disponibilidad
                   </div>
-                  <div className="text-3xl font-bold text-red-600">
+                  <div className="text-3xl font-bold text-neutral-900">
                     Mismo día
                   </div>
                   <div className="text-xs text-slate-500">Cita urgente rápida</div>
@@ -131,7 +131,7 @@ export default function UrgenciasDentalesPage() {
               <div className="flex flex-col sm:flex-row gap-4">
                 <a
                   href={`tel:${CLINIC_INFO.phone}`}
-                  className="inline-flex items-center justify-center px-8 py-4 text-lg font-bold text-white bg-red-600 rounded-2xl hover:bg-red-700 hover:shadow-2xl transition-all"
+                  className="inline-flex items-center justify-center px-8 py-4 text-lg font-bold text-white bg-neutral-900 rounded-2xl hover:bg-neutral-900 hover:shadow-2xl transition-all"
                 >
                   <Phone className="w-5 h-5 mr-2" />
                   Llamar Urgencias Ahora
@@ -170,9 +170,9 @@ export default function UrgenciasDentalesPage() {
           </p>
 
           <div className="space-y-6">
-            <div className="bg-gradient-to-br from-red-50 to-white rounded-2xl p-6 shadow-lg border-l-4 border-red-500">
+            <div className="bg-gradient-to-br from-neutral-50 to-white rounded-2xl p-6 shadow-lg border-l-4 border-neutral-900">
               <h3 className="text-xl font-bold mb-3 flex items-center gap-2">
-                <AlertTriangle className="w-6 h-6 text-red-600" />
+                <AlertTriangle className="w-6 h-6 text-neutral-900" />
                 Dolor de Muelas Intenso
               </h3>
               <p className="text-slate-700 leading-relaxed mb-3">
@@ -187,9 +187,9 @@ export default function UrgenciasDentalesPage() {
               </p>
             </div>
 
-            <div className="bg-gradient-to-br from-orange-50 to-white rounded-2xl p-6 shadow-lg border-l-4 border-orange-500">
+            <div className="bg-gradient-to-br from-neutral-50 to-white rounded-2xl p-6 shadow-lg border-l-4 border-neutral-900">
               <h3 className="text-xl font-bold mb-3 flex items-center gap-2">
-                <AlertTriangle className="w-6 h-6 text-orange-600" />
+                <AlertTriangle className="w-6 h-6 text-neutral-900" />
                 Diente Roto o Fracturado
               </h3>
               <p className="text-slate-700 leading-relaxed mb-3">
@@ -205,9 +205,9 @@ export default function UrgenciasDentalesPage() {
               </p>
             </div>
 
-            <div className="bg-gradient-to-br from-purple-50 to-white rounded-2xl p-6 shadow-lg border-l-4 border-purple-500">
+            <div className="bg-gradient-to-br from-neutral-50 to-white rounded-2xl p-6 shadow-lg border-l-4 border-neutral-900">
               <h3 className="text-xl font-bold mb-3 flex items-center gap-2">
-                <AlertTriangle className="w-6 h-6 text-purple-600" />
+                <AlertTriangle className="w-6 h-6 text-neutral-900" />
                 Absceso o Flemón Dental
               </h3>
               <p className="text-slate-700 leading-relaxed mb-3">
@@ -222,9 +222,9 @@ export default function UrgenciasDentalesPage() {
               </p>
             </div>
 
-            <div className="bg-gradient-to-br from-blue-50 to-white rounded-2xl p-6 shadow-lg border-l-4 border-blue-500">
+            <div className="bg-gradient-to-br from-neutral-50 to-white rounded-2xl p-6 shadow-lg border-l-4 border-neutral-900">
               <h3 className="text-xl font-bold mb-3 flex items-center gap-2">
-                <AlertTriangle className="w-6 h-6 text-blue-600" />
+                <AlertTriangle className="w-6 h-6 text-neutral-900" />
                 Traumatismo Dental (Diente Salido o Movido)
               </h3>
               <p className="text-slate-700 leading-relaxed mb-3">
@@ -239,9 +239,9 @@ export default function UrgenciasDentalesPage() {
               </p>
             </div>
 
-            <div className="bg-gradient-to-br from-green-50 to-white rounded-2xl p-6 shadow-lg border-l-4 border-green-500">
+            <div className="bg-gradient-to-br from-neutral-50 to-white rounded-2xl p-6 shadow-lg border-l-4 border-neutral-900">
               <h3 className="text-xl font-bold mb-3 flex items-center gap-2">
-                <AlertTriangle className="w-6 h-6 text-green-600" />
+                <AlertTriangle className="w-6 h-6 text-neutral-900" />
                 Empaste o Corona Caídos
               </h3>
               <p className="text-slate-700 leading-relaxed mb-3">
@@ -256,7 +256,7 @@ export default function UrgenciasDentalesPage() {
               </p>
             </div>
 
-            <div className="bg-gradient-to-br from-yellow-50 to-white rounded-2xl p-6 shadow-lg border-l-4 border-yellow-500">
+            <div className="bg-gradient-to-br from-neutral-50 to-white rounded-2xl p-6 shadow-lg border-l-4 border-neutral-900">
               <h3 className="text-xl font-bold mb-3 flex items-center gap-2">
                 <AlertTriangle className="w-6 h-6 text-yellow-600" />
                 Sangrado de Encías Severo
@@ -337,7 +337,7 @@ export default function UrgenciasDentalesPage() {
                 <ul className="space-y-2">
                   {section.tips.map((tip, tipIndex) => (
                     <li key={tipIndex} className="flex items-start gap-2 text-slate-700 text-sm">
-                      <CheckCircle className="w-5 h-5 flex-shrink-0 text-green-600 mt-0.5" />
+                      <CheckCircle className="w-5 h-5 flex-shrink-0 text-neutral-900 mt-0.5" />
                       <span>{tip}</span>
                     </li>
                   ))}
@@ -375,7 +375,7 @@ export default function UrgenciasDentalesPage() {
       </section>
 
       {/* CTA Final */}
-      <section className="section-padding bg-gradient-to-br from-red-900 via-red-800 to-red-900 text-white">
+      <section className="section-padding bg-gradient-to-br from-neutral-900 via-neutral-900 to-neutral-900 text-white">
         <div className="container-custom text-center">
           <Zap className="w-16 h-16 mx-auto mb-6" />
           <h2 className="text-3xl md:text-4xl font-bold mb-4">
@@ -392,14 +392,14 @@ export default function UrgenciasDentalesPage() {
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <a
               href={`tel:${CLINIC_INFO.phone}`}
-              className="inline-flex items-center justify-center px-8 py-4 text-lg font-bold text-red-900 bg-white rounded-2xl hover:shadow-2xl hover:scale-105 transition-all"
+              className="inline-flex items-center justify-center px-8 py-4 text-lg font-bold text-neutral-900 bg-white rounded-2xl hover:shadow-2xl hover:scale-105 transition-all"
             >
               <Phone className="w-5 h-5 mr-2" />
               Llamar Urgencias: {CLINIC_INFO.phoneDisplay}
             </a>
             <Link
               href="/pedir-cita"
-              className="inline-flex items-center justify-center px-8 py-4 text-lg font-bold text-white bg-transparent border-2 border-white rounded-2xl hover:bg-white hover:text-red-900 transition-all"
+              className="inline-flex items-center justify-center px-8 py-4 text-lg font-bold text-white bg-transparent border-2 border-white rounded-2xl hover:bg-white hover:text-neutral-900 transition-all"
             >
               Pedir Cita Online
             </Link>

@@ -147,12 +147,12 @@ export default function ImplantesDentalesPage() {
               </div>
 
               <div className="flex flex-col sm:flex-row gap-4">
-                <Link href="/pedir-cita" className="inline-flex items-center justify-center px-8 py-4 text-lg font-bold text-white bg-black rounded-2xl hover:shadow-xl hover:scale-105 transition-all">
+                <Link href="/pedir-cita" className="btn-primary">
                   Pedir Cita
                 </Link>
                 <a
                   href={`tel:${CLINIC_INFO.phone}`}
-                  className="inline-flex items-center justify-center px-8 py-4 text-lg font-bold text-black bg-white border-2 border-black rounded-2xl hover:bg-black hover:text-white transition-all"
+                  className="btn-secondary gap-2"
                 >
                   <Phone className="w-5 h-5 mr-2" />
                   {CLINIC_INFO.phoneDisplay}

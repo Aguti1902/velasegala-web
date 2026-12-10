@@ -196,12 +196,12 @@ export default function OrtodonciaInvisiblePage() {
                 removibles y muy cómodas. Ideal para quien busca el máximo nivel de discreción.
               </p>
               <ul className="space-y-2 text-sm text-gray-200">
-                <li className="flex items-center gap-2"><CheckCircle className="w-4 h-4 text-green-400 flex-shrink-0" />Prácticamente invisible</li>
-                <li className="flex items-center gap-2"><CheckCircle className="w-4 h-4 text-green-400 flex-shrink-0" />Totalmente removible</li>
-                <li className="flex items-center gap-2"><CheckCircle className="w-4 h-4 text-green-400 flex-shrink-0" />Come y bebe lo que quieras</li>
-                <li className="flex items-center gap-2"><CheckCircle className="w-4 h-4 text-green-400 flex-shrink-0" />Higiene oral mucho más fácil</li>
-                <li className="flex items-center gap-2"><CheckCircle className="w-4 h-4 text-green-400 flex-shrink-0" />Ortodoncistas certificados en Invisalign y Spark</li>
-                <li className="flex items-center gap-2"><CheckCircle className="w-4 h-4 text-green-400 flex-shrink-0" />Duración media: 6–18 meses</li>
+                <li className="flex items-center gap-2"><CheckCircle className="w-4 h-4 text-neutral-300 flex-shrink-0" />Prácticamente invisible</li>
+                <li className="flex items-center gap-2"><CheckCircle className="w-4 h-4 text-neutral-300 flex-shrink-0" />Totalmente removible</li>
+                <li className="flex items-center gap-2"><CheckCircle className="w-4 h-4 text-neutral-300 flex-shrink-0" />Come y bebe lo que quieras</li>
+                <li className="flex items-center gap-2"><CheckCircle className="w-4 h-4 text-neutral-300 flex-shrink-0" />Higiene oral mucho más fácil</li>
+                <li className="flex items-center gap-2"><CheckCircle className="w-4 h-4 text-neutral-300 flex-shrink-0" />Ortodoncistas certificados en Invisalign y Spark</li>
+                <li className="flex items-center gap-2"><CheckCircle className="w-4 h-4 text-neutral-300 flex-shrink-0" />Duración media: 6–18 meses</li>
               </ul>
             </div>
 

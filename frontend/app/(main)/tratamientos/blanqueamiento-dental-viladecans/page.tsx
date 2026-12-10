@@ -254,7 +254,7 @@ export default function BlanqueamientoDentalPage() {
           </div>
 
           <div className="space-y-6">
-            <div className="bg-gradient-to-br from-gray-50 to-white rounded-2xl p-6 shadow-lg border-l-4 border-yellow-500">
+            <div className="bg-gradient-to-br from-gray-50 to-white rounded-2xl p-6 shadow-lg border-l-4 border-neutral-900">
               <h3 className="text-xl font-bold mb-3 flex items-center gap-2">
                 <Sun className="w-6 h-6" />
                 Blanqueamiento en Clínica (LED/Fotoactivación)
@@ -274,7 +274,7 @@ export default function BlanqueamientoDentalPage() {
               </p>
             </div>
 
-            <div className="bg-gradient-to-br from-gray-50 to-white rounded-2xl p-6 shadow-lg border-l-4 border-blue-500">
+            <div className="bg-gradient-to-br from-gray-50 to-white rounded-2xl p-6 shadow-lg border-l-4 border-neutral-900">
               <h3 className="text-xl font-bold mb-3 flex items-center gap-2">
                 <Smile className="w-6 h-6" />
                 Blanqueamiento Ambulatorio (Férulas en Casa)
@@ -494,34 +494,34 @@ export default function BlanqueamientoDentalPage() {
           </p>
 
           <div className="grid md:grid-cols-2 gap-6">
-            <div className="bg-gradient-to-br from-green-50 to-white rounded-2xl p-6 shadow-lg border-l-4 border-green-500">
-              <h3 className="text-xl font-bold mb-4 text-green-800">✓ Recomendado</h3>
+            <div className="bg-gradient-to-br from-neutral-50 to-white rounded-2xl p-6 shadow-lg border-l-4 border-neutral-900">
+              <h3 className="text-xl font-bold mb-4 text-neutral-900">✓ Recomendado</h3>
               <ul className="space-y-2 text-slate-700">
                 <li className="flex items-start gap-2">
-                  <CheckCircle className="w-5 h-5 flex-shrink-0 text-green-600 mt-0.5" />
+                  <CheckCircle className="w-5 h-5 flex-shrink-0 text-neutral-900 mt-0.5" />
                   <span>Mantén excelente higiene oral: cepillado 3 veces al día y hilo dental</span>
                 </li>
                 <li className="flex items-start gap-2">
-                  <CheckCircle className="w-5 h-5 flex-shrink-0 text-green-600 mt-0.5" />
+                  <CheckCircle className="w-5 h-5 flex-shrink-0 text-neutral-900 mt-0.5" />
                   <span>Usa pasta dental blanqueadora con flúor para mantenimiento</span>
                 </li>
                 <li className="flex items-start gap-2">
-                  <CheckCircle className="w-5 h-5 flex-shrink-0 text-green-600 mt-0.5" />
+                  <CheckCircle className="w-5 h-5 flex-shrink-0 text-neutral-900 mt-0.5" />
                   <span>Bebe con pajita bebidas que manchan (café, té, vino)</span>
                 </li>
                 <li className="flex items-start gap-2">
-                  <CheckCircle className="w-5 h-5 flex-shrink-0 text-green-600 mt-0.5" />
+                  <CheckCircle className="w-5 h-5 flex-shrink-0 text-neutral-900 mt-0.5" />
                   <span>Enjuaga la boca con agua después de comer alimentos con colorantes</span>
                 </li>
                 <li className="flex items-start gap-2">
-                  <CheckCircle className="w-5 h-5 flex-shrink-0 text-green-600 mt-0.5" />
+                  <CheckCircle className="w-5 h-5 flex-shrink-0 text-neutral-900 mt-0.5" />
                   <span>Acude a limpiezas dentales profesionales cada 6 meses</span>
                 </li>
               </ul>
             </div>
 
-            <div className="bg-gradient-to-br from-red-50 to-white rounded-2xl p-6 shadow-lg border-l-4 border-red-500">
-              <h3 className="text-xl font-bold mb-4 text-red-800">✗ Evitar (primeras 48h)</h3>
+            <div className="bg-gradient-to-br from-neutral-50 to-white rounded-2xl p-6 shadow-lg border-l-4 border-neutral-900">
+              <h3 className="text-xl font-bold mb-4 text-neutral-900">✗ Evitar (primeras 48h)</h3>
               <ul className="space-y-2 text-slate-700">
                 <li>❌ Café, té, vino tinto, refrescos de cola</li>
                 <li>❌ Tabaco (manchador principal)</li>
@@ -562,7 +562,7 @@ export default function BlanqueamientoDentalPage() {
                 blanca y brillante durante mucho tiempo.
               </p>
 
-              <div className="bg-gradient-to-br from-gray-50 to-white rounded-2xl p-6 shadow-lg border-l-4 border-yellow-500 mb-6">
+              <div className="bg-gradient-to-br from-gray-50 to-white rounded-2xl p-6 shadow-lg border-l-4 border-neutral-900 mb-6">
                 <h3 className="font-bold text-lg mb-4 flex items-center gap-2">
                   <Sparkles className="w-6 h-6" />
                   ¿Qué esperar del tratamiento?

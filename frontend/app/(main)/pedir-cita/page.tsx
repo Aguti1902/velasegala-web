@@ -170,13 +170,13 @@ export default function PedirCitaPage() {
                 </div>
 
                 {/* Qué Esperar */}
-                <div className="bg-gradient-to-br from-blue-50 to-white rounded-2xl p-5 shadow-lg border border-blue-100">
+                <div className="bg-gradient-to-br from-neutral-50 to-white rounded-2xl p-5 shadow-lg border border-neutral-100">
                   <h3 className="text-base font-bold text-black mb-3">
                     ¿Qué Ocurre Después?
                   </h3>
                   <div className="space-y-3">
                     <div className="flex gap-2">
-                      <div className="flex-shrink-0 w-7 h-7 bg-blue-600 text-white rounded-full flex items-center justify-center font-bold text-xs">
+                      <div className="flex-shrink-0 w-7 h-7 bg-neutral-900 text-white rounded-full flex items-center justify-center font-bold text-xs">
                         1
                       </div>
                       <div>
@@ -185,7 +185,7 @@ export default function PedirCitaPage() {
                       </div>
                     </div>
                     <div className="flex gap-2">
-                      <div className="flex-shrink-0 w-7 h-7 bg-blue-600 text-white rounded-full flex items-center justify-center font-bold text-xs">
+                      <div className="flex-shrink-0 w-7 h-7 bg-neutral-900 text-white rounded-full flex items-center justify-center font-bold text-xs">
                         2
                       </div>
                       <div>
@@ -194,7 +194,7 @@ export default function PedirCitaPage() {
                       </div>
                     </div>
                     <div className="flex gap-2">
-                      <div className="flex-shrink-0 w-7 h-7 bg-blue-600 text-white rounded-full flex items-center justify-center font-bold text-xs">
+                      <div className="flex-shrink-0 w-7 h-7 bg-neutral-900 text-white rounded-full flex items-center justify-center font-bold text-xs">
                         3
                       </div>
                       <div>
@@ -206,25 +206,25 @@ export default function PedirCitaPage() {
                 </div>
 
                 {/* Primera Visita Incluye */}
-                <div className="bg-gradient-to-br from-green-50 to-white rounded-2xl p-5 shadow-lg border border-green-100">
+                <div className="bg-gradient-to-br from-neutral-50 to-white rounded-2xl p-5 shadow-lg border border-neutral-100">
                   <h3 className="text-base font-bold text-black mb-3">
                     Primera Visita Incluye
                   </h3>
                   <div className="space-y-2.5">
                     <div className="flex items-start gap-2">
-                      <CheckCircle className="w-4 h-4 text-green-600 flex-shrink-0 mt-0.5" />
+                      <CheckCircle className="w-4 h-4 text-neutral-900 flex-shrink-0 mt-0.5" />
                       <p className="text-xs text-slate-700">Revisión completa bucodental</p>
                     </div>
                     <div className="flex items-start gap-2">
-                      <CheckCircle className="w-4 h-4 text-green-600 flex-shrink-0 mt-0.5" />
+                      <CheckCircle className="w-4 h-4 text-neutral-900 flex-shrink-0 mt-0.5" />
                       <p className="text-xs text-slate-700">Diagnóstico con tecnología 3D</p>
                     </div>
                     <div className="flex items-start gap-2">
-                      <CheckCircle className="w-4 h-4 text-green-600 flex-shrink-0 mt-0.5" />
+                      <CheckCircle className="w-4 h-4 text-neutral-900 flex-shrink-0 mt-0.5" />
                       <p className="text-xs text-slate-700">Plan de tratamiento personalizado</p>
                     </div>
                     <div className="flex items-start gap-2">
-                      <CheckCircle className="w-4 h-4 text-green-600 flex-shrink-0 mt-0.5" />
+                      <CheckCircle className="w-4 h-4 text-neutral-900 flex-shrink-0 mt-0.5" />
                       <p className="text-xs text-slate-700">Presupuesto sin compromiso</p>
                     </div>
                   </div>
@@ -279,7 +279,7 @@ export default function PedirCitaPage() {
             </h2>
             <div className="grid md:grid-cols-3 gap-8 mt-12">
               <div>
-                <div className="text-5xl font-bold text-black mb-2">+15</div>
+                <div className="text-5xl font-bold text-black mb-2">+25</div>
                 <p className="text-slate-700 font-medium">Años de Experiencia</p>
               </div>
               <div>

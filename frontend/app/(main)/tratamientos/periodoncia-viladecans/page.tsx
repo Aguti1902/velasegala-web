@@ -169,7 +169,7 @@ export default function PeriodonciaPage() {
           </p>
 
           <div className="space-y-6">
-            <div className="bg-gradient-to-br from-gray-50 to-white rounded-2xl p-6 shadow-lg border-l-4 border-yellow-500">
+            <div className="bg-gradient-to-br from-gray-50 to-white rounded-2xl p-6 shadow-lg border-l-4 border-neutral-900">
               <h3 className="text-xl font-bold mb-3 flex items-center gap-2">
                 <AlertTriangle className="w-6 h-6 text-yellow-600" />
                 Gingivitis (Fase Inicial)
@@ -185,9 +185,9 @@ export default function PeriodonciaPage() {
               </p>
             </div>
 
-            <div className="bg-gradient-to-br from-gray-50 to-white rounded-2xl p-6 shadow-lg border-l-4 border-red-500">
+            <div className="bg-gradient-to-br from-gray-50 to-white rounded-2xl p-6 shadow-lg border-l-4 border-neutral-900">
               <h3 className="text-xl font-bold mb-3 flex items-center gap-2">
-                <AlertTriangle className="w-6 h-6 text-red-600" />
+                <AlertTriangle className="w-6 h-6 text-neutral-900" />
                 Periodontitis o Piorrea (Fase Avanzada)
               </h3>
               <p className="text-slate-700 leading-relaxed mb-3">
