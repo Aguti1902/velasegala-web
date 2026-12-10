@@ -183,7 +183,7 @@ export default function TratamientosPage() {
       </section>
 
       {/* CTA Final */}
-      <section className="section-padding bg-gradient-to-br from-gray-900 via-black to-gray-900 text-white">
+      <section className="section-padding cta-photo text-white">
         <div className="container-custom text-center">
           <h2 className="text-3xl md:text-4xl font-bold mb-4">
             ¿Necesitas un Tratamiento Dental?

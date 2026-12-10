@@ -85,7 +85,7 @@ export default function OrtodonciaInvisiblePage() {
 
           <div className="mt-8 grid lg:grid-cols-2 gap-12 items-center">
             <div>
-              <div className="inline-block bg-black text-white px-4 py-2 rounded-lg text-sm font-bold mb-4">
+              <div className="inline-block border border-neutral-900 text-neutral-900 px-4 py-1.5 rounded-full text-xs font-semibold tracking-[0.16em] uppercase mb-5">
                 ORTODONCIA
               </div>
               <h1 className="text-4xl md:text-5xl font-bold text-black mb-6">
@@ -207,7 +207,7 @@ export default function OrtodonciaInvisiblePage() {
 
             {/* Brackets */}
             <div className="bg-gradient-to-br from-gray-50 to-white rounded-2xl p-7 border-2 border-gray-200 shadow-sm">
-              <div className="inline-block bg-black text-white px-3 py-1 rounded-lg text-xs font-bold mb-4 uppercase tracking-wide">
+              <div className="inline-block border border-neutral-900 text-neutral-900 px-4 py-1.5 rounded-full text-xs font-semibold tracking-[0.16em] uppercase mb-5">
                 Adultos y niños
               </div>
               <h3 className="text-2xl font-bold text-black mb-3">Brackets</h3>
@@ -608,7 +608,7 @@ export default function OrtodonciaInvisiblePage() {
       </section>
 
       {/* CTA Final */}
-      <section className="section-padding bg-gradient-to-br from-gray-900 via-black to-gray-900 text-white">
+      <section className="section-padding cta-photo text-white">
         <div className="container-custom text-center">
           <Smile className="w-16 h-16 mx-auto mb-6 text-white" />
           <h2 className="text-3xl md:text-4xl font-bold mb-4">

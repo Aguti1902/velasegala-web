@@ -71,13 +71,13 @@ export function BeforeAfterGallery() {
   };
 
   return (
-    <section className="section-padding bg-gradient-to-b from-white to-gray-50">
+    <section className="section-padding bg-white">
       <div className="container-custom">
         <div className="text-center max-w-3xl mx-auto mb-12">
-          <div className="inline-block bg-black text-white px-4 py-2 rounded-lg text-sm font-bold mb-4">
+          <div className="inline-block border border-neutral-900 text-neutral-900 px-4 py-1.5 rounded-full text-xs font-semibold tracking-[0.16em] uppercase mb-5">
             CASOS REALES
           </div>
-          <h2 className="text-3xl md:text-5xl font-bold text-black mb-6">
+          <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold text-black mb-6 leading-[1.1]">
             Resultados Reales de Nuestros Pacientes
           </h2>
           <p className="text-lg text-slate-600 leading-relaxed">

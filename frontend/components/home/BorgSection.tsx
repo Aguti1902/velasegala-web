@@ -3,7 +3,7 @@ import { GraduationCap, Globe, Award, BookOpen } from "lucide-react";
 
 export function BorgSection() {
   return (
-    <section className="section-padding bg-gradient-to-br from-gray-900 via-black to-gray-900 text-white">
+    <section className="section-padding cta-photo text-white">
       <div className="container-custom">
         <div className="grid lg:grid-cols-2 gap-12 items-center">
           <div>

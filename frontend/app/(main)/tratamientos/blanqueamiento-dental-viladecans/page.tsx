@@ -84,7 +84,7 @@ export default function BlanqueamientoDentalPage() {
 
           <div className="mt-8 grid lg:grid-cols-2 gap-12 items-center">
             <div>
-              <div className="inline-block bg-black text-white px-4 py-2 rounded-lg text-sm font-bold mb-4">
+              <div className="inline-block border border-neutral-900 text-neutral-900 px-4 py-1.5 rounded-full text-xs font-semibold tracking-[0.16em] uppercase mb-5">
                 BLANQUEAMIENTO DENTAL PROFESIONAL
               </div>
               <h1 className="text-4xl md:text-5xl font-bold text-black mb-6">
@@ -303,7 +303,7 @@ export default function BlanqueamientoDentalPage() {
         <div className="container-custom">
           <div className="grid lg:grid-cols-2 gap-12 items-center max-w-6xl mx-auto">
             <div>
-              <div className="inline-block bg-black text-white px-4 py-2 rounded-lg text-sm font-bold mb-4">
+              <div className="inline-block border border-neutral-900 text-neutral-900 px-4 py-1.5 rounded-full text-xs font-semibold tracking-[0.16em] uppercase mb-5">
                 BLANQUEAMIENTO DOMICILIARIO
               </div>
               <h2 className="text-3xl md:text-4xl font-bold text-black mb-6">
@@ -545,7 +545,7 @@ export default function BlanqueamientoDentalPage() {
         <div className="container-custom">
           <div className="grid lg:grid-cols-2 gap-12 items-center max-w-6xl mx-auto">
             <div>
-              <div className="inline-block bg-black text-white px-4 py-2 rounded-lg text-sm font-bold mb-4">
+              <div className="inline-block border border-neutral-900 text-neutral-900 px-4 py-1.5 rounded-full text-xs font-semibold tracking-[0.16em] uppercase mb-5">
                 RESULTADOS INMEDIATOS
               </div>
               <h2 className="text-3xl md:text-4xl font-bold text-black mb-6">
@@ -635,7 +635,7 @@ export default function BlanqueamientoDentalPage() {
       </section>
 
       {/* CTA Final */}
-      <section className="section-padding bg-gradient-to-br from-gray-900 via-black to-gray-900 text-white">
+      <section className="section-padding cta-photo text-white">
         <div className="container-custom text-center">
           <Smile className="w-16 h-16 mx-auto mb-6 text-white" />
           <h2 className="text-3xl md:text-4xl font-bold mb-4">

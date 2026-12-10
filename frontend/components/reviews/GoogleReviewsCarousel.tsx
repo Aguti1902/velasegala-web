@@ -133,20 +133,20 @@ export function GoogleReviewsCarousel() {
   const totalReviews = 156;
 
   return (
-    <section className="section-padding bg-gradient-to-br from-gray-50 to-white">
+    <section className="section-padding bg-neutral-950 text-white">
       <div className="container-custom">
         {/* Header */}
         <div className="text-center mb-12">
-          <h2 className="text-3xl md:text-4xl font-bold text-black mb-4">
+          <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold text-white mb-4 leading-[1.1]">
             Opiniones de Nuestros Pacientes
           </h2>
-          <p className="text-lg text-slate-600 mb-6">
+          <p className="text-lg text-gray-400 mb-8">
             Lo que dicen nuestros pacientes de Viladecans sobre nuestra clínica dental
           </p>
           
           {/* Rating Summary */}
           <div className="flex items-center justify-center gap-4 mb-6">
-            <div className="text-5xl font-bold text-black">{averageRating}</div>
+            <div className="text-6xl md:text-7xl font-bold text-white tabular-nums">{averageRating}</div>
             <div>
               <div className="flex items-center gap-1 mb-1">
                 {[1, 2, 3, 4, 5].map((star) => (
@@ -156,7 +156,7 @@ export function GoogleReviewsCarousel() {
                   />
                 ))}
               </div>
-              <div className="text-sm text-slate-600">
+              <div className="text-sm text-gray-400">
                 Basado en {totalReviews} reseñas de Google
               </div>
             </div>
@@ -167,7 +167,7 @@ export function GoogleReviewsCarousel() {
             href="https://maps.app.goo.gl/UHo15sKZYEH34pe76"
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex items-center gap-2 text-sm text-slate-600 hover:text-black transition-colors"
+            className="inline-flex items-center gap-2 text-sm text-gray-400 hover:text-white transition-colors"
           >
             <svg className="w-5 h-5" viewBox="0 0 24 24" fill="currentColor">
               <path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"/>
@@ -188,10 +188,10 @@ export function GoogleReviewsCarousel() {
                   key={review.id}
                   className="flex-[0_0_calc(100%-4px)] min-w-0 md:flex-[0_0_calc(50%-16px)] lg:flex-[0_0_calc(33.333%-20px)] px-2"
                 >
-                  <div className="bg-white rounded-2xl p-6 shadow-lg hover:shadow-2xl transition-all h-full flex flex-col min-h-[320px]">
+                  <div className="bg-white/[0.06] border border-white/15 rounded-3xl p-7 hover:bg-white/[0.1] hover:-translate-y-1 transition-all duration-500 h-full flex flex-col min-h-[320px]">
                     {/* Header con foto */}
                     <div className="flex items-start gap-4 mb-4">
-                      <div className="relative w-14 h-14 rounded-full overflow-hidden flex-shrink-0 ring-2 ring-gray-200">
+                      <div className="relative w-14 h-14 rounded-full overflow-hidden flex-shrink-0 ring-2 ring-white/20">
                         <Image
                           src={review.photoUrl}
                           alt={review.author}
@@ -212,8 +212,8 @@ export function GoogleReviewsCarousel() {
                         />
                       </div>
                       <div className="flex-1 min-w-0">
-                        <div className="font-bold text-black truncate">{review.author}</div>
-                        <div className="text-xs text-slate-500">{review.date}</div>
+                        <div className="font-bold text-white truncate">{review.author}</div>
+                        <div className="text-xs text-gray-400">{review.date}</div>
                         {/* Rating */}
                         <div className="flex items-center gap-1 mt-1">
                           {[1, 2, 3, 4, 5].map((star) => (
@@ -222,7 +222,7 @@ export function GoogleReviewsCarousel() {
                               className={`w-4 h-4 ${
                                 star <= review.rating
                                   ? "fill-yellow-400 text-yellow-400"
-                                  : "fill-gray-200 text-gray-200"
+                                  : "fill-white/20 text-white/20"
                               }`}
                             />
                           ))}
@@ -231,12 +231,12 @@ export function GoogleReviewsCarousel() {
                     </div>
 
                     {/* Review Text */}
-                    <p className="text-slate-700 text-sm leading-relaxed flex-1 mb-4">
+                    <p className="text-gray-300 text-[15px] leading-relaxed flex-1 mb-4">
                       {review.text}
                     </p>
 
                     {/* Google Badge */}
-                    <div className="pt-4 border-t border-gray-200 flex items-center gap-2 text-xs text-slate-500">
+                    <div className="pt-4 border-t border-white/15 flex items-center gap-2 text-xs text-gray-400">
                       <svg className="w-4 h-4 flex-shrink-0" viewBox="0 0 24 24" fill="currentColor">
                         <path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"/>
                         <path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"/>
@@ -290,7 +290,7 @@ export function GoogleReviewsCarousel() {
             href="https://maps.app.goo.gl/UHo15sKZYEH34pe76"
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex items-center gap-2 bg-black text-white px-8 py-4 rounded-xl font-bold hover:shadow-2xl hover:scale-105 transition-all"
+            className="inline-flex items-center gap-2 bg-white text-black px-8 py-3.5 rounded-full font-semibold hover:-translate-y-0.5 hover:shadow-2xl transition-all duration-300"
           >
             Ver Todas las Reseñas en Google
             <Star className="w-5 h-5" />

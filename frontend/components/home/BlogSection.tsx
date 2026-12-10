@@ -45,7 +45,7 @@ export function BlogSection() {
 
   if (isLoading) {
     return (
-      <section className="section-padding bg-gradient-to-b from-white to-gray-50">
+      <section className="section-padding bg-[#f5f2ec]">
         <div className="container-custom">
           <div className="text-center py-12">
             <div className="animate-spin rounded-full h-12 w-12 border-b-2 border-black mx-auto mb-4"></div>
@@ -60,11 +60,11 @@ export function BlogSection() {
     return null; // No mostrar sección si no hay posts
   }
   return (
-    <section className="section-padding bg-gradient-to-b from-white to-gray-50">
+    <section className="section-padding bg-[#f5f2ec]">
       <div className="container-custom">
         <div className="flex items-end justify-between mb-12">
           <div>
-            <h2 className="text-3xl md:text-4xl font-bold text-black mb-3">
+            <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold text-black mb-3 leading-[1.1]">
               Últimos Artículos
             </h2>
             <p className="text-slate-600 max-w-xl">
@@ -85,15 +85,15 @@ export function BlogSection() {
             <Link
               key={post.id}
               href={`/blog/${post.slug}`}
-              className="group bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300 hover:-translate-y-2"
+              className="group block"
             >
-              <div className="aspect-video bg-gradient-to-br from-gray-100 to-gray-50 relative overflow-hidden">
+              <div className="aspect-[4/3] bg-neutral-200 relative overflow-hidden rounded-3xl transition-transform duration-500 group-hover:-translate-y-2">
                 {post.featuredImage ? (
                   <Image
                     src={post.featuredImage}
                     alt={post.title}
                     fill
-                    className="object-cover group-hover:scale-110 transition-transform duration-300"
+                    className="object-cover group-hover:scale-110 transition-transform duration-[1200ms] ease-out"
                   />
                 ) : null}
                 <div className="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent" />
@@ -105,7 +105,7 @@ export function BlogSection() {
                   </div>
                 )}
               </div>
-              <div className="p-6">
+              <div className="pt-6 px-1">
                 <div className="flex items-center gap-2 text-sm text-slate-500 mb-3">
                   <Calendar className="w-4 h-4" />
                   {formatDate(post.publishAt)}

@@ -80,7 +80,7 @@ export default function CirugiaOralPage() {
 
           <div className="mt-8 grid lg:grid-cols-2 gap-12 items-center">
             <div>
-              <div className="inline-block bg-black text-white px-4 py-2 rounded-lg text-sm font-bold mb-4">
+              <div className="inline-block border border-neutral-900 text-neutral-900 px-4 py-1.5 rounded-full text-xs font-semibold tracking-[0.16em] uppercase mb-5">
                 CIRUGÍA ORAL ESPECIALIZADA
               </div>
               <h1 className="text-4xl md:text-5xl font-bold text-black mb-6">
@@ -386,7 +386,7 @@ export default function CirugiaOralPage() {
       </section>
 
       {/* CTA Final */}
-      <section className="section-padding bg-gradient-to-br from-gray-900 via-black to-gray-900 text-white">
+      <section className="section-padding cta-photo text-white">
         <div className="container-custom text-center">
           <Scissors className="w-16 h-16 mx-auto mb-6" />
           <h2 className="text-3xl md:text-4xl font-bold mb-4">

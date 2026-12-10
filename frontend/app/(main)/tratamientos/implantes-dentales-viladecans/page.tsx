@@ -93,7 +93,7 @@ export default function ImplantesDentalesPage() {
 
           <div className="mt-8 grid lg:grid-cols-2 gap-12 items-center">
             <div>
-              <div className="inline-block bg-black text-white px-4 py-2 rounded-lg text-sm font-bold mb-4">
+              <div className="inline-block border border-neutral-900 text-neutral-900 px-4 py-1.5 rounded-full text-xs font-semibold tracking-[0.16em] uppercase mb-5">
                 DR. XAVIER VELA · EMINENCIA EN IMPLANTOLOGÍA
               </div>
               <h1 className="text-4xl md:text-5xl font-bold text-black mb-6">
@@ -420,7 +420,7 @@ export default function ImplantesDentalesPage() {
               />
             </div>
             <div>
-              <div className="inline-block bg-black text-white px-4 py-2 rounded-lg text-sm font-bold mb-4">
+              <div className="inline-block border border-neutral-900 text-neutral-900 px-4 py-1.5 rounded-full text-xs font-semibold tracking-[0.16em] uppercase mb-5">
                 DIENTES EN EL DÍA
               </div>
               <h2 className="text-3xl md:text-4xl font-bold text-black mb-6">
@@ -484,7 +484,7 @@ export default function ImplantesDentalesPage() {
         <div className="container-custom">
           <div className="grid lg:grid-cols-2 gap-12 items-center max-w-6xl mx-auto">
             <div>
-              <div className="inline-block bg-black text-white px-4 py-2 rounded-lg text-sm font-bold mb-4">
+              <div className="inline-block border border-neutral-900 text-neutral-900 px-4 py-1.5 rounded-full text-xs font-semibold tracking-[0.16em] uppercase mb-5">
                 ¡ADIÓS AL MIEDO!
               </div>
               <h2 className="text-3xl md:text-4xl font-bold text-black mb-6">
@@ -542,7 +542,7 @@ export default function ImplantesDentalesPage() {
       <section className="section-padding bg-white">
         <div className="container-custom">
           <div className="text-center max-w-3xl mx-auto mb-12">
-            <div className="inline-block bg-black text-white px-4 py-2 rounded-lg text-sm font-bold mb-4">
+            <div className="inline-block border border-neutral-900 text-neutral-900 px-4 py-1.5 rounded-full text-xs font-semibold tracking-[0.16em] uppercase mb-5">
               CASOS REALES
             </div>
             <h2 className="text-3xl md:text-5xl font-bold text-black mb-6">
@@ -671,7 +671,7 @@ export default function ImplantesDentalesPage() {
       </section>
 
       {/* CTA Final */}
-      <section className="section-padding bg-gradient-to-br from-gray-900 via-black to-gray-900 text-white">
+      <section className="section-padding cta-photo text-white">
         <div className="container-custom text-center">
           <Star className="w-16 h-16 mx-auto mb-6 text-white" />
           <h2 className="text-3xl md:text-4xl font-bold mb-4">
