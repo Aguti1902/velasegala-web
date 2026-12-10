@@ -122,7 +122,7 @@
   /* ===== Animaciones ===== */
   .reveal {
     opacity: 0;
-    transition: opacity 0.9s cubic-bezier(0.22, 1, 0.36, 1), transform 0.9s cubic-bezier(0.22, 1, 0.36, 1);
+    transition: opacity 1.2s cubic-bezier(0.28, 0.11, 0.32, 1), transform 1.2s cubic-bezier(0.28, 0.11, 0.32, 1);
     will-change: opacity, transform;
   }
   .reveal[data-dir="up"] { transform: translateY(32px); }
@@ -155,12 +155,25 @@
   }
   .animate-floaty { animation: floaty 6s ease-in-out infinite; }
 
+  /* Efecto al hacer scroll en la portada: el fondo se acerca y el contenido se desvanece */
+  .hero-bg { transform: scale(calc(1 + var(--p, 0) * 0.18)); transform-origin: center; }
+  .hero-parallax {
+    opacity: calc(1 - var(--p, 0) * 1.6);
+    transform: translateY(calc(var(--p, 0) * -70px));
+  }
+  .stmt-word { opacity: 0.16; transition: opacity 0.15s linear; }
+
+  .reveal[data-dir="zoom"] { transform: translateY(44px) scale(0.93); }
+
   @media (scripting: none) {
+    .stmt-word { opacity: 1; }
     .reveal { opacity: 1; transform: none; }
   }
   @media (prefers-reduced-motion: reduce) {
     .reveal { opacity: 1; transform: none; transition: none; }
     .hero-in { opacity: 1; animation: none; }
+    .hero-bg, .hero-parallax { transform: none; opacity: 1; }
+    .stmt-word { opacity: 1; }
     .animate-kenburns, .animate-scroll-cue, .animate-floaty { animation: none; }
   }
 }

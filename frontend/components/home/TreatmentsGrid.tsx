@@ -35,7 +35,7 @@ export function TreatmentsGrid() {
 
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
           {MAIN_TREATMENTS.slice(0, 6).map((treatment, i) => (
-            <Reveal key={treatment.slug} delay={(i % 3) * 120} className="h-full">
+            <Reveal key={treatment.slug} delay={(i % 3) * 120} direction="zoom" className="h-full">
               <Link
                 href={`/tratamientos/${treatment.slug}`}
                 className="group relative flex h-full flex-col overflow-hidden bg-white rounded-2xl p-8 border border-stone-200 hover:border-black hover:bg-neutral-950 hover:-translate-y-2 hover:shadow-2xl transition-all duration-500"

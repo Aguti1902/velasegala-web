@@ -3,6 +3,7 @@ import { CLINIC_INFO } from "@/lib/constants";
 import { Calendar, Award, Shield } from "lucide-react";
 import { HeroVideo } from "@/components/home/HeroVideo";
 import { CountUp } from "@/components/ui/CountUp";
+import { ScrollProgressVar } from "@/components/ui/ScrollProgressVar";
 
 export function Hero() {
   const years = new Date().getFullYear() - parseInt(CLINIC_INFO.founded);
@@ -14,14 +15,15 @@ export function Hero() {
   ];
 
   return (
-    <section className="relative isolate overflow-hidden text-white min-h-[100svh] lg:min-h-[calc(100svh-120px)] flex flex-col">
+    <section id="hero-section" className="relative isolate overflow-hidden text-white min-h-[100svh] lg:min-h-[calc(100svh-120px)] flex flex-col">
+      <ScrollProgressVar />
       {/* Fondo: vídeo de la clínica (con foto como respaldo) */}
       <HeroVideo
         src="/videos/VelaSegala_2024_Edit.mov"
         poster="/images/recepcion-clinica-viladecans.jpg"
       />
 
-      <div className="container-custom relative z-10 flex-1 flex items-center pt-32 pb-10 lg:pt-14 lg:pb-10">
+      <div className="container-custom relative z-10 flex-1 flex items-center pt-32 pb-10 lg:pt-14 lg:pb-10 hero-parallax">
         <div className="max-w-4xl">
           <div
             className="hero-in inline-block border border-white/60 text-white px-4 py-1.5 rounded-full text-xs font-semibold tracking-[0.18em] mb-6 backdrop-blur-sm"
@@ -30,33 +32,19 @@ export function Hero() {
             CENTRO DE REFERENCIA INTERNACIONAL
           </div>
           <h1
-            className="hero-in text-4xl md:text-5xl lg:text-6xl font-bold mb-5 leading-[1.08]"
+            className="hero-in text-4xl md:text-5xl lg:text-7xl font-bold mb-6 leading-[1.08]"
             style={{ animationDelay: "250ms" }}
           >
             Clínica Dental de Referencia en{" "}
             <span className="underline decoration-4 underline-offset-8">Viladecans</span>
           </h1>
 
-          <div className="hero-in" style={{ animationDelay: "450ms" }}>
-            <p className="text-xl md:text-2xl font-semibold mb-4 leading-snug">
-              La excelencia en odontología empieza por cuidar de ti.
-            </p>
-            <p className="text-base md:text-[17px] text-white/85 mb-2.5 leading-relaxed">
-              En <strong>Clínica Vela Segalà, en Viladecans</strong>, entendemos la odontología como una combinación de
-              conocimiento, precisión, tecnología y atención personalizada.
-            </p>
-            <p className="text-base md:text-[17px] text-white/85 mb-2.5 leading-relaxed">
-              Con más de 25 años de trayectoria, los <strong>doctores Xavier Vela y Maribel Segalà</strong> lideran un equipo
-              de profesionales especializados en ofrecer soluciones integrales para la salud y la estética de tu sonrisa.
-            </p>
-            <p className="text-base md:text-[17px] text-white/75 mb-2.5 leading-relaxed">
-              Nuestra experiencia en <strong>implantología y rehabilitación oral</strong>, junto con nuestra apuesta por la
-              innovación y la formación continuada, nos permite abordar cada caso desde una perspectiva global y personalizada.
-            </p>
-            <p className="text-base md:text-[17px] text-white mb-6 leading-relaxed font-medium">
-              Porque cada sonrisa es única y merece la mejor atención.
-            </p>
-          </div>
+          <p
+            className="hero-in text-xl md:text-3xl font-semibold mb-8 leading-snug text-white/95 max-w-2xl"
+            style={{ animationDelay: "450ms" }}
+          >
+            La excelencia en odontología empieza por cuidar de ti.
+          </p>
 
           <div className="hero-in flex flex-col sm:flex-row gap-4" style={{ animationDelay: "650ms" }}>
             <Link

@@ -11,7 +11,7 @@ export function HeroVideo({ poster, src }: { poster: string; src: string }) {
   const [ready, setReady] = useState(false);
 
   return (
-    <div className="absolute inset-0 overflow-hidden bg-neutral-950" aria-hidden="true">
+    <div className="absolute inset-0 overflow-hidden bg-neutral-950 hero-bg" aria-hidden="true">
       <Image
         src={poster}
         alt=""

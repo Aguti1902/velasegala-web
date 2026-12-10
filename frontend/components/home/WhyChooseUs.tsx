@@ -38,7 +38,7 @@ export function WhyChooseUs() {
 
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
           {WHY_CHOOSE_US.slice(0, 3).map((item, index) => (
-            <Reveal key={index} delay={index * 140} className="h-full">
+            <Reveal key={index} delay={index * 140} direction="zoom" className="h-full">
             <div
               className="h-full hover:-translate-y-2 bg-white/[0.06] backdrop-blur-sm border border-white/15 rounded-2xl p-8 hover:bg-white/10 transition-all duration-300"
             >

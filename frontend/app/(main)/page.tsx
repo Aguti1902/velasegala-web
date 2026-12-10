@@ -7,6 +7,7 @@ import { GoogleReviewsCarousel } from "@/components/reviews/GoogleReviewsCarouse
 import { BlogSection } from "@/components/home/BlogSection";
 import { BeforeAfterGallery } from "@/components/gallery/BeforeAfterGallery";
 import { CTASection } from "@/components/home/CTASection";
+import { HeroStatement } from "@/components/home/HeroStatement";
 import { Reveal } from "@/components/ui/Reveal";
 
 export const metadata: Metadata = {
@@ -19,6 +20,7 @@ export default function HomePage() {
   return (
     <>
       <Hero />
+      <HeroStatement />
       <Reveal><TreatmentsGrid /></Reveal>
       <Reveal><DoctorsSection /></Reveal>
       <Reveal><WhyChooseUs /></Reveal>
