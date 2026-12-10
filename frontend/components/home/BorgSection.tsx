@@ -63,7 +63,8 @@ export function BorgSection() {
               Socios Fundadores de BQDC
             </h3>
             <p className="text-gray-300 leading-relaxed mb-6">
-              Somos <strong>socios fundadores de BQDC</strong> (Barcelona Quality Dental Centers), asociación 
+              Somos <strong>socios fundadores de BQDC</strong> (Barcelona Quality Dental Centers), y el
+              <strong> Dr. Xavier Vela es su presidente</strong>. Una asociación
               que agrupa a las clínicas dentales de referencia en Barcelona que comparten valores de 
               <strong> ética profesional, procesos de calidad certificados y compromiso con la formación 
               continuada</strong>.

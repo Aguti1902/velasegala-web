@@ -17,14 +17,23 @@ export function Hero() {
               Clínica Dental de Referencia en{" "}
               <span className="underline decoration-4">Viladecans</span>
             </h1>
-            <p className="text-lg text-slate-700 mb-6 leading-relaxed">
-              <strong>Clínica dental en Viladecans</strong> con más de 25 años de experiencia internacional en implantología 
-              y estética dental. Los <strong>doctores Xavier Vela y Maribel Segalà</strong> dirigen nuestro equipo de especialistas.
+            <p className="text-xl md:text-2xl font-semibold text-black mb-4 leading-snug">
+              La excelencia en odontología empieza por cuidar de ti.
             </p>
-            <p className="text-base text-slate-600 mb-8 leading-relaxed">
-              Pioneros en la <strong>técnica BOPT en España</strong> y co-fundadores del <strong>BORG Center Barcelona</strong>. 
-              Especialistas en <strong>implantes dentales en Viladecans, ortodoncia invisible, estética dental, prótesis sobre implantes, 
-              periodoncia, odontopediatría y cirugía oral</strong>. Tratamientos personalizados con calidad y servicio de excelencia.
+            <p className="text-base text-slate-700 mb-4 leading-relaxed">
+              En <strong>Clínica Vela Segalà, en Viladecans</strong>, entendemos la odontología como una combinación de
+              conocimiento, precisión, tecnología y atención personalizada.
+            </p>
+            <p className="text-base text-slate-700 mb-4 leading-relaxed">
+              Con más de 25 años de trayectoria, los <strong>doctores Xavier Vela y Maribel Segalà</strong> lideran un equipo
+              de profesionales especializados en ofrecer soluciones integrales para la salud y la estética de tu sonrisa.
+            </p>
+            <p className="text-base text-slate-600 mb-4 leading-relaxed">
+              Nuestra experiencia en <strong>implantología y rehabilitación oral</strong>, junto con nuestra apuesta por la
+              innovación y la formación continuada, nos permite abordar cada caso desde una perspectiva global y personalizada.
+            </p>
+            <p className="text-base text-slate-700 mb-8 leading-relaxed font-medium">
+              Porque cada sonrisa es única y merece la mejor atención.
             </p>
             <div className="flex flex-col sm:flex-row gap-4">
               <Link href="/pedir-cita" className="btn-primary text-center">
