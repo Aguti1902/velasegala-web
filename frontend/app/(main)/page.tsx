@@ -8,6 +8,8 @@ import { BlogSection } from "@/components/home/BlogSection";
 import { BeforeAfterGallery } from "@/components/gallery/BeforeAfterGallery";
 import { CTASection } from "@/components/home/CTASection";
 import { HeroStatement } from "@/components/home/HeroStatement";
+import { TreatmentsMarquee } from "@/components/home/TreatmentsMarquee";
+import { ScrollProgressBar } from "@/components/ui/ScrollProgressBar";
 import { Reveal } from "@/components/ui/Reveal";
 
 export const metadata: Metadata = {
@@ -19,11 +21,13 @@ export const metadata: Metadata = {
 export default function HomePage() {
   return (
     <>
+      <ScrollProgressBar />
       <Hero />
       <HeroStatement />
-      <Reveal><TreatmentsGrid /></Reveal>
-      <Reveal><DoctorsSection /></Reveal>
-      <Reveal><WhyChooseUs /></Reveal>
+      <TreatmentsGrid />
+      <TreatmentsMarquee />
+      <DoctorsSection />
+      <WhyChooseUs />
       <Reveal><BeforeAfterGallery /></Reveal>
       <Reveal><GoogleReviewsCarousel /></Reveal>
       <Reveal><BlogSection /></Reveal>

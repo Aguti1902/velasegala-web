@@ -1,16 +1,6 @@
 import Image from "next/image";
 import { Reveal } from "@/components/ui/Reveal";
 import { WHY_CHOOSE_US } from "@/lib/constants";
-import { Award, Microscope, Gift, CreditCard, Heart, DollarSign } from "lucide-react";
-
-const whyChooseUsIcons = [
-  <Award className="w-10 h-10" key="1" />,
-  <Microscope className="w-10 h-10" key="2" />,
-  <Gift className="w-10 h-10" key="3" />,
-  <CreditCard className="w-10 h-10" key="4" />,
-  <Heart className="w-10 h-10" key="5" />,
-  <DollarSign className="w-10 h-10" key="6" />,
-];
 
 export function WhyChooseUs() {
   return (
@@ -21,40 +11,41 @@ export function WhyChooseUs() {
         fill
         sizes="100vw"
         quality={70}
-        className="object-cover opacity-60"
+        className="object-cover opacity-50"
         aria-hidden="true"
       />
-      <div className="absolute inset-0 bg-gradient-to-b from-black/45 to-black/75" aria-hidden="true" />
+      <div className="absolute inset-0 bg-gradient-to-r from-black/90 via-black/70 to-black/40" aria-hidden="true" />
       <div className="container-custom relative z-10">
-        <div className="text-center mb-12">
-          <h2 className="text-3xl md:text-4xl font-bold text-white mb-4">
-            ¿Por Qué Elegirnos?
-          </h2>
-          <p className="text-lg text-gray-300 max-w-2xl mx-auto">
-            <strong>Clínica dental de referencia en Viladecans</strong> con más de 25 años 
-            cuidando de la salud bucodental de familias en la zona.
-          </p>
-        </div>
-
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-          {WHY_CHOOSE_US.slice(0, 3).map((item, index) => (
-            <Reveal key={index} delay={index * 140} direction="zoom" className="h-full">
-            <div
-              className="h-full hover:-translate-y-2 bg-white/[0.06] backdrop-blur-sm border border-white/15 rounded-2xl p-8 hover:bg-white/10 transition-all duration-300"
-            >
-              <div className="mb-4 p-3 bg-white text-black rounded-xl inline-block">
-                {whyChooseUsIcons[index]}
-              </div>
-              <h3 className="text-xl font-bold text-white mb-3">
-                {item.title}
-              </h3>
-              <p className="text-gray-300 text-sm leading-relaxed line-clamp-4">{item.description}</p>
-            </div>
+        <div className="grid lg:grid-cols-12 gap-10 lg:gap-16">
+          <div className="lg:col-span-5">
+            <Reveal className="lg:sticky lg:top-[170px]">
+              <h2 className="text-4xl md:text-5xl lg:text-6xl font-bold mb-6 leading-[1.05]">
+                ¿Por Qué Elegirnos?
+              </h2>
+              <p className="text-lg text-gray-300 max-w-md">
+                <strong className="text-white">Clínica dental de referencia en Viladecans</strong> con más de 25 años
+                cuidando de la salud bucodental de familias en la zona.
+              </p>
             </Reveal>
-          ))}
+          </div>
+
+          <div className="lg:col-span-7 border-t border-white/20">
+            {WHY_CHOOSE_US.slice(0, 3).map((item, index) => (
+              <Reveal key={index} delay={index * 120}>
+                <div className="group grid grid-cols-[auto_1fr] gap-6 md:gap-10 py-10 border-b border-white/20 transition-colors duration-500 hover:border-white">
+                  <span className="text-5xl md:text-7xl font-bold leading-none text-white/25 tabular-nums transition-colors duration-500 group-hover:text-white">
+                    {String(index + 1).padStart(2, "0")}
+                  </span>
+                  <div>
+                    <h3 className="text-2xl md:text-3xl font-bold mb-3">{item.title}</h3>
+                    <p className="text-gray-300 leading-relaxed">{item.description}</p>
+                  </div>
+                </div>
+              </Reveal>
+            ))}
+          </div>
         </div>
       </div>
     </section>
   );
 }
-

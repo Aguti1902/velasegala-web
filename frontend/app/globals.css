@@ -164,15 +164,35 @@
   .stmt-word { opacity: 0.16; transition: opacity 0.15s linear; }
 
   .reveal[data-dir="zoom"] { transform: translateY(44px) scale(0.93); }
+  /* La foto se descubre como una cortina */
+  .reveal[data-dir="clip"] { opacity: 1; transform: none; }
+  .reveal[data-dir="clip"] > * {
+    clip-path: inset(100% 0 0 0 round 1.25rem);
+    transition: clip-path 1.4s cubic-bezier(0.65, 0, 0.35, 1);
+  }
+  .reveal[data-dir="clip"].is-visible > * { clip-path: inset(0 0 0 0 round 1.25rem); }
+
+  /* Titular de portada: cada palabra sube desde detrás de una máscara */
+  .mask-word { display: inline-block; overflow: hidden; vertical-align: bottom; padding-bottom: 0.12em; margin-bottom: -0.12em; }
+  .mask-word > span { display: inline-block; transform: translateY(110%); animation: wordUp 1.1s cubic-bezier(0.22, 1, 0.36, 1) forwards; }
+  @keyframes wordUp { to { transform: translateY(0); } }
+
+  @keyframes marquee { to { transform: translateX(-100%); } }
+  .animate-marquee { animation: marquee 45s linear infinite; }
+  .text-stroke { color: transparent; -webkit-text-stroke: 1px rgba(255, 255, 255, 0.55); }
 
   @media (scripting: none) {
     .stmt-word { opacity: 1; }
+    .reveal[data-dir="clip"] > * { clip-path: none; }
     .reveal { opacity: 1; transform: none; }
   }
   @media (prefers-reduced-motion: reduce) {
     .reveal { opacity: 1; transform: none; transition: none; }
     .hero-in { opacity: 1; animation: none; }
     .hero-bg, .hero-parallax { transform: none; opacity: 1; }
+    .reveal[data-dir="clip"] > * { clip-path: none; }
+    .mask-word > span { transform: none; animation: none; }
+    .animate-marquee { animation: none; }
     .stmt-word { opacity: 1; }
     .animate-kenburns, .animate-scroll-cue, .animate-floaty { animation: none; }
   }

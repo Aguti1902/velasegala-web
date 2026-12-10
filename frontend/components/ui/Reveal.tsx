@@ -7,7 +7,7 @@ interface RevealProps {
   className?: string;
   /** Retraso en milisegundos (para escalonar tarjetas) */
   delay?: number;
-  direction?: "up" | "left" | "right" | "zoom" | "none";
+  direction?: "up" | "left" | "right" | "zoom" | "clip" | "none";
 }
 
 /**

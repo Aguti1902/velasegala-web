@@ -24,29 +24,34 @@ export function Hero() {
       />
 
       <div className="container-custom relative z-10 flex-1 flex items-center pt-32 pb-10 lg:pt-14 lg:pb-10 hero-parallax">
-        <div className="max-w-4xl">
+        <div className="max-w-5xl">
           <div
             className="hero-in inline-block border border-white/60 text-white px-4 py-1.5 rounded-full text-xs font-semibold tracking-[0.18em] mb-6 backdrop-blur-sm"
             style={{ animationDelay: "100ms" }}
           >
             CENTRO DE REFERENCIA INTERNACIONAL
           </div>
-          <h1
-            className="hero-in text-4xl md:text-5xl lg:text-7xl font-bold mb-6 leading-[1.08]"
-            style={{ animationDelay: "250ms" }}
-          >
-            Clínica Dental de Referencia en{" "}
-            <span className="underline decoration-4 underline-offset-8">Viladecans</span>
+          <h1 className="text-5xl md:text-6xl lg:text-8xl font-bold mb-6 leading-[1.02] tracking-tight">
+            {["Clínica", "Dental", "de", "Referencia", "en"].map((w, i) => (
+              <span key={w} className="mask-word">
+                <span style={{ animationDelay: `${200 + i * 90}ms` }}>{w}&nbsp;</span>
+              </span>
+            ))}
+            <span className="mask-word">
+              <span className="underline decoration-[3px] underline-offset-[10px]" style={{ animationDelay: "650ms" }}>
+                Viladecans
+              </span>
+            </span>
           </h1>
 
           <p
             className="hero-in text-xl md:text-3xl font-semibold mb-8 leading-snug text-white/95 max-w-2xl"
-            style={{ animationDelay: "450ms" }}
+            style={{ animationDelay: "900ms" }}
           >
             La excelencia en odontología empieza por cuidar de ti.
           </p>
 
-          <div className="hero-in flex flex-col sm:flex-row gap-4" style={{ animationDelay: "650ms" }}>
+          <div className="hero-in flex flex-col sm:flex-row gap-4" style={{ animationDelay: "1050ms" }}>
             <Link
               href="/pedir-cita"
               className="inline-flex items-center justify-center px-8 py-3.5 text-[15px] font-semibold tracking-wide text-black bg-white rounded-full hover:-translate-y-0.5 hover:shadow-2xl transition-all duration-300"
@@ -64,7 +69,7 @@ export function Hero() {
       </div>
 
       {/* Barra de cifras */}
-      <div className="hero-in relative z-10 border-t border-white/20 bg-black/35 backdrop-blur-md" style={{ animationDelay: "850ms" }}>
+      <div className="hero-in relative z-10 border-t border-white/20 bg-black/35 backdrop-blur-md" style={{ animationDelay: "1250ms" }}>
         <div className="container-custom">
           <div className="grid grid-cols-3 divide-x divide-white/20">
             {stats.map((s) => (
