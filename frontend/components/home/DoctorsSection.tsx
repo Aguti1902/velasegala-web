@@ -28,7 +28,7 @@ export function DoctorsSection() {
           {/* Texto */}
           <div className="lg:col-span-7">
             <Reveal>
-              <h2 className="text-4xl md:text-5xl lg:text-6xl font-bold text-black mb-6 leading-[1.05]">
+              <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold text-black mb-6 leading-[1.1]">
                 Doctores de Referencia Internacional
               </h2>
               <p className="text-lg text-neutral-700 max-w-2xl leading-relaxed">
@@ -52,7 +52,7 @@ export function DoctorsSection() {
                       />
                     </div>
                     <div>
-                      <h3 className="text-2xl md:text-3xl font-bold text-black mb-2">Dr. Xavier Vela</h3>
+                      <h3 className="text-xl md:text-2xl font-bold text-black mb-2">Dr. Xavier Vela</h3>
                       <p className="text-neutral-700 font-medium mb-1">Co-director de Vela-Segalà Viladecans</p>
                       <p className="text-sm text-neutral-600">Co-fundador de BORG Center Barcelona</p>
                     </div>
@@ -88,7 +88,7 @@ export function DoctorsSection() {
                       />
                     </div>
                     <div>
-                      <h3 className="text-2xl md:text-3xl font-bold text-black mb-2">Dra. Maribel Segalà</h3>
+                      <h3 className="text-xl md:text-2xl font-bold text-black mb-2">Dra. Maribel Segalà</h3>
                       <p className="text-neutral-700 font-medium mb-1">Co-directora de Vela-Segalà Viladecans</p>
                       <p className="text-sm text-neutral-600">Co-fundadora de BORG Center Barcelona</p>
                     </div>

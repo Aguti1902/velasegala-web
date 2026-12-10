@@ -19,7 +19,7 @@ export function WhyChooseUs() {
         <div className="grid lg:grid-cols-12 gap-10 lg:gap-16">
           <div className="lg:col-span-5">
             <Reveal className="lg:sticky lg:top-[170px]">
-              <h2 className="text-4xl md:text-5xl lg:text-6xl font-bold mb-6 leading-[1.05]">
+              <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold mb-6 leading-[1.1]">
                 ¿Por Qué Elegirnos?
               </h2>
               <p className="text-lg text-gray-300 max-w-md">
@@ -33,11 +33,11 @@ export function WhyChooseUs() {
             {WHY_CHOOSE_US.slice(0, 3).map((item, index) => (
               <Reveal key={index} delay={index * 120}>
                 <div className="group grid grid-cols-[auto_1fr] gap-6 md:gap-10 py-10 border-b border-white/20 transition-colors duration-500 hover:border-white">
-                  <span className="text-5xl md:text-7xl font-bold leading-none text-white/25 tabular-nums transition-colors duration-500 group-hover:text-white">
+                  <span className="text-4xl md:text-5xl font-bold leading-none text-white/25 tabular-nums transition-colors duration-500 group-hover:text-white">
                     {String(index + 1).padStart(2, "0")}
                   </span>
                   <div>
-                    <h3 className="text-2xl md:text-3xl font-bold mb-3">{item.title}</h3>
+                    <h3 className="text-xl md:text-2xl font-bold mb-3">{item.title}</h3>
                     <p className="text-gray-300 leading-relaxed">{item.description}</p>
                   </div>
                 </div>

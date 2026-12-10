@@ -82,7 +82,7 @@ export function TreatmentsGrid() {
       >
         <div className="container-custom mb-8">
           <div className="flex flex-col lg:flex-row lg:items-end lg:justify-between gap-6">
-            <h2 className="text-4xl md:text-5xl font-bold leading-[1.05] max-w-xl">
+            <h2 className="text-3xl md:text-4xl font-bold leading-[1.1] max-w-xl">
               Tratamientos Dentales en Viladecans
             </h2>
             <p className="text-base md:text-lg text-white/70 max-w-md">
@@ -124,7 +124,7 @@ export function TreatmentsGrid() {
                 <ArrowUpRight className="h-5 w-5" />
               </span>
               <div className="absolute inset-x-0 bottom-0 p-7">
-                <h3 className="text-2xl md:text-3xl font-bold mb-3 transition-transform duration-500 group-hover:-translate-y-1">
+                <h3 className="text-xl md:text-2xl font-bold mb-3 transition-transform duration-500 group-hover:-translate-y-1">
                   {treatment.name}
                 </h3>
                 <p className="text-sm text-white/75 leading-relaxed line-clamp-3">{treatment.excerpt}</p>
@@ -140,7 +140,7 @@ export function TreatmentsGrid() {
             <span className="flex h-20 w-20 items-center justify-center rounded-full border border-current transition-transform duration-500 group-hover:rotate-45">
               <ArrowUpRight className="h-8 w-8" />
             </span>
-            <span className="text-2xl md:text-3xl font-bold leading-tight">Ver Todos los Tratamientos</span>
+            <span className="text-xl md:text-2xl font-bold leading-tight">Ver Todos los Tratamientos</span>
           </Link>
         </div>
       </div>
