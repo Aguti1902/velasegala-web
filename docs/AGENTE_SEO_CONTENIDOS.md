@@ -105,10 +105,12 @@ funda dental precio
 funda-dental-precio, endodoncia-que-es-precio, invisalign-precio, flemon-dental,
 carillas-dentales-precio, implantes-dentales-precio, implantes-dentales-sin-tornillos,
 periodontitis-piorrea-tratamiento, diastema-separacion-dientes, empaste-dental-precio,
-encias-retraidas-tratamiento, blanqueamiento-dental-precio (20/11), alveolitis-seca (23/11), sonrisa-gingival (25/11), mordida-cruzada (27/11), limpieza-dental-precio (30/11), composite-dental (02/12), mal-aliento-causas (04/12), dientes-amarillos-causas (07/12), lengua-geografica (09/12), puente-dental-precio (11/12), mucocele (14/12),
+encias-retraidas-tratamiento, blanqueamiento-dental-precio (20/11), alveolitis-seca (23/11), sonrisa-gingival (25/11), mordida-cruzada (27/11), limpieza-dental-precio (30/11), composite-dental (02/12), mal-aliento-causas (04/12), dientes-amarillos-causas (07/12), lengua-geografica (09/12), puente-dental-precio (11/12), mucocele (14/12), ferula-de-descarga-precio (16/12),
 además de los 9 canónicos antiguos.
 
-**Prioridad alta (investigación de competencia, 12/11/2026):** ferula-de-descarga-precio (880; ojo, roza el de bruxismo).
+**Prioridad alta:** tonsilolitos y colutorios-tipos-cual-usar (ver abajo).
+
+Para comprobar un artículo en la API: `GET /api/posts/slug/<slug>` (200 = publicado; 404 = programado o inexistente).
 
 **Nuevos temas (auditoría 02/12/2026, gap frente a Abaden, Puigdemasa y Baldrich):**
 tonsilolitos (9.900; enlazar con mal aliento) ·
