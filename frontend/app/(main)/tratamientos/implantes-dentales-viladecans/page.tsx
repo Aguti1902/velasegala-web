@@ -162,7 +162,7 @@ export default function ImplantesDentalesPage() {
 
             <div className="aspect-[4/3] bg-gradient-to-br from-gray-100 to-gray-50 rounded-3xl overflow-hidden shadow-xl relative">
               <Image
-                src="/images/implantes-dentales-viladecans.jpg"
+                src="/images/implante-dental-corona-viladecans.jpg"
                 alt="Implantes Dentales en Viladecans - Clínica Vela-Segalà"
                 fill
                 className="object-cover"
@@ -396,8 +396,8 @@ export default function ImplantesDentalesPage() {
             </div>
             <div className="aspect-[4/3] bg-gradient-to-br from-gray-100 to-gray-50 rounded-3xl overflow-hidden shadow-xl relative">
               <Image
-                src="/images/dentistas-clinica-dental-viladecans.jpg"
-                alt="Doctores analizando un escáner 3D para planificar implantes dentales - Clínica Vela-Segalà"
+                src="/images/tac-3d-paciente-viladecans.jpg"
+                alt="Paciente en el TAC 3D (CBCT) para el estudio previo de implantes dentales - Clínica Vela-Segalà"
                 fill
                 className="object-cover"
               />

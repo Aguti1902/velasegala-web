@@ -10,10 +10,10 @@ import { MAIN_TREATMENTS } from "@/lib/constants";
 const treatmentImages: { [key: string]: string } = {
   "implantes-dentales-viladecans": "/images/implante-dental-modelo-viladecans.jpg",
   "ortodoncia-invisible-viladecans": "/images/ortodoncia-invisalign-viladecans.jpg",
-  "estetica-dental-viladecans": "/images/fotos-resultados-clinica-dental-viladecans.jpg",
-  "blanqueamiento-dental-viladecans": "/images/blanqueamiento-dental-sonrisa (1).jpg",
+  "estetica-dental-viladecans": "/images/diseno-sonrisa-digital-viladecans.jpg",
+  "blanqueamiento-dental-viladecans": "/images/guia-color-blanqueamiento-viladecans.jpg",
   "odontopediatria-viladecans": "/images/odontopediatria-viladecans.jpg",
-  "periodoncia-viladecans": "/images/pariodoncia-viladecans.jpg",
+  "periodoncia-viladecans": "/images/modelo-3d-encias-implante-viladecans.jpg",
 };
 
 /**

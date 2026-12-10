@@ -145,7 +145,7 @@ export default function PeriodonciaPage() {
 
             <div className="aspect-[4/3] bg-gradient-to-br from-gray-100 to-gray-50 rounded-3xl overflow-hidden shadow-xl relative">
               <Image
-                src="/images/pariodoncia-viladecans.jpg"
+                src="/images/modelo-3d-encias-implante-viladecans.jpg"
                 alt="Periodoncia en Viladecans - Tratamiento de Encías - Clínica Vela-Segalà"
                 fill
                 className="object-cover"

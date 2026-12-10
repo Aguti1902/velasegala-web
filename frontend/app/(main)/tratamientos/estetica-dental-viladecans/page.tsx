@@ -145,7 +145,7 @@ export default function EsteticaDentalPage() {
 
             <div className="aspect-[4/3] bg-gradient-to-br from-gray-100 to-gray-50 rounded-3xl overflow-hidden shadow-xl relative">
               <Image
-                src="/images/estetica-dental-viladecans.jpg"
+                src="/images/diseno-sonrisa-digital-viladecans.jpg"
                 alt="Estética Dental en Viladecans - Clínica Vela-Segalà"
                 fill
                 className="object-cover"

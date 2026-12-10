@@ -159,7 +159,7 @@ export default function BlanqueamientoDentalPage() {
 
             <div className="aspect-[4/3] bg-gradient-to-br from-gray-100 to-gray-50 rounded-3xl overflow-hidden shadow-xl relative">
               <Image
-                src="/images/higiene-bucal-viladecans-3.jpg"
+                src="/images/blanqueamiento-sonrisa-paciente-viladecans.jpg"
                 alt="Blanqueamiento Dental en Viladecans - Clínica Vela-Segalà"
                 fill
                 className="object-cover"
