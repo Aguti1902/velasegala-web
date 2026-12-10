@@ -8,6 +8,23 @@ const config: Config = {
   ],
   theme: {
     extend: {
+      // Sombras y esquinas más suaves en toda la web (aspecto más sobrio y profesional)
+      boxShadow: {
+        sm: '0 1px 2px 0 rgb(15 23 42 / 0.04)',
+        DEFAULT: '0 1px 3px 0 rgb(15 23 42 / 0.06)',
+        md: '0 2px 8px -2px rgb(15 23 42 / 0.07)',
+        lg: '0 8px 24px -8px rgb(15 23 42 / 0.10)',
+        xl: '0 16px 40px -12px rgb(15 23 42 / 0.12)',
+        '2xl': '0 24px 56px -16px rgb(15 23 42 / 0.16)',
+      },
+      borderRadius: {
+        xl: '0.75rem',
+        '2xl': '1rem',
+        '3xl': '1.25rem',
+      },
+      borderColor: {
+        DEFAULT: '#e7e5e4',
+      },
       colors: {
         // Colores en blanco y negro para la clínica dental
         primary: {
