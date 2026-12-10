@@ -396,8 +396,8 @@ export default function ImplantesDentalesPage() {
             </div>
             <div className="aspect-[4/3] bg-gradient-to-br from-gray-100 to-gray-50 rounded-3xl overflow-hidden shadow-xl relative">
               <Image
-                src="/images/tecnologia-dentista-viladecans.jpg"
-                alt="Tecnología 3D para implantes dentales - Clínica Vela-Segalà"
+                src="/images/dentistas-clinica-dental-viladecans.jpg"
+                alt="Doctores analizando un escáner 3D para planificar implantes dentales - Clínica Vela-Segalà"
                 fill
                 className="object-cover"
               />

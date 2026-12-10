@@ -1,3 +1,4 @@
+import Image from "next/image";
 import { WHY_CHOOSE_US } from "@/lib/constants";
 import { Award, Microscope, Gift, CreditCard, Heart, DollarSign } from "lucide-react";
 
@@ -12,13 +13,23 @@ const whyChooseUsIcons = [
 
 export function WhyChooseUs() {
   return (
-    <section className="section-padding bg-white">
-      <div className="container-custom">
+    <section className="relative section-padding bg-neutral-950 text-white overflow-hidden">
+      <Image
+        src="/images/dentadura-clinica-dental-viladecans.jpg"
+        alt=""
+        fill
+        sizes="100vw"
+        quality={70}
+        className="object-cover opacity-60"
+        aria-hidden="true"
+      />
+      <div className="absolute inset-0 bg-gradient-to-b from-black/45 to-black/75" aria-hidden="true" />
+      <div className="container-custom relative z-10">
         <div className="text-center mb-12">
-          <h2 className="text-3xl md:text-4xl font-bold text-black mb-4">
+          <h2 className="text-3xl md:text-4xl font-bold text-white mb-4">
             ¿Por Qué Elegirnos?
           </h2>
-          <p className="text-lg text-slate-700 max-w-2xl mx-auto">
+          <p className="text-lg text-gray-300 max-w-2xl mx-auto">
             <strong>Clínica dental de referencia en Viladecans</strong> con más de 25 años 
             cuidando de la salud bucodental de familias en la zona.
           </p>
@@ -28,15 +39,15 @@ export function WhyChooseUs() {
           {WHY_CHOOSE_US.slice(0, 3).map((item, index) => (
             <div
               key={index}
-              className="bg-gradient-to-br from-gray-50 to-white rounded-2xl p-8 shadow-lg hover:shadow-xl transition-all"
+              className="bg-white/[0.06] backdrop-blur-sm border border-white/15 rounded-2xl p-8 hover:bg-white/10 transition-all duration-300"
             >
-              <div className="mb-4 p-3 bg-black text-white rounded-xl inline-block">
+              <div className="mb-4 p-3 bg-white text-black rounded-xl inline-block">
                 {whyChooseUsIcons[index]}
               </div>
-              <h3 className="text-xl font-bold text-black mb-3">
+              <h3 className="text-xl font-bold text-white mb-3">
                 {item.title}
               </h3>
-              <p className="text-slate-600 text-sm leading-relaxed line-clamp-4">{item.description}</p>
+              <p className="text-gray-300 text-sm leading-relaxed line-clamp-4">{item.description}</p>
             </div>
           ))}
         </div>
