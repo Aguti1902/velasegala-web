@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import Image from "next/image";
 import { Breadcrumbs } from "@/components/layout/Breadcrumbs";
 import { MAIN_TREATMENTS } from "@/lib/constants";
 import { ToothIcon } from "@/components/icons/ToothIcon";
@@ -58,6 +59,22 @@ const treatmentIcons: Record<string, React.ReactNode> = {
   "urgencias-dentales-viladecans": <AlertTriangle className="w-12 h-12" />,
 };
 
+// Foto de marca de cada tratamiento
+const treatmentImages: Record<string, string> = {
+  "implantes-dentales-viladecans": "/images/implante-dental-modelo-viladecans.jpg",
+  "ortodoncia-invisible-viladecans": "/images/ortodoncia-invisalign-viladecans.jpg",
+  "estetica-dental-viladecans": "/images/diseno-sonrisa-digital-viladecans.jpg",
+  "blanqueamiento-dental-viladecans": "/images/guia-color-blanqueamiento-viladecans.jpg",
+  "odontopediatria-viladecans": "/images/odontopediatria-viladecans.jpg",
+  "periodoncia-viladecans": "/images/modelo-3d-encias-implante-viladecans.jpg",
+  "endodoncia-viladecans": "/images/endodoncia-viladecans.jpg",
+  "protesis-dentales-viladecans": "/images/dentadura-clinica-dental-viladecans.jpg",
+  "cirugia-oral-viladecans": "/images/cirugia-oral-preparacion-viladecans.jpg",
+  "bruxismo-viladecans": "/images/bruxismo-viladecans.jpg",
+  "limpieza-dental-viladecans": "/images/fotos-2023/0Q1A7793.jpg",
+  "urgencias-dentales-viladecans": "/images/fotos-2026/DSC04759.jpg",
+};
+
 export default function TratamientosPage() {
   return (
     <>
@@ -89,44 +106,56 @@ export default function TratamientosPage() {
       {/* Grid de Tratamientos */}
       <section className="section-padding bg-white">
         <div className="container-custom">
-          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
             {MAIN_TREATMENTS.map((treatment) => (
               <Link
                 key={treatment.slug}
                 href={`/tratamientos/${treatment.slug}`}
-                className="group bg-gradient-to-br from-gray-50 to-white rounded-3xl p-8 shadow-lg hover:shadow-2xl transition-all duration-300 hover:scale-[1.02] border border-gray-100"
+                className="group relative flex flex-col justify-end overflow-hidden rounded-3xl bg-neutral-950 text-white min-h-[460px] p-7"
               >
+                <Image
+                  src={treatmentImages[treatment.slug] || "/images/cabina-dentista-viladecans.jpg"}
+                  alt={`${treatment.name} en Viladecans - Clínica Vela-Segalà`}
+                  fill
+                  sizes="(min-width: 1024px) 33vw, (min-width: 768px) 50vw, 100vw"
+                  quality={70}
+                  className="object-cover transition-transform duration-[1400ms] ease-out group-hover:scale-110"
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-black via-black/60 to-black/10" />
+
                 {/* Icono */}
-                <div className="mb-4 p-4 bg-gray-100 rounded-2xl inline-block group-hover:bg-black group-hover:text-white transition-all">
+                <div className="absolute left-6 top-6 p-3 rounded-2xl border border-white/40 backdrop-blur-sm transition-all duration-500 group-hover:bg-white group-hover:text-black [&_svg]:w-7 [&_svg]:h-7">
                   {treatmentIcons[treatment.slug] || <ToothIcon className="w-12 h-12" />}
                 </div>
 
-                {/* Título */}
-                <h2 className="text-2xl font-bold text-black mb-3 group-hover:text-gray-700 transition-colors">
-                  {treatment.name}
-                </h2>
+                <div className="relative">
+                  {/* Título */}
+                  <h2 className="text-2xl font-bold mb-3 transition-transform duration-500 group-hover:-translate-y-1">
+                    {treatment.name}
+                  </h2>
 
-                {/* Descripción */}
-                <p className="text-slate-600 mb-4 leading-relaxed line-clamp-3">
-                  {treatment.excerpt}
-                </p>
+                  {/* Descripción */}
+                  <p className="text-white/75 text-sm mb-4 leading-relaxed line-clamp-3">
+                    {treatment.excerpt}
+                  </p>
 
-                {/* Keywords principales */}
-                <div className="flex flex-wrap gap-2 mb-4">
-                  {treatment.keywords.slice(0, 2).map((keyword, idx) => (
-                    <span
-                      key={idx}
-                      className="text-xs px-3 py-1 bg-gray-100 text-slate-700 rounded-full"
-                    >
-                      {keyword}
-                    </span>
-                  ))}
-                </div>
+                  {/* Keywords principales */}
+                  <div className="flex flex-wrap gap-2 mb-5">
+                    {treatment.keywords.slice(0, 2).map((keyword, idx) => (
+                      <span
+                        key={idx}
+                        className="text-xs px-3 py-1 border border-white/25 text-white/80 rounded-full"
+                      >
+                        {keyword}
+                      </span>
+                    ))}
+                  </div>
 
-                {/* CTA */}
-                <div className="flex items-center gap-2 text-black font-bold group-hover:gap-4 transition-all">
-                  Más información
-                  <ArrowRight className="w-5 h-5" />
+                  {/* CTA */}
+                  <div className="flex items-center gap-2 font-semibold group-hover:gap-4 transition-all">
+                    Más información
+                    <ArrowRight className="w-5 h-5" />
+                  </div>
                 </div>
               </Link>
             ))}

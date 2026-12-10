@@ -43,12 +43,12 @@ export default async function BlogPage() {
 
   return (
     <>
-      <section className="section-padding bg-gradient-to-b from-white to-gray-50">
+      <section className="pt-12 md:pt-20 pb-6 bg-white">
         <div className="container-custom">
           <Breadcrumbs items={[{ name: "Blog", href: "/blog" }]} />
 
           <div className="mt-8 max-w-3xl">
-            <h1 className="text-4xl md:text-5xl font-bold text-black mb-6">
+            <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-black mb-6 leading-[1.05]">
               Blog de Salud Dental
             </h1>
             <p className="text-xl text-slate-700 leading-relaxed">

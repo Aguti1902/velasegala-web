@@ -3,7 +3,6 @@
 import Link from "next/link";
 import Image from "next/image";
 import { useState, useEffect, useMemo, useCallback } from "react";
-import { Breadcrumbs } from "@/components/layout/Breadcrumbs";
 import { Search, Calendar, Clock, Tag, Folder } from "lucide-react";
 import { formatDate, calculateReadingTime } from "@/lib/utils";
 import Toast from "@/components/ui/Toast";
@@ -36,7 +35,8 @@ export interface Post {
   content: string;
 }
 
-const POSTS_PER_PAGE = 6;
+const POSTS_PER_PAGE = 9;
+const TOP_TAGS = 8;
 
 function BlogImage({ src, alt }: { src: string | null; alt: string }) {
   const [imgError, setImgError] = useState(false);
@@ -57,7 +57,7 @@ function BlogImage({ src, alt }: { src: string | null; alt: string }) {
       src={src}
       alt={alt}
       fill
-      className="object-cover hover:scale-110 transition-transform duration-300"
+      className="object-cover group-hover:scale-110 transition-transform duration-[1200ms] ease-out"
       onError={handleError}
       unoptimized
     />
@@ -71,7 +71,6 @@ export interface BlogListingProps {
 }
 
 export function BlogListing({ posts, categories, tags }: BlogListingProps) {
-  const isLoading = false;
   const [selectedCategory, setSelectedCategory] = useState<string | null>(null);
   const [selectedTags, setSelectedTags] = useState<string[]>([]);
   const [searchQuery, setSearchQuery] = useState("");
@@ -110,13 +109,32 @@ export function BlogListing({ posts, categories, tags }: BlogListingProps) {
     return filtered;
   }, [posts, selectedCategory, selectedTags, searchQuery]);
 
+  const hasFilters = Boolean(selectedCategory || selectedTags.length > 0 || searchQuery);
+
+  // Sin filtros, el artículo más reciente se muestra destacado arriba
+  const featuredPost = !hasFilters && filteredPosts.length > 0 ? filteredPosts[0] : null;
+  const listPosts = featuredPost ? filteredPosts.slice(1) : filteredPosts;
+
   // Calcular paginación
-  const totalPages = Math.ceil(filteredPosts.length / POSTS_PER_PAGE);
+  const totalPages = Math.ceil(listPosts.length / POSTS_PER_PAGE);
   const paginatedPosts = useMemo(() => {
     const startIndex = (currentPage - 1) * POSTS_PER_PAGE;
     const endIndex = startIndex + POSTS_PER_PAGE;
-    return filteredPosts.slice(startIndex, endIndex);
-  }, [filteredPosts, currentPage]);
+    return listPosts.slice(startIndex, endIndex);
+  }, [listPosts, currentPage]);
+
+  // Etiquetas: solo las más usadas a la vista; el resto, bajo "Ver todas"
+  const [showAllTags, setShowAllTags] = useState(false);
+  const sortedTags = useMemo(
+    () =>
+      tags
+        .filter((t) => (t._count?.posts ?? 1) > 0)
+        .sort((x, y) => (y._count?.posts || 0) - (x._count?.posts || 0)),
+    [tags]
+  );
+  const visibleTags = showAllTags
+    ? sortedTags
+    : sortedTags.filter((t, i) => i < TOP_TAGS || selectedTags.includes(t.slug));
 
   // Resetear página cuando cambian los filtros
   useEffect(() => {
@@ -139,272 +157,249 @@ export function BlogListing({ posts, categories, tags }: BlogListingProps) {
 
   const hasActiveFilters = selectedCategory || selectedTags.length > 0 || searchQuery;
 
+  const pill = (active: boolean) =>
+    `px-4 py-2 text-sm rounded-full border transition-all duration-300 ${
+      active
+        ? "bg-black text-white border-black font-semibold"
+        : "bg-transparent border-neutral-300 text-neutral-700 hover:border-black hover:text-black"
+    }`;
+
   return (
     <>
-      {/* Spinner mientras carga — solo afecta al contenido, no al H1 */}
-      {isLoading && (
-        <section className="section-padding bg-white">
-          <div className="container-custom flex items-center justify-center py-24">
-            <div className="text-center">
-              <div className="animate-spin rounded-full h-12 w-12 border-b-2 border-black mx-auto mb-4"></div>
-              <p className="text-gray-600">Cargando artículos...</p>
-            </div>
-          </div>
-        </section>
-      )}
-
-      {/* Blog Content — solo se muestra cuando los datos están cargados */}
-      {!isLoading && <section className="section-padding bg-white">
+      <section className="section-padding bg-white !pt-10">
         <div className="container-custom">
-          <div className="lg:grid lg:grid-cols-12 lg:gap-12">
-            {/* Sidebar */}
-            <aside className="lg:col-span-3 mb-8 lg:mb-0">
-              <div className="sticky top-24 space-y-8">
-                {/* Búsqueda */}
-                <div className="bg-gray-50 rounded-2xl p-6">
-                  <h3 className="text-lg font-bold text-black mb-4 flex items-center gap-2">
-                    <Search className="w-5 h-5" />
-                    Buscar Artículos
-                  </h3>
-                  <input
-                    type="text"
-                    placeholder="Buscar..."
-                    value={searchQuery}
-                    onChange={(e) => setSearchQuery(e.target.value)}
-                    className="w-full px-4 py-2 border border-gray-300 rounded-xl focus:outline-none focus:ring-2 focus:ring-black"
-                  />
-                </div>
+          {/* Barra de filtros */}
+          <div className="mb-12 space-y-6">
+            <div className="flex flex-col lg:flex-row lg:items-center gap-5">
+              <div className="relative lg:w-80 shrink-0">
+                <Search className="absolute left-4 top-1/2 -translate-y-1/2 w-5 h-5 text-neutral-400" />
+                <input
+                  type="text"
+                  placeholder="Buscar..."
+                  aria-label="Buscar Artículos"
+                  value={searchQuery}
+                  onChange={(e) => setSearchQuery(e.target.value)}
+                  className="w-full pl-12 pr-4 py-3 bg-[#f5f2ec] border border-transparent rounded-full focus:outline-none focus:border-black transition-colors"
+                />
+              </div>
 
-                {/* Categorías */}
-                <div className="bg-gray-50 rounded-2xl p-6">
-                  <h3 className="text-lg font-bold text-black mb-4 flex items-center gap-2">
-                    <Folder className="w-5 h-5" />
-                    Categorías
-                  </h3>
-                  <ul className="space-y-2">
-                    {categories.filter((c) => (c._count?.posts ?? 1) > 0).map((category) => (
-                      <li key={category.id}>
-                        <button
-                          onClick={() =>
-                            setSelectedCategory(
-                              selectedCategory === category.slug ? null : category.slug
-                            )
-                          }
-                          className={`w-full text-left px-3 py-2 rounded-lg transition-colors flex items-center justify-between ${
-                            selectedCategory === category.slug
-                              ? "bg-black text-white font-bold"
-                              : "hover:bg-gray-200 text-slate-700"
-                          }`}
-                        >
-                          <span>{category.name}</span>
-                          <span
-                            className={`text-xs px-2 py-0.5 rounded-full ${
-                              selectedCategory === category.slug
-                                ? "bg-white text-black"
-                                : "bg-gray-200 text-slate-600"
-                            }`}
-                          >
-                            {category._count?.posts || 0}
-                          </span>
-                        </button>
-                      </li>
-                    ))}
-                  </ul>
-                </div>
-
-                {/* Etiquetas */}
-                <div className="bg-gray-50 rounded-2xl p-6">
-                  <h3 className="text-lg font-bold text-black mb-4 flex items-center gap-2">
-                    <Tag className="w-5 h-5" />
-                    Etiquetas
-                  </h3>
-                  <div className="flex flex-wrap gap-2">
-                    {tags.filter((t) => (t._count?.posts ?? 1) > 0).map((tag) => (
-                      <button
-                        key={tag.id}
-                        onClick={() => toggleTag(tag.slug)}
-                        className={`px-3 py-1.5 text-sm rounded-full transition-colors ${
-                          selectedTags.includes(tag.slug)
-                            ? "bg-black text-white font-bold"
-                            : "bg-white border border-gray-300 text-slate-700 hover:bg-gray-200"
-                        }`}
-                      >
-                        {tag.name} ({tag._count?.posts || 0})
-                      </button>
-                    ))}
-                  </div>
-                </div>
-
-                {/* Limpiar Filtros */}
-                {hasActiveFilters && (
+              {/* Categorías */}
+              <div className="flex flex-wrap items-center gap-2">
+                <span className="flex items-center gap-1.5 text-sm font-semibold text-black mr-1">
+                  <Folder className="w-4 h-4" />
+                  Categorías
+                </span>
+                {categories.filter((c) => (c._count?.posts ?? 1) > 0).map((category) => (
                   <button
-                    onClick={clearFilters}
-                    className="w-full px-4 py-2 bg-gray-200 text-black rounded-xl font-bold hover:bg-gray-300 transition-colors"
+                    key={category.id}
+                    onClick={() =>
+                      setSelectedCategory(selectedCategory === category.slug ? null : category.slug)
+                    }
+                    className={pill(selectedCategory === category.slug)}
                   >
-                    Limpiar Filtros
+                    {category.name}
+                    <span className="ml-1.5 opacity-60">{category._count?.posts || 0}</span>
+                  </button>
+                ))}
+              </div>
+            </div>
+
+            {/* Etiquetas (solo las más usadas) */}
+            {sortedTags.length > 0 && (
+              <div className="flex flex-wrap items-center gap-2">
+                <span className="flex items-center gap-1.5 text-sm font-semibold text-black mr-1">
+                  <Tag className="w-4 h-4" />
+                  Etiquetas
+                </span>
+                {visibleTags.map((tag) => (
+                  <button
+                    key={tag.id}
+                    onClick={() => toggleTag(tag.slug)}
+                    className={`px-3 py-1.5 text-xs rounded-full border transition-all duration-300 ${
+                      selectedTags.includes(tag.slug)
+                        ? "bg-black text-white border-black font-semibold"
+                        : "border-neutral-200 text-neutral-600 hover:border-black hover:text-black"
+                    }`}
+                  >
+                    {tag.name}
+                  </button>
+                ))}
+                {sortedTags.length > TOP_TAGS && (
+                  <button
+                    onClick={() => setShowAllTags((v) => !v)}
+                    className="px-3 py-1.5 text-xs font-semibold text-black underline underline-offset-4 hover:no-underline"
+                  >
+                    {showAllTags ? "Ver menos" : `Ver todas (${sortedTags.length})`}
                   </button>
                 )}
               </div>
-            </aside>
+            )}
 
-            {/* Posts Grid */}
-            <div className="lg:col-span-9">
-              {/* Filtros activos */}
+            {hasActiveFilters && (
+              <div className="flex flex-wrap items-center gap-3 pt-2">
+                <p className="text-sm text-neutral-600">
+                  <strong>{filteredPosts.length}</strong> artículos encontrados
+                </p>
+                <button
+                  onClick={clearFilters}
+                  className="text-sm font-semibold text-black underline underline-offset-4 hover:no-underline"
+                >
+                  Limpiar Filtros
+                </button>
+              </div>
+            )}
+          </div>
+
+          {filteredPosts.length === 0 ? (
+            <div className="text-center py-16 bg-[#f5f2ec] rounded-3xl">
+              <p className="text-lg text-slate-600 mb-4">
+                {posts.length === 0
+                  ? "Aún no hay artículos publicados."
+                  : "No se encontraron artículos con los filtros seleccionados."}
+              </p>
               {hasActiveFilters && (
-                <div className="mb-6 p-4 bg-gray-50 rounded-xl">
-                  <p className="text-sm text-slate-600 mb-2">
-                    <strong>{filteredPosts.length}</strong> artículos encontrados
-                  </p>
-                  <div className="flex flex-wrap gap-2">
-                    {selectedCategory && (
-                      <span className="inline-flex items-center gap-1 px-3 py-1 bg-black text-white text-sm rounded-full">
-                        {categories.find((c) => c.slug === selectedCategory)?.name}
-                        <button
-                          onClick={() => setSelectedCategory(null)}
-                          className="hover:text-gray-300"
-                        >
-                          ×
-                        </button>
-                      </span>
-                    )}
-                    {selectedTags.map((tagSlug) => {
-                      const tag = tags.find((t) => t.slug === tagSlug);
-                      return (
-                        <span
-                          key={tagSlug}
-                          className="inline-flex items-center gap-1 px-3 py-1 bg-black text-white text-sm rounded-full"
-                        >
-                          {tag?.name}
-                          <button
-                            onClick={() => toggleTag(tagSlug)}
-                            className="hover:text-gray-300"
-                          >
-                            ×
-                          </button>
-                        </span>
-                      );
-                    })}
-                  </div>
-                </div>
-              )}
-
-              {filteredPosts.length === 0 ? (
-                <div className="text-center py-12 bg-gray-50 rounded-2xl">
-                  <p className="text-lg text-slate-600 mb-4">
-                    {posts.length === 0
-                      ? "Aún no hay artículos publicados."
-                      : "No se encontraron artículos con los filtros seleccionados."}
-                  </p>
-                  {hasActiveFilters && (
-                    <button
-                      onClick={clearFilters}
-                      className="px-6 py-3 bg-black text-white rounded-xl font-bold hover:shadow-xl hover:scale-105 transition-all"
-                    >
-                      Ver Todos los Artículos
-                    </button>
-                  )}
-                </div>
-              ) : (
-                <div className="grid md:grid-cols-2 gap-8">
-                  {paginatedPosts.map((post) => (
-                    <article
-                      key={post.id}
-                      className="bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300 hover:scale-[1.02]"
-                    >
-                      {/* Image */}
-                      <Link href={`/blog/${post.slug}`}>
-                        <div className="aspect-video bg-gradient-to-br from-gray-100 to-gray-50 overflow-hidden relative">
-                          <BlogImage src={post.featuredImage} alt={post.title} />
-                        </div>
-                      </Link>
-
-                      {/* Content */}
-                      <div className="p-6">
-                        {/* Categories */}
-                        {post.categories.length > 0 && (
-                          <div className="flex flex-wrap gap-2 mb-3">
-                            {post.categories.slice(0, 2).map((category) => (
-                              <span
-                                key={category.id}
-                                className="text-xs bg-gray-100 text-slate-700 px-3 py-1 rounded-full font-medium"
-                              >
-                                {category.name}
-                              </span>
-                            ))}
-                          </div>
-                        )}
-
-                        {/* Title */}
-                        <Link href={`/blog/${post.slug}`}>
-                          <h2 className="text-xl font-bold text-black mb-3 hover:text-gray-700 transition-colors line-clamp-2">
-                            {post.title}
-                          </h2>
-                        </Link>
-
-                        {/* Excerpt */}
-                        {post.excerpt && (
-                          <p className="text-slate-600 mb-4 line-clamp-3 text-sm leading-relaxed">
-                            {post.excerpt}
-                          </p>
-                        )}
-
-                        {/* Meta */}
-                        <div className="flex items-center justify-between text-sm text-slate-500 pt-4 border-t border-gray-200">
-                          <span className="flex items-center gap-1">
-                            <Calendar className="w-4 h-4" />
-                            {formatDate(post.publishAt)}
-                          </span>
-                          <span className="flex items-center gap-1">
-                            <Clock className="w-4 h-4" />
-                            {calculateReadingTime(post.content)} min
-                          </span>
-                        </div>
-                      </div>
-                    </article>
-                  ))}
-                </div>
-              )}
-
-              {/* Paginación */}
-              {totalPages > 1 && (
-                <div className="mt-12 flex items-center justify-center gap-2">
-                  <button
-                    onClick={() => setCurrentPage((prev) => Math.max(prev - 1, 1))}
-                    disabled={currentPage === 1}
-                    className="px-4 py-2 rounded-lg border border-gray-300 hover:bg-gray-50 disabled:opacity-50 disabled:cursor-not-allowed transition-colors"
-                  >
-                    Anterior
-                  </button>
-
-                  <div className="flex gap-2">
-                    {Array.from({ length: totalPages }, (_, i) => i + 1).map((page) => (
-                      <button
-                        key={page}
-                        onClick={() => setCurrentPage(page)}
-                        className={`px-4 py-2 rounded-lg font-medium transition-colors ${
-                          currentPage === page
-                            ? "bg-black text-white"
-                            : "border border-gray-300 hover:bg-gray-50"
-                        }`}
-                      >
-                        {page}
-                      </button>
-                    ))}
-                  </div>
-
-                  <button
-                    onClick={() => setCurrentPage((prev) => Math.min(prev + 1, totalPages))}
-                    disabled={currentPage === totalPages}
-                    className="px-4 py-2 rounded-lg border border-gray-300 hover:bg-gray-50 disabled:opacity-50 disabled:cursor-not-allowed transition-colors"
-                  >
-                    Siguiente
-                  </button>
-                </div>
+                <button onClick={clearFilters} className="btn-primary">
+                  Ver Todos los Artículos
+                </button>
               )}
             </div>
-          </div>
+          ) : (
+            <>
+              {/* Artículo destacado */}
+              {featuredPost && currentPage === 1 && (
+                <article className="group mb-14 grid lg:grid-cols-2 gap-8 lg:gap-12 items-center">
+                  <Link href={`/blog/${featuredPost.slug}`} className="block">
+                    <div className="aspect-[16/10] bg-neutral-200 overflow-hidden relative rounded-3xl">
+                      <BlogImage src={featuredPost.featuredImage} alt={featuredPost.title} />
+                    </div>
+                  </Link>
+                  <div>
+                    {featuredPost.categories.length > 0 && (
+                      <div className="flex flex-wrap gap-2 mb-4">
+                        {featuredPost.categories.slice(0, 2).map((category) => (
+                          <span
+                            key={category.id}
+                            className="text-xs border border-neutral-900 text-neutral-900 px-3 py-1 rounded-full font-semibold tracking-wide uppercase"
+                          >
+                            {category.name}
+                          </span>
+                        ))}
+                      </div>
+                    )}
+                    <Link href={`/blog/${featuredPost.slug}`}>
+                      <h2 className="text-3xl md:text-4xl font-bold text-black mb-4 leading-[1.15] group-hover:underline decoration-2 underline-offset-4">
+                        {featuredPost.title}
+                      </h2>
+                    </Link>
+                    {featuredPost.excerpt && (
+                      <p className="text-slate-600 mb-6 line-clamp-4 text-lg leading-relaxed">
+                        {featuredPost.excerpt}
+                      </p>
+                    )}
+                    <div className="flex items-center gap-6 text-sm text-slate-500">
+                      <span className="flex items-center gap-1.5">
+                        <Calendar className="w-4 h-4" />
+                        {formatDate(featuredPost.publishAt)}
+                      </span>
+                      <span className="flex items-center gap-1.5">
+                        <Clock className="w-4 h-4" />
+                        {calculateReadingTime(featuredPost.content)} min
+                      </span>
+                    </div>
+                  </div>
+                </article>
+              )}
+
+              <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-x-8 gap-y-12">
+                {paginatedPosts.map((post) => (
+                  <article key={post.id} className="group">
+                    <Link href={`/blog/${post.slug}`} className="block">
+                      <div className="aspect-[4/3] bg-neutral-200 overflow-hidden relative rounded-3xl transition-transform duration-500 group-hover:-translate-y-2">
+                        <BlogImage src={post.featuredImage} alt={post.title} />
+                      </div>
+                    </Link>
+
+                    <div className="pt-5 px-1">
+                      {post.categories.length > 0 && (
+                        <div className="flex flex-wrap gap-2 mb-3">
+                          {post.categories.slice(0, 2).map((category) => (
+                            <span
+                              key={category.id}
+                              className="text-xs bg-[#f5f2ec] text-slate-700 px-3 py-1 rounded-full font-medium"
+                            >
+                              {category.name}
+                            </span>
+                          ))}
+                        </div>
+                      )}
+
+                      <Link href={`/blog/${post.slug}`}>
+                        <h2 className="text-xl font-bold text-black mb-3 line-clamp-2 group-hover:underline decoration-2 underline-offset-4">
+                          {post.title}
+                        </h2>
+                      </Link>
+
+                      {post.excerpt && (
+                        <p className="text-slate-600 mb-4 line-clamp-3 text-sm leading-relaxed">
+                          {post.excerpt}
+                        </p>
+                      )}
+
+                      <div className="flex items-center gap-5 text-sm text-slate-500">
+                        <span className="flex items-center gap-1">
+                          <Calendar className="w-4 h-4" />
+                          {formatDate(post.publishAt)}
+                        </span>
+                        <span className="flex items-center gap-1">
+                          <Clock className="w-4 h-4" />
+                          {calculateReadingTime(post.content)} min
+                        </span>
+                      </div>
+                    </div>
+                  </article>
+                ))}
+              </div>
+            </>
+          )}
+
+          {/* Paginación */}
+          {totalPages > 1 && (
+            <div className="mt-16 flex items-center justify-center gap-2">
+              <button
+                onClick={() => setCurrentPage((prev) => Math.max(prev - 1, 1))}
+                disabled={currentPage === 1}
+                className="px-5 py-2 rounded-full border border-neutral-300 hover:border-black disabled:opacity-40 disabled:cursor-not-allowed transition-colors"
+              >
+                Anterior
+              </button>
+
+              <div className="flex gap-2">
+                {Array.from({ length: totalPages }, (_, i) => i + 1).map((page) => (
+                  <button
+                    key={page}
+                    onClick={() => setCurrentPage(page)}
+                    className={`w-10 h-10 rounded-full font-medium transition-colors ${
+                      currentPage === page
+                        ? "bg-black text-white"
+                        : "border border-neutral-300 hover:border-black"
+                    }`}
+                  >
+                    {page}
+                  </button>
+                ))}
+              </div>
+
+              <button
+                onClick={() => setCurrentPage((prev) => Math.min(prev + 1, totalPages))}
+                disabled={currentPage === totalPages}
+                className="px-5 py-2 rounded-full border border-neutral-300 hover:border-black disabled:opacity-40 disabled:cursor-not-allowed transition-colors"
+              >
+                Siguiente
+              </button>
+            </div>
+          )}
         </div>
-      </section>}
+      </section>
 
       {/* Toasts */}
       {toasts.map((toast) => (

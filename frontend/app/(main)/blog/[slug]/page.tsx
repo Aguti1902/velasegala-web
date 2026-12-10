@@ -2,6 +2,7 @@ import { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import { BlogFeaturedImage } from "@/components/blog/BlogFeaturedImage";
+import { ScrollProgressBar } from "@/components/ui/ScrollProgressBar";
 import { notFound } from "next/navigation";
 import { Breadcrumbs } from "@/components/layout/Breadcrumbs";
 import { Calendar, Clock, Tag, Folder, ArrowLeft, ArrowRight, Sparkles } from "lucide-react";
@@ -213,6 +214,7 @@ export default async function BlogPostPage({
       {faqs.length > 0 && <FAQSchema faqs={faqs} />}
 
       {/* Hero - Solo Breadcrumbs y Back Button */}
+      <ScrollProgressBar />
       <section className="pt-8 pb-4 bg-gradient-to-b from-white to-gray-50">
         <div className="container-custom">
           <Breadcrumbs
