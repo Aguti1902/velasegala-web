@@ -1,20 +1,12 @@
 import Link from "next/link";
-import Image from "next/image";
+import { ParallaxImage } from "@/components/ui/ParallaxImage";
 import { CLINIC_INFO } from "@/lib/constants";
 import { CreditCard, Clock, Phone } from "lucide-react";
 
 export function CTASection() {
   return (
     <section className="relative section-padding bg-neutral-950 text-white overflow-hidden">
-      <Image
-        src="/images/cabina-dentista-viladecans.jpg"
-        alt=""
-        fill
-        sizes="100vw"
-        quality={70}
-        className="object-cover opacity-40"
-        aria-hidden="true"
-      />
+      <ParallaxImage src="/images/fotos-2023/0Q1A7761.jpg" className="opacity-45" />
       <div className="absolute inset-0 bg-gradient-to-b from-black/70 via-black/60 to-black/80" aria-hidden="true" />
       <div className="container-custom relative z-10">
         <div className="max-w-3xl mx-auto text-center">

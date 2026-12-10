@@ -7,7 +7,8 @@ import { GoogleReviewsCarousel } from "@/components/reviews/GoogleReviewsCarouse
 import { BlogSection } from "@/components/home/BlogSection";
 import { BeforeAfterGallery } from "@/components/gallery/BeforeAfterGallery";
 import { CTASection } from "@/components/home/CTASection";
-import { VideoShowcase } from "@/components/home/VideoShowcase";
+import { ParallaxGallery } from "@/components/home/ParallaxGallery";
+import { BorgShowcase } from "@/components/home/BorgShowcase";
 import { HeroStatement } from "@/components/home/HeroStatement";
 import { TreatmentsMarquee } from "@/components/home/TreatmentsMarquee";
 import { ScrollProgressBar } from "@/components/ui/ScrollProgressBar";
@@ -25,11 +26,12 @@ export default function HomePage() {
     <>
       <ScrollProgressBar />
       <Hero />
-      <VideoShowcase src="/videos/VelaSegala_2024_Edit.mov" poster="/images/cabina-dentista-viladecans-5.jpg" />
       <HeroStatement />
+      <ParallaxGallery />
       <TreatmentsGrid />
       <TreatmentsMarquee />
       <DoctorsSection />
+      <BorgShowcase />
       <WhyChooseUs />
       <PhotoStrip className="bg-[#f5f2ec]" />
       <Reveal><BeforeAfterGallery /></Reveal>

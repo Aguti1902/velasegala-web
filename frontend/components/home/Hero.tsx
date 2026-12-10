@@ -17,8 +17,12 @@ export function Hero() {
   return (
     <section id="hero-section" className="relative isolate overflow-hidden text-white min-h-[100svh] lg:min-h-[calc(100svh-120px)] flex flex-col">
       <ScrollProgressVar />
-      {/* Fondo: foto de la clínica con zoom lento */}
-      <HeroVideo poster="/images/recepcion-clinica-viladecans.jpg" />
+      {/* Fondo: vídeo de la clínica (la foto se ve mientras carga) */}
+      <HeroVideo
+        src="/videos/vela-segala-clinica.mp4"
+        srcMobile="/videos/vela-segala-clinica-movil.mp4"
+        poster="/images/video-clinica-poster.jpg"
+      />
 
       <div className="container-custom relative z-10 flex-1 flex items-center pt-32 pb-10 lg:pt-14 lg:pb-10 hero-parallax">
         <div className="max-w-5xl">
