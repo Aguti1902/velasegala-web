@@ -1,4 +1,5 @@
 import Image from "next/image";
+import { Reveal } from "@/components/ui/Reveal";
 import { WHY_CHOOSE_US } from "@/lib/constants";
 import { Award, Microscope, Gift, CreditCard, Heart, DollarSign } from "lucide-react";
 
@@ -37,9 +38,9 @@ export function WhyChooseUs() {
 
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
           {WHY_CHOOSE_US.slice(0, 3).map((item, index) => (
+            <Reveal key={index} delay={index * 140} className="h-full">
             <div
-              key={index}
-              className="bg-white/[0.06] backdrop-blur-sm border border-white/15 rounded-2xl p-8 hover:bg-white/10 transition-all duration-300"
+              className="h-full hover:-translate-y-2 bg-white/[0.06] backdrop-blur-sm border border-white/15 rounded-2xl p-8 hover:bg-white/10 transition-all duration-300"
             >
               <div className="mb-4 p-3 bg-white text-black rounded-xl inline-block">
                 {whyChooseUsIcons[index]}
@@ -49,6 +50,7 @@ export function WhyChooseUs() {
               </h3>
               <p className="text-gray-300 text-sm leading-relaxed line-clamp-4">{item.description}</p>
             </div>
+            </Reveal>
           ))}
         </div>
       </div>

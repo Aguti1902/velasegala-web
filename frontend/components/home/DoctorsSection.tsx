@@ -18,7 +18,7 @@ export function DoctorsSection() {
 
         <div className="grid md:grid-cols-2 gap-8 mb-12">
           {/* Dr. Xavier Vela */}
-          <div className="bg-gradient-to-br from-gray-50 to-white rounded-2xl p-8 shadow-lg hover:shadow-2xl transition-shadow">
+          <div className="bg-stone-50 border border-stone-200 rounded-2xl p-8 hover:bg-white hover:-translate-y-1 hover:shadow-xl transition-all duration-500">
             <div className="flex items-start gap-6 mb-6">
               <div className="w-24 h-24 rounded-full overflow-hidden shadow-xl flex-shrink-0 relative">
                 <Image
@@ -58,7 +58,7 @@ export function DoctorsSection() {
           </div>
 
           {/* Dra. Maribel Segalà */}
-          <div className="bg-gradient-to-br from-gray-50 to-white rounded-2xl p-8 shadow-lg hover:shadow-2xl transition-shadow">
+          <div className="bg-stone-50 border border-stone-200 rounded-2xl p-8 hover:bg-white hover:-translate-y-1 hover:shadow-xl transition-all duration-500">
             <div className="flex items-start gap-6 mb-6">
               <div className="w-24 h-24 rounded-full overflow-hidden shadow-xl flex-shrink-0 relative">
                 <Image

@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { MAIN_TREATMENTS } from "@/lib/constants";
 import { Drill, Smile, Sparkles, Droplet, Baby, Heart, Activity, Boxes, AlertCircle, ChevronRight, Scissors, ShieldAlert, SparklesIcon } from "lucide-react";
+import { Reveal } from "@/components/ui/Reveal";
 import { ToothIcon } from "@/components/icons/ToothIcon";
 
 // Mapa de iconos por tratamiento
@@ -21,7 +22,7 @@ const treatmentIcons: { [key: string]: React.ReactNode } = {
 
 export function TreatmentsGrid() {
   return (
-    <section className="section-padding bg-gray-50">
+    <section className="section-padding bg-gradient-to-b from-stone-50 to-white">
       <div className="container-custom">
         <div className="text-center mb-12">
           <h2 className="text-3xl md:text-4xl font-bold text-black mb-4">
@@ -33,20 +34,25 @@ export function TreatmentsGrid() {
         </div>
 
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-          {MAIN_TREATMENTS.slice(0, 6).map((treatment) => (
-            <Link
-              key={treatment.slug}
-              href={`/tratamientos/${treatment.slug}`}
-              className="group bg-white rounded-2xl p-8 shadow-lg hover:shadow-2xl hover:scale-105 transition-all duration-300"
-            >
-              <div className="mb-4 p-3 bg-gray-50 rounded-xl inline-block group-hover:bg-black group-hover:text-white transition-all">
-                {treatmentIcons[treatment.slug]}
-              </div>
-              <h3 className="text-xl font-bold text-black mb-3">
-                {treatment.name}
-              </h3>
-              <p className="text-slate-600 text-sm leading-relaxed line-clamp-3">{treatment.excerpt}</p>
-            </Link>
+          {MAIN_TREATMENTS.slice(0, 6).map((treatment, i) => (
+            <Reveal key={treatment.slug} delay={(i % 3) * 120} className="h-full">
+              <Link
+                href={`/tratamientos/${treatment.slug}`}
+                className="group relative flex h-full flex-col overflow-hidden bg-white rounded-2xl p-8 border border-stone-200 hover:border-black hover:bg-neutral-950 hover:-translate-y-2 hover:shadow-2xl transition-all duration-500"
+              >
+                <span className="absolute right-6 top-5 text-5xl font-bold text-stone-100 group-hover:text-white/10 transition-colors duration-500 select-none">
+                  {String(i + 1).padStart(2, "0")}
+                </span>
+                <div className="relative mb-5 p-3 bg-stone-100 rounded-xl inline-block self-start group-hover:bg-white group-hover:text-black group-hover:rotate-6 group-hover:scale-110 transition-all duration-500">
+                  {treatmentIcons[treatment.slug]}
+                </div>
+                <h3 className="relative text-xl font-bold text-black group-hover:text-white mb-3 transition-colors duration-500">
+                  {treatment.name}
+                </h3>
+                <p className="relative text-slate-600 group-hover:text-gray-300 text-sm leading-relaxed line-clamp-3 transition-colors duration-500">{treatment.excerpt}</p>
+                <ChevronRight className="relative mt-auto pt-0 w-6 h-6 self-end text-stone-300 group-hover:text-white group-hover:translate-x-1 transition-all duration-500" />
+              </Link>
+            </Reveal>
           ))}
         </div>
 
