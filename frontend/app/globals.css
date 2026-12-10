@@ -179,7 +179,7 @@
 
   @keyframes marquee { to { transform: translateX(-100%); } }
   .animate-marquee { animation: marquee 45s linear infinite; }
-  .text-stroke { color: transparent; -webkit-text-stroke: 1px rgba(255, 255, 255, 0.55); }
+  .animate-marquee-slow { animation: marquee 70s linear infinite; }
 
   @media (scripting: none) {
     .stmt-word { opacity: 1; }
@@ -192,7 +192,7 @@
     .hero-bg, .hero-parallax { transform: none; opacity: 1; }
     .reveal[data-dir="clip"] > * { clip-path: none; }
     .mask-word > span { transform: none; animation: none; }
-    .animate-marquee { animation: none; }
+    .animate-marquee, .animate-marquee-slow { animation: none; }
     .stmt-word { opacity: 1; }
     .animate-kenburns, .animate-scroll-cue, .animate-floaty { animation: none; }
   }

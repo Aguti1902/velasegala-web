@@ -11,6 +11,7 @@ import { VideoShowcase } from "@/components/home/VideoShowcase";
 import { HeroStatement } from "@/components/home/HeroStatement";
 import { TreatmentsMarquee } from "@/components/home/TreatmentsMarquee";
 import { ScrollProgressBar } from "@/components/ui/ScrollProgressBar";
+import { PhotoStrip } from "@/components/home/PhotoStrip";
 import { Reveal } from "@/components/ui/Reveal";
 
 export const metadata: Metadata = {
@@ -30,6 +31,7 @@ export default function HomePage() {
       <TreatmentsMarquee />
       <DoctorsSection />
       <WhyChooseUs />
+      <PhotoStrip className="bg-[#f5f2ec]" />
       <Reveal><BeforeAfterGallery /></Reveal>
       <Reveal><GoogleReviewsCarousel /></Reveal>
       <Reveal><BlogSection /></Reveal>
