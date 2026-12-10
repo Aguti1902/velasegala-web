@@ -547,20 +547,6 @@ export default function ClinicaPage() {
               <div className="text-center">
                 <div className="aspect-[3/4] bg-black rounded-2xl overflow-hidden mb-4 relative">
                   <Image
-                    src="/images/dr-Albert-Ferre-Periodoncista.jpg"
-                    alt="Dr. Albert Ferré"
-                    fill
-                    className="object-cover"
-                  />
-                </div>
-                <h4 className="font-bold text-lg mb-1">Dr. Albert Ferré</h4>
-                <p className="text-sm text-gray-400 mb-1">Número de colegiado</p>
-                <p className="text-sm text-gray-300">Periodoncia</p>
-              </div>
-
-              <div className="text-center">
-                <div className="aspect-[3/4] bg-black rounded-2xl overflow-hidden mb-4 relative">
-                  <Image
                     src="/images/dra-Angeles-Pias-ortodoncia.jpg"
                     alt="Dra. Ángeles Pias"
                     fill
