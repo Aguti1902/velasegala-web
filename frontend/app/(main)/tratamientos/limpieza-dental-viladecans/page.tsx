@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import Image from "next/image";
 import { Breadcrumbs } from "@/components/layout/Breadcrumbs";
 import { FAQSchema } from "@/components/seo/FAQSchema";
 import { CLINIC_INFO } from "@/lib/constants";
@@ -66,7 +67,7 @@ export default function LimpiezaDentalPage() {
       <FAQSchema faqs={TREATMENT_FAQS} />
 
       {/* Hero */}
-      <section className="section-padding bg-gradient-to-b from-white to-gray-50">
+      <section className="section-padding page-hero">
         <div className="container-custom">
           <Breadcrumbs
             items={[
@@ -140,8 +141,14 @@ export default function LimpiezaDentalPage() {
               </div>
             </div>
 
-            <div className="aspect-[4/3] bg-gradient-to-br from-blue-100 to-cyan-50 rounded-3xl overflow-hidden shadow-xl relative flex items-center justify-center">
-              <Droplets className="w-32 h-32 text-blue-600" />
+            <div className="aspect-[4/3] bg-neutral-900 rounded-3xl overflow-hidden shadow-xl relative">
+              <Image
+                src="/images/fotos-2026/DSC05343.jpg"
+                alt="Limpieza Dental en Viladecans - Higienista con una paciente en la Clínica Vela-Segalà"
+                fill
+                className="object-cover"
+                priority
+              />
             </div>
           </div>
         </div>

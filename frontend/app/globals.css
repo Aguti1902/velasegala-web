@@ -204,6 +204,34 @@
   main .rounded-3xl.overflow-hidden img { transition: transform 1.4s cubic-bezier(0.22, 1, 0.36, 1); }
   main .rounded-3xl.overflow-hidden:hover img { transform: scale(1.05); }
 
+  /* Cabecera oscura de las páginas interiores (mismo lenguaje que la portada) */
+  .page-hero {
+    position: relative;
+    overflow: hidden;
+    color: #fff;
+    background:
+      radial-gradient(900px 520px at 85% -10%, rgba(255, 255, 255, 0.10), transparent 65%),
+      radial-gradient(700px 420px at -10% 110%, rgba(255, 255, 255, 0.06), transparent 60%),
+      #0a0a0a;
+  }
+  .page-hero .text-black, .page-hero .text-slate-900, .page-hero .text-gray-900, .page-hero strong { color: #fff; }
+  .page-hero .text-slate-700, .page-hero .text-slate-600, .page-hero .text-gray-700, .page-hero .text-gray-600 { color: rgba(255, 255, 255, 0.78); }
+  .page-hero .text-slate-500, .page-hero .text-slate-400, .page-hero .text-gray-500 { color: rgba(255, 255, 255, 0.55); }
+  .page-hero a:hover { color: #fff; }
+  .page-hero .border-neutral-900 { border-color: rgba(255, 255, 255, 0.6); color: #fff; }
+  .page-hero .btn-primary { background: #fff; color: #0a0a0a; }
+  .page-hero .btn-primary:hover { background: #fff; color: #0a0a0a; }
+  .page-hero .btn-secondary { background: transparent; color: #fff; border-color: rgba(255, 255, 255, 0.6); }
+  .page-hero .btn-secondary:hover { background: #fff; color: #0a0a0a; border-color: #fff; }
+  /* Cajas claras dentro de la cabecera -> cristal translúcido */
+  .page-hero .rounded-2xl:not(.overflow-hidden), .page-hero .rounded-xl:not(.overflow-hidden):not(a):not(button) {
+    background: rgba(255, 255, 255, 0.06) !important;
+    border: 1px solid rgba(255, 255, 255, 0.15) !important;
+    box-shadow: none !important;
+  }
+  .page-hero .rounded-3xl.overflow-hidden { box-shadow: 0 40px 80px -30px rgba(0, 0, 0, 0.8); }
+  .page-hero .border-gray-200, .page-hero .border-gray-300, .page-hero .border-t, .page-hero .border-r, .page-hero .border-l, .page-hero .border-b { border-color: rgba(255, 255, 255, 0.18); }
+
   /* Cabecera de cada página interior: el contenido entra escalonado al cargar */
   main > section:first-child:not(#hero-section) h1 { animation: heroIn 1s cubic-bezier(0.22, 1, 0.36, 1) 0.1s both; }
   main > section:first-child:not(#hero-section) h1 ~ * { animation: heroIn 1s cubic-bezier(0.22, 1, 0.36, 1) 0.3s both; }

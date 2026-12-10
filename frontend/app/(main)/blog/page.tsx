@@ -43,7 +43,7 @@ export default async function BlogPage() {
 
   return (
     <>
-      <section className="pt-12 md:pt-20 pb-6 bg-white">
+      <section className="pt-12 md:pt-20 pb-14 md:pb-20 page-hero">
         <div className="container-custom">
           <Breadcrumbs items={[{ name: "Blog", href: "/blog" }]} />
 

@@ -70,7 +70,7 @@ export default function BlanqueamientoDentalPage() {
       <FAQSchema faqs={TREATMENT_FAQS} />
 
       {/* Hero */}
-      <section className="section-padding bg-gradient-to-b from-white to-gray-50">
+      <section className="section-padding page-hero">
         <div className="container-custom">
           <Breadcrumbs
             items={[
