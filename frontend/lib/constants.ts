@@ -56,7 +56,7 @@ export const SITE_CONFIG = {
   url: getDefaultSiteUrl(),
   name: CLINIC_INFO.name,
   description:
-    "Clínica dental en Viladecans especializada en implantes dentales, ortodoncia invisible, estética dental y más. Primera visita gratuita. Tu dentista de confianza.",
+    "Clínica dental en Viladecans especializada en implantes dentales, ortodoncia invisible, estética dental y más. Tu dentista de confianza con más de 25 años de experiencia.",
 };
 
 // Configuración de API
@@ -163,9 +163,9 @@ export const WHY_CHOOSE_US = [
       "Equipamiento de vanguardia incluyendo escáner intraoral 3D, radiografía digital, microscopio dental y tecnología CAD/CAM para tratamientos más precisos, rápidos y cómodos. Invertimos constantemente en tecnología para ofrecer los mejores resultados a nuestros pacientes de Viladecans.",
   },
   {
-    title: "Primera Visita Dental Gratuita",
+    title: "Presupuesto Sin Compromiso",
     description:
-      "Ofrecemos una primera visita completamente gratuita que incluye exploración completa, diagnóstico profesional y presupuesto detallado sin compromiso. Queremos que conozcas el estado de tu salud dental antes de tomar cualquier decisión sobre tu tratamiento.",
+      "Realizamos una exploración completa y te entregamos un presupuesto detallado y personalizado antes de iniciar cualquier tratamiento. Queremos que conozcas el estado de tu salud dental y todas las opciones disponibles para tomar la mejor decisión.",
   },
   {
     title: "Financiación Flexible Sin Intereses",
@@ -212,9 +212,9 @@ export const TESTIMONIALS = [
 // FAQs generales
 export const GENERAL_FAQS = [
   {
-    question: "¿La primera visita es realmente gratuita?",
+    question: "¿Cómo funciona el primer contacto con la clínica?",
     answer:
-      "Sí, la primera visita es completamente gratuita e incluye una revisión completa, diagnóstico y presupuesto sin compromiso. Queremos que conozcas el estado de tu salud dental antes de tomar cualquier decisión.",
+      "Realizamos una revisión completa con diagnóstico y presupuesto personalizado sin compromiso. Queremos que conozcas el estado de tu salud dental y todas las opciones de tratamiento antes de tomar cualquier decisión.",
   },
   {
     question: "¿Ofrecen financiación para los tratamientos?",

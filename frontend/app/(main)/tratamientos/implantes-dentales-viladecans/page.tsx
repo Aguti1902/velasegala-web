@@ -11,7 +11,7 @@ const TREATMENT_FAQS = [
   {
     question: "¿Cuánto cuesta un implante dental en Viladecans?",
     answer:
-      "El precio de un implante dental en nuestra clínica de Viladecans depende del tipo de implante, la marca (Straumann, Nobel Biocare), si es necesario realizar injerto de hueso y el tipo de corona. Utilizamos únicamente implantes de marcas premium con certificación internacional. En la primera visita te daremos un presupuesto detallado y personalizado sin compromiso, adaptado a tu caso específico.",
+      "El precio de un implante dental en nuestra clínica de Viladecans depende del tipo de implante, la marca Klockner, si es necesario realizar injerto de hueso y el tipo de corona. Utilizamos únicamente implantes de marcas premium con certificación internacional. En la primera visita te daremos un presupuesto detallado y personalizado sin compromiso, adaptado a tu caso específico.",
   },
   {
     question: "¿Cuánto dura el tratamiento de implantes dentales?",
@@ -26,7 +26,7 @@ const TREATMENT_FAQS = [
   {
     question: "¿Cuánto duran los implantes dentales?",
     answer:
-      "Con una buena higiene oral y revisiones periódicas en nuestra clínica de Viladecans, los implantes dentales pueden durar toda la vida. La tasa de éxito supera el 95% a 10 años. Los implantes Straumann y Nobel Biocare que utilizamos tienen estudios científicos que demuestran su durabilidad superior a 20 años. Es fundamental mantener una buena salud bucodental y acudir a las revisiones anuales.",
+      "Con una buena higiene oral y revisiones periódicas en nuestra clínica de Viladecans, los implantes dentales pueden durar toda la vida. La tasa de éxito supera el 95% a 10 años. Los implantes Klockner que utilizamos tienen estudios científicos que avalan su durabilidad superior a 20 años. Es fundamental mantener una buena salud bucodental y acudir a las revisiones anuales.",
   },
   {
     question: "¿Ofrecen financiación para implantes dentales?",
@@ -36,7 +36,7 @@ const TREATMENT_FAQS = [
   {
     question: "¿Qué marcas de implantes dentales utilizan?",
     answer:
-      "En nuestra clínica dental de Viladecans utilizamos únicamente implantes dentales de las marcas líderes mundiales: Straumann (Suiza), Nobel Biocare (Suecia) y Zimmer (EEUU). Estas marcas ofrecen las mayores garantías de éxito, la mejor osteointegración y estudios científicos con más de 30 años de seguimiento. Todas ellas con certificación internacional y garantías de por vida.",
+      "En nuestra clínica dental de Viladecans utilizamos únicamente implantes dentales de la marca Klockner, líder europeo en implantología. Klockner ofrece las mayores garantías de éxito, una osteointegración superior y estudios científicos con más de 30 años de seguimiento, con certificación internacional y garantías de por vida.",
   },
   {
     question: "¿Puedo ponerme dientes el mismo día?",
@@ -51,7 +51,7 @@ export const metadata: Metadata = {
   },
   title: { absolute: "Implantes Dentales en Viladecans | Especialistas Vela-Segalà" },
   description:
-    `Implantes dentales en Viladecans con el Dr. Xavier Vela, eminencia en implantología. Especialistas con +25 años de experiencia. Marcas premium Straumann y Nobel Biocare. Técnica BOPT. Primera visita gratuita. Financiación sin intereses. Dientes en el día. Sedación consciente disponible. Llama al ${CLINIC_INFO.phoneDisplay}`,
+    `Implantes dentales en Viladecans con el Dr. Xavier Vela, eminencia en implantología. Especialistas con +25 años de experiencia. Implantes Klockner, referente europeo. Técnica BOPT. Financiación sin intereses. Dientes en el día. Sedación consciente disponible. Llama al ${CLINIC_INFO.phoneDisplay}`,
   keywords: [
     "implantes dentales viladecans",
     "implantología viladecans",
@@ -60,7 +60,7 @@ export const metadata: Metadata = {
     "cuanto cuesta un implante dental viladecans",
     "dentista implantes viladecans",
     "clinica implantes viladecans",
-    "implantes straumann viladecans",
+    "implantes klockner viladecans",
     "implantes carga inmediata viladecans",
     "dientes en el dia viladecans",
     "sedacion consciente implantes",
@@ -68,7 +68,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Implantes Dentales en Viladecans | Especialistas Vela-Segalà",
     description:
-      "Recupera tus dientes con implantes dentales de calidad premium. Dr. Xavier Vela, eminencia en implantología. +25 años de experiencia. Primera visita gratuita.",
+      "Recupera tus dientes con implantes dentales de calidad premium. Dr. Xavier Vela, eminencia en implantología. +25 años de experiencia.",
     images: ["/images/implantes-dentales-viladecans.jpg"],
   },
 };
@@ -125,7 +125,7 @@ export default function ImplantesDentalesPage() {
                 <div className="space-y-2 text-[13px]">
                   <div className="flex items-start gap-2">
                     <CheckCircle className="w-4 h-4 flex-shrink-0 mt-0.5" />
-                    <span className="leading-tight"><strong>Primera visita y diagnóstico 3D gratuito</strong></span>
+                    <span className="leading-tight"><strong>Diagnóstico 3D y presupuesto sin compromiso</strong></span>
                   </div>
                   <div className="flex items-start gap-2">
                     <CheckCircle className="w-4 h-4 flex-shrink-0 mt-0.5" />
@@ -133,7 +133,7 @@ export default function ImplantesDentalesPage() {
                   </div>
                   <div className="flex items-start gap-2">
                     <CheckCircle className="w-4 h-4 flex-shrink-0 mt-0.5" />
-                    <span className="leading-tight">Implantes premium Straumann y Nobel Biocare</span>
+                    <span className="leading-tight">Implantes Klockner — referente europeo</span>
                   </div>
                   <div className="flex items-start gap-2">
                     <CheckCircle className="w-4 h-4 flex-shrink-0 mt-0.5" />

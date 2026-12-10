@@ -8,7 +8,7 @@ export function LocalBusinessSchema() {
     name: CLINIC_INFO.name,
     legalName: CLINIC_INFO.legalName,
     description:
-      "Clínica dental en Viladecans especializada en implantes dentales, ortodoncia invisible, estética dental, blanqueamiento, odontopediatría y más. Primera visita gratuita.",
+      "Clínica dental en Viladecans especializada en implantes dentales, ortodoncia invisible, estética dental, blanqueamiento, odontopediatría y más.",
     image: `${SITE_CONFIG.url}/images/instalaciones-vela-segala.webp`,
     logo: `${SITE_CONFIG.url}/images/Logos/Logo.png`,
     url: SITE_CONFIG.url,

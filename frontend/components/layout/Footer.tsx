@@ -24,7 +24,7 @@ export function Footer() {
             <p className="text-sm mb-4 leading-relaxed text-gray-300">
               <strong>Clínica dental en Viladecans</strong> con más de {new Date().getFullYear() - parseInt(CLINIC_INFO.founded)} años 
               de experiencia. Tu dentista de confianza en Viladecans para implantes dentales, ortodoncia invisible, 
-              estética dental y todos los tratamientos que necesitas. Primera visita gratuita.
+              estética dental y todos los tratamientos que necesitas.
             </p>
             <div className="flex gap-4">
               <a

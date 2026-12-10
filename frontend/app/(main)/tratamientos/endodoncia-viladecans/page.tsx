@@ -45,7 +45,7 @@ export const metadata: Metadata = {
   },
   title: { absolute: "Endodoncia en Viladecans | Tratamiento de Conductos" },
   description:
-    "Endodoncia en Viladecans. Tratamiento de conductos sin dolor con microscopio dental. Salva tus dientes con éxito superior al 95%. Primera visita gratuita.",
+    "Endodoncia en Viladecans. Tratamiento de conductos sin dolor con microscopio dental. Salva tus dientes con éxito superior al 95%.",
   keywords: [
     "endodoncia viladecans",
     "tratamiento conductos viladecans",
@@ -56,7 +56,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Endodoncia en Viladecans | Tratamiento de Conductos",
     description:
-      "Salva tus dientes con endodoncia. Tratamiento de conductos sin dolor. Microscopio dental para máxima precisión. Primera visita gratuita.",
+      "Salva tus dientes con endodoncia. Tratamiento de conductos sin dolor. Microscopio dental para máxima precisión.",
     images: ["/images/endodoncia-viladecans.jpg"],
   },
 };
@@ -112,7 +112,7 @@ export default function EndodonciaPage() {
                 <div className="space-y-2 text-sm text-slate-700">
                   <div className="flex items-center gap-2">
                     <CheckCircle className="w-4 h-4 flex-shrink-0" />
-                    Primera visita y diagnóstico gratuito
+                    Diagnóstico y presupuesto sin compromiso
                   </div>
                   <div className="flex items-center gap-2">
                     <CheckCircle className="w-4 h-4 flex-shrink-0" />
@@ -378,7 +378,7 @@ export default function EndodonciaPage() {
           </div>
           <p className="mt-6 text-sm text-gray-400">
             <MapPin className="w-4 h-4 inline mr-1" />
-            {CLINIC_INFO.address.street}, {CLINIC_INFO.address.city} • Primera visita gratuita • Microscopio dental
+            {CLINIC_INFO.address.street}, {CLINIC_INFO.address.city} • Microscopio dental
           </p>
         </div>
       </section>

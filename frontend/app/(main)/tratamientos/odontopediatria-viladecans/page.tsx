@@ -45,7 +45,7 @@ export const metadata: Metadata = {
   },
   title: { absolute: "Odontopediatría en Viladecans | Dentista para Niños" },
   description:
-    "Odontopediatría en Viladecans. Dentista para niños y bebés. Ambiente adaptado, prevención de caries y técnicas gentiles. Primera visita gratuita.",
+    "Odontopediatría en Viladecans. Dentista para niños y bebés. Ambiente adaptado, prevención de caries y técnicas gentiles.",
   keywords: [
     "odontopediatría viladecans",
     "dentista infantil viladecans",
@@ -57,7 +57,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Odontopediatría en Viladecans | Dentista para Niños",
     description:
-      "Cuidado dental especializado para niños y bebés. Ambiente adaptado y técnicas específicas. Primera visita gratuita.",
+      "Cuidado dental especializado para niños y bebés. Ambiente adaptado y técnicas específicas.",
     images: ["/images/odontopediatria-viladecans.jpg"],
   },
 };
@@ -103,7 +103,7 @@ export default function OdontopediatriaPage() {
                 <div className="mb-4">
                   <div className="flex items-center gap-2 text-sm text-slate-600 mb-1">
                     <Clock className="w-4 h-4" />
-                    Primera visita recomendada
+                    Revisión recomendada
                   </div>
                   <div className="text-3xl font-bold text-black">
                     1 año
@@ -113,7 +113,7 @@ export default function OdontopediatriaPage() {
                 <div className="space-y-2 text-sm text-slate-700">
                   <div className="flex items-center gap-2">
                     <CheckCircle className="w-4 h-4 flex-shrink-0" />
-                    Primera visita gratuita para niños
+                    Ambiente adaptado para los más pequeños
                   </div>
                   <div className="flex items-center gap-2">
                     <CheckCircle className="w-4 h-4 flex-shrink-0" />
@@ -348,7 +348,7 @@ export default function OdontopediatriaPage() {
           </div>
           <p className="mt-6 text-sm text-gray-400">
             <MapPin className="w-4 h-4 inline mr-1" />
-            {CLINIC_INFO.address.street}, {CLINIC_INFO.address.city} • Primera visita gratuita • Ambiente adaptado
+            {CLINIC_INFO.address.street}, {CLINIC_INFO.address.city} • Ambiente adaptado
           </p>
         </div>
       </section>

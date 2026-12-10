@@ -45,7 +45,7 @@ export const metadata: Metadata = {
   },
   title: { absolute: "Estética Dental en Viladecans | Carillas y Diseño de Sonrisa" },
   description:
-    "Estética dental en Viladecans. Carillas de porcelana, diseño de sonrisa digital DSD y blanqueamiento. Especialistas con +25 años. Primera visita gratuita.",
+    "Estética dental en Viladecans. Carillas de porcelana, diseño de sonrisa digital DSD y blanqueamiento. Especialistas con +25 años.",
   keywords: [
     "estética dental viladecans",
     "carillas dentales viladecans",
@@ -57,7 +57,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Estética Dental en Viladecans | Carillas y Diseño de Sonrisa",
     description:
-      "Transforma tu sonrisa con estética dental. Carillas de porcelana, diseño digital DSD. Especialistas con +25 años. Primera visita gratuita.",
+      "Transforma tu sonrisa con estética dental. Carillas de porcelana, diseño digital DSD. Especialistas con +25 años.",
     images: ["/images/estetica-dental-viladecans.jpg"],
   },
 };
@@ -117,7 +117,7 @@ export default function EsteticaDentalPage() {
                   </div>
                   <div className="flex items-center gap-2">
                     <CheckCircle className="w-4 h-4 flex-shrink-0" />
-                    Primera visita y diseño digital gratuito
+                    Diseño digital y presupuesto sin compromiso
                   </div>
                   <div className="flex items-center gap-2">
                     <CheckCircle className="w-4 h-4 flex-shrink-0" />

@@ -45,7 +45,7 @@ export const metadata: Metadata = {
   },
   title: { absolute: "Blanqueamiento Dental en Viladecans | Clínica Vela-Segalà" },
   description:
-    `Blanqueamiento dental profesional en Viladecans. Tecnología LED avanzada. Dientes varios tonos más blancos en 1 sesión. Primera visita gratuita. Tratamiento seguro e indoloro. Llama al ${CLINIC_INFO.phoneDisplay}`,
+    `Blanqueamiento dental profesional en Viladecans. Tecnología LED avanzada. Dientes varios tonos más blancos en 1 sesión. Tratamiento seguro e indoloro. Llama al ${CLINIC_INFO.phoneDisplay}`,
   keywords: [
     "blanqueamiento dental viladecans",
     "blanqueamiento dental profesional viladecans",
@@ -59,7 +59,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Blanqueamiento Dental en Viladecans | Clínica Vela-Segalà",
     description:
-      "Consigue una sonrisa más blanca y brillante. Blanqueamiento dental profesional con resultados inmediatos. Primera visita gratuita.",
+      "Consigue una sonrisa más blanca y brillante. Blanqueamiento dental profesional con resultados inmediatos.",
     images: ["/images/estetica-dental-viladecans.jpg"],
   },
 };
@@ -123,7 +123,7 @@ export default function BlanqueamientoDentalPage() {
                 <div className="space-y-2 text-[13px]">
                   <div className="flex items-start gap-2">
                     <CheckCircle className="w-4 h-4 flex-shrink-0 mt-0.5" />
-                    <span className="leading-tight"><strong>Primera visita y valoración gratuita</strong></span>
+                    <span className="leading-tight"><strong>Valoración y presupuesto sin compromiso</strong></span>
                   </div>
                   <div className="flex items-start gap-2">
                     <CheckCircle className="w-4 h-4 flex-shrink-0 mt-0.5" />
@@ -647,7 +647,7 @@ export default function BlanqueamientoDentalPage() {
           </p>
           <p className="text-base mb-8 text-gray-300 max-w-2xl mx-auto">
             <strong>Blanqueamiento dental profesional en Viladecans</strong>. Tecnología LED avanzada. Resultados 
-            inmediatos en una sesión. Tratamiento seguro, indoloro y efectivo. Primera visita y valoración gratuita.
+            inmediatos en una sesión. Tratamiento seguro, indoloro y efectivo. Valoración y presupuesto sin compromiso.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Link

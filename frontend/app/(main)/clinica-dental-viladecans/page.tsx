@@ -271,7 +271,7 @@ export default function ClinicaPage() {
             </h3>
             <p className="text-gray-300 max-w-2xl mx-auto leading-relaxed">
               Utilizamos únicamente <strong>materiales dentales certificados de las mejores marcas internacionales</strong>: 
-              implantes Straumann y Nobel Biocare, ortodoncia Invisalign, porcelanas alemanas y japonesas. Todos nuestros 
+              implantes Klockner, ortodoncia Invisalign, porcelanas alemanas y japonesas. Todos nuestros 
               materiales cuentan con certificación CE y garantías del fabricante.
             </p>
           </div>

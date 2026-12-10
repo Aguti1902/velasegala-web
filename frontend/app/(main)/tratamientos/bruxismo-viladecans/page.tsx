@@ -45,7 +45,7 @@ export const metadata: Metadata = {
   },
   title: { absolute: "Tratamiento del Bruxismo en Viladecans | Férula de Descarga" },
   description:
-    "Bruxismo en Viladecans. Férulas de descarga personalizadas. Protege tus dientes y alivia el dolor mandibular. Primera visita gratuita. Clínica Vela-Segalà.",
+    "Bruxismo en Viladecans. Férulas de descarga personalizadas. Protege tus dientes y alivia el dolor mandibular. Clínica Vela-Segalà.",
   keywords: [
     "bruxismo viladecans",
     "férula descarga viladecans",
@@ -56,7 +56,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Tratamiento del Bruxismo en Viladecans | Férula de Descarga",
     description:
-      "Protege tus dientes del bruxismo con férulas de descarga personalizadas. Alivia el dolor y el desgaste dental. Primera visita gratuita.",
+      "Protege tus dientes del bruxismo con férulas de descarga personalizadas. Alivia el dolor y el desgaste dental.",
     images: ["/images/bruxismo-viladecans.jpg"],
   },
 };
@@ -112,7 +112,7 @@ export default function BruxismoPage() {
                 <div className="space-y-2 text-sm text-slate-700">
                   <div className="flex items-center gap-2">
                     <CheckCircle className="w-4 h-4 flex-shrink-0" />
-                    Primera visita y diagnóstico gratuito
+                    Diagnóstico y presupuesto sin compromiso
                   </div>
                   <div className="flex items-center gap-2">
                     <CheckCircle className="w-4 h-4 flex-shrink-0" />
@@ -381,7 +381,7 @@ export default function BruxismoPage() {
           </div>
           <p className="mt-6 text-sm text-gray-400">
             <MapPin className="w-4 h-4 inline mr-1" />
-            {CLINIC_INFO.address.street}, {CLINIC_INFO.address.city} • Primera visita gratuita • Férulas personalizadas
+            {CLINIC_INFO.address.street}, {CLINIC_INFO.address.city} • Férulas personalizadas
           </p>
         </div>
       </section>

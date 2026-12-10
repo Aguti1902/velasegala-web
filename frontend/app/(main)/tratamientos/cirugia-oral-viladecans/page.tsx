@@ -55,7 +55,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Cirugía Oral en Viladecans | Muelas del Juicio e Injertos",
     description:
-      "Cirugía oral especializada. Extracción de muelas del juicio, injertos de hueso y elevación de seno. Cirugía mínimamente invasiva. Primera visita gratuita.",
+      "Cirugía oral especializada. Extracción de muelas del juicio, injertos de hueso y elevación de seno. Cirugía mínimamente invasiva.",
     images: ["/images/tecnologia-clinica-dental-viladecans.jpg"],
   },
 };
@@ -110,7 +110,7 @@ export default function CirugiaOralPage() {
                 <div className="space-y-2 text-sm text-slate-700">
                   <div className="flex items-center gap-2">
                     <CheckCircle className="w-4 h-4 flex-shrink-0" />
-                    Primera visita y diagnóstico gratuito
+                    Diagnóstico y presupuesto sin compromiso
                   </div>
                   <div className="flex items-center gap-2">
                     <CheckCircle className="w-4 h-4 flex-shrink-0" />
@@ -417,7 +417,7 @@ export default function CirugiaOralPage() {
           </div>
           <p className="mt-6 text-sm text-gray-400">
             <MapPin className="w-4 h-4 inline mr-1" />
-            {CLINIC_INFO.address.street}, {CLINIC_INFO.address.city} • Primera visita gratuita • TAC dental 3D
+            {CLINIC_INFO.address.street}, {CLINIC_INFO.address.city} • TAC dental 3D
           </p>
         </div>
       </section>

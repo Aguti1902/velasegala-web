@@ -28,8 +28,7 @@ export function TreatmentsGrid() {
             Tratamientos Dentales en Viladecans
           </h2>
           <p className="text-lg text-slate-700 max-w-2xl mx-auto">
-            <strong>Especialistas en cada área</strong> de la odontología con tecnología avanzada y 
-            <strong> primera visita gratuita</strong>. Tratamientos personalizados para toda la familia.
+            <strong>Especialistas en cada área</strong> de la odontología con tecnología avanzada. Tratamientos personalizados para toda la familia.
           </p>
         </div>
 

@@ -45,7 +45,7 @@ export const metadata: Metadata = {
   },
   title: { absolute: "Prótesis Dentales en Viladecans | Fijas y Removibles" },
   description:
-    "Prótesis dentales en Viladecans. Fijas sobre implantes, removibles y coronas de zirconio. Recupera funcionalidad y estética dental. Primera visita gratuita.",
+    "Prótesis dentales en Viladecans. Fijas sobre implantes, removibles y coronas de zirconio. Recupera funcionalidad y estética dental.",
   keywords: [
     "prótesis dentales viladecans",
     "prótesis sobre implantes viladecans",
@@ -56,7 +56,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Prótesis Dentales en Viladecans | Fijas y Removibles",
     description:
-      "Recupera funcionalidad y estética con prótesis dentales. Prótesis fijas sobre implantes y removibles. Primera visita gratuita.",
+      "Recupera funcionalidad y estética con prótesis dentales. Prótesis fijas sobre implantes y removibles.",
     images: ["/images/implantes-dentales-protesis-viladecans.jpg"],
   },
 };
@@ -112,7 +112,7 @@ export default function ProtesisDentalesPage() {
                 <div className="space-y-2 text-sm text-slate-700">
                   <div className="flex items-center gap-2">
                     <CheckCircle className="w-4 h-4 flex-shrink-0" />
-                    Primera visita y presupuesto gratuito
+                    Presupuesto personalizado sin compromiso
                   </div>
                   <div className="flex items-center gap-2">
                     <CheckCircle className="w-4 h-4 flex-shrink-0" />
@@ -364,7 +364,7 @@ export default function ProtesisDentalesPage() {
           </div>
           <p className="mt-6 text-sm text-gray-400">
             <MapPin className="w-4 h-4 inline mr-1" />
-            {CLINIC_INFO.address.street}, {CLINIC_INFO.address.city} • Primera visita gratuita • Financiación disponible
+            {CLINIC_INFO.address.street}, {CLINIC_INFO.address.city} • Financiación disponible
           </p>
         </div>
       </section>

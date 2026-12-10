@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { CLINIC_INFO } from "@/lib/constants";
-import { Gift, CreditCard, Clock } from "lucide-react";
+import { CreditCard, Clock, Phone } from "lucide-react";
 
 export function CTASection() {
   return (
@@ -11,7 +11,7 @@ export function CTASection() {
             Pide tu Cita en Viladecans
           </h2>
           <p className="text-xl mb-8 text-gray-200">
-            <strong>Primera visita gratuita</strong> con diagnóstico completo y presupuesto sin compromiso.
+            Diagnóstico completo y presupuesto sin compromiso. Te atendemos en 24-48h.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Link
@@ -31,8 +31,8 @@ export function CTASection() {
           {/* Beneficios */}
           <div className="flex flex-wrap justify-center gap-6 mt-8 pt-8 border-t border-gray-700">
             <div className="flex items-center gap-2 text-sm">
-              <Gift className="w-5 h-5" />
-              <span>Primera Visita Gratuita</span>
+              <Phone className="w-5 h-5" />
+              <span>+25 Años de Experiencia</span>
             </div>
             <div className="flex items-center gap-2 text-sm">
               <CreditCard className="w-5 h-5" />

@@ -45,7 +45,7 @@ export const metadata: Metadata = {
   },
   title: { absolute: "Periodoncia en Viladecans | Tratamiento de Encías y Piorrea" },
   description:
-    "Periodoncia en Viladecans. Tratamiento de encías, gingivitis y periodontitis. Especialistas en salud periodontal. Primera visita gratuita.",
+    "Periodoncia en Viladecans. Tratamiento de encías, gingivitis y periodontitis. Especialistas en salud periodontal.",
   keywords: [
     "periodoncia viladecans",
     "tratamiento encías viladecans",
@@ -57,7 +57,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Periodoncia en Viladecans | Tratamiento de Encías y Piorrea",
     description:
-      "Tratamiento especializado de encías y enfermedades periodontales. Salva tus dientes con periodoncia. Primera visita gratuita.",
+      "Tratamiento especializado de encías y enfermedades periodontales. Salva tus dientes con periodoncia.",
     images: ["/images/pariodoncia-viladecans.jpg"],
   },
 };
@@ -113,7 +113,7 @@ export default function PeriodonciaPage() {
                 <div className="space-y-2 text-sm text-slate-700">
                   <div className="flex items-center gap-2">
                     <CheckCircle className="w-4 h-4 flex-shrink-0" />
-                    Primera visita y diagnóstico gratuito
+                    Diagnóstico y presupuesto sin compromiso
                   </div>
                   <div className="flex items-center gap-2">
                     <CheckCircle className="w-4 h-4 flex-shrink-0" />
@@ -357,7 +357,7 @@ export default function PeriodonciaPage() {
           </div>
           <p className="mt-6 text-sm text-gray-400">
             <MapPin className="w-4 h-4 inline mr-1" />
-            {CLINIC_INFO.address.street}, {CLINIC_INFO.address.city} • Primera visita gratuita • Periodoncista especializado
+            {CLINIC_INFO.address.street}, {CLINIC_INFO.address.city} • Periodoncista especializado
           </p>
         </div>
       </section>
