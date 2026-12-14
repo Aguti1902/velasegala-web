@@ -12,7 +12,7 @@ export const metadata: Metadata = {
   },
   title: { absolute: "Pedir Cita | Clínica Dental Vela-Segalà Viladecans" },
   description:
-    `Pide tu cita en nuestra clínica dental de Viladecans. Diagnóstico completo y plan de tratamiento personalizado. Llámanos al ${CLINIC_INFO.phoneDisplay} o rellena el formulario online.`,
+    `Pide cita con tu dentista en Viladecans. Diagnóstico completo y plan de tratamiento personalizado. Llama al ${CLINIC_INFO.phoneDisplay} o reserva online.`,
   keywords: [
     "pedir cita dentista viladecans",
     "cita dentista viladecans",

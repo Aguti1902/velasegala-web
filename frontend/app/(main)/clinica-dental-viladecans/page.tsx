@@ -12,7 +12,7 @@ export const metadata: Metadata = {
   },
   title: { absolute: "Clínica Dental en Viladecans | Dentistas Vela-Segalà" },
   description:
-    `Clínica dental en Viladecans con más de 25 años de experiencia. Especialistas en implantes dentales, ortodoncia invisible y estética dental. ${CLINIC_INFO.address.street}, 08840 Viladecans. Tel: ${CLINIC_INFO.phoneDisplay}.`,
+    "Clínica dental en Viladecans con más de 25 años de experiencia. Conoce al equipo, las instalaciones y la tecnología de Vela-Segalà. Pide tu cita.",
   keywords: [
     "clínica dental viladecans",
     "dentista viladecans",

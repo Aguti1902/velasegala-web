@@ -3,6 +3,7 @@ import Link from "next/link";
 import Image from "next/image";
 import { Breadcrumbs } from "@/components/layout/Breadcrumbs";
 import { FAQSchema } from "@/components/seo/FAQSchema";
+import { ServiceSchema } from "@/components/seo/ServiceSchema";
 import { CLINIC_INFO } from "@/lib/constants";
 import { Drill, CheckCircle, Clock, Shield, Award, Calendar, Users, Microscope, Activity, ChevronRight, Phone, MapPin, Smile, Heart, Zap, Star } from "lucide-react";
 import { BeforeAfterSlider } from "@/components/ui/BeforeAfterSlider";
@@ -51,7 +52,7 @@ export const metadata: Metadata = {
   },
   title: { absolute: "Implantes Dentales en Viladecans | Especialistas Vela-Segalà" },
   description:
-    `Implantes dentales en Viladecans con el Dr. Xavier Vela, eminencia en implantología. Especialistas con +25 años de experiencia. Implantes Klockner, referente europeo. Técnica BOPT. Financiación sin intereses. Dientes en el día. Sedación consciente disponible. Llama al ${CLINIC_INFO.phoneDisplay}`,
+    "Implantes dentales en Viladecans con el Dr. Xavier Vela: más de 25 años de experiencia, implantes Klockner, carga inmediata y dientes fijos en el día.",
   keywords: [
     "implantes dentales viladecans",
     "implantología viladecans",
@@ -77,6 +78,11 @@ export default function ImplantesDentalesPage() {
   return (
     <>
       <FAQSchema faqs={TREATMENT_FAQS} />
+      <ServiceSchema
+        name="Implantes Dentales en Viladecans"
+        description={String(metadata.description ?? "")}
+        path="/tratamientos/implantes-dentales-viladecans"
+      />
 
       {/* Hero */}
       <section className="section-padding page-hero">

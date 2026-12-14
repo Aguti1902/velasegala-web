@@ -11,7 +11,7 @@ export const metadata: Metadata = {
   },
   title: { absolute: "Contacto - Clínica Dental Vela-Segalà Viladecans" },
   description:
-    `Contacta con nuestra clínica dental en Viladecans. ${CLINIC_INFO.address.street}, ${CLINIC_INFO.address.city}. Teléfono: ${CLINIC_INFO.phoneDisplay}. Email: ${CLINIC_INFO.email}.`,
+    `Contacta con la Clínica Dental Vela-Segalà en Viladecans: ${CLINIC_INFO.address.street}. Teléfono ${CLINIC_INFO.phoneDisplay}. Horario y cómo llegar.`,
   keywords: [
     "contacto clínica dental viladecans",
     "dentista viladecans contacto",

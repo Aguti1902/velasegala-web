@@ -3,6 +3,7 @@ import Link from "next/link";
 import Image from "next/image";
 import { Breadcrumbs } from "@/components/layout/Breadcrumbs";
 import { FAQSchema } from "@/components/seo/FAQSchema";
+import { ServiceSchema } from "@/components/seo/ServiceSchema";
 import { CLINIC_INFO } from "@/lib/constants";
 import { Sparkles, CheckCircle, Clock, Shield, Award, Smile, Sun, ChevronRight, Phone, MapPin, Star } from "lucide-react";
 
@@ -45,7 +46,7 @@ export const metadata: Metadata = {
   },
   title: { absolute: "Blanqueamiento Dental en Viladecans | Clínica Vela-Segalà" },
   description:
-    `Blanqueamiento dental profesional en Viladecans. Tecnología LED avanzada. Dientes varios tonos más blancos en 1 sesión. Tratamiento seguro e indoloro. Llama al ${CLINIC_INFO.phoneDisplay}`,
+    `Blanqueamiento dental profesional en Viladecans: dientes varios tonos más blancos en una sesión, de forma segura. Llama al ${CLINIC_INFO.phoneDisplay}.`,
   keywords: [
     "blanqueamiento dental viladecans",
     "blanqueamiento dental profesional viladecans",
@@ -68,6 +69,11 @@ export default function BlanqueamientoDentalPage() {
   return (
     <>
       <FAQSchema faqs={TREATMENT_FAQS} />
+      <ServiceSchema
+        name="Blanqueamiento Dental en Viladecans"
+        description={String(metadata.description ?? "")}
+        path="/tratamientos/blanqueamiento-dental-viladecans"
+      />
 
       {/* Hero */}
       <section className="section-padding page-hero">

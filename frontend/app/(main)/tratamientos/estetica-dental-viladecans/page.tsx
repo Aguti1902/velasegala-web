@@ -3,6 +3,7 @@ import Link from "next/link";
 import Image from "next/image";
 import { Breadcrumbs } from "@/components/layout/Breadcrumbs";
 import { FAQSchema } from "@/components/seo/FAQSchema";
+import { ServiceSchema } from "@/components/seo/ServiceSchema";
 import { CLINIC_INFO } from "@/lib/constants";
 import { Sparkles, CheckCircle, Clock, Shield, Award, Calendar, Users, Smile, ChevronRight, Phone, MapPin } from "lucide-react";
 
@@ -66,6 +67,11 @@ export default function EsteticaDentalPage() {
   return (
     <>
       <FAQSchema faqs={TREATMENT_FAQS} />
+      <ServiceSchema
+        name="Estética Dental en Viladecans"
+        description={String(metadata.description ?? "")}
+        path="/tratamientos/estetica-dental-viladecans"
+      />
 
       {/* Hero */}
       <section className="section-padding page-hero">
@@ -182,6 +188,11 @@ export default function EsteticaDentalPage() {
                 Utilizamos porcelana feldespática de máxima calidad que imita perfectamente la translucidez y 
                 brillo del esmalte natural. Duración de 10-20 años con mantenimiento adecuado.
               </p>
+              <p className="text-slate-700 leading-relaxed mt-3">
+                <Link href="/tratamientos/carillas-dentales-viladecans" className="underline font-semibold text-black">
+                  Más información sobre carillas dentales en Viladecans
+                </Link>
+              </p>
             </div>
 
             <div className="bg-gradient-to-br from-gray-50 to-white rounded-2xl p-6 shadow-lg">
@@ -197,6 +208,11 @@ export default function EsteticaDentalPage() {
               <p className="text-slate-700 leading-relaxed">
                 Consigues dientes varios tonos más blancos en una sola sesión de 45-60 minutos. También 
                 ofrecemos blanqueamiento ambulatorio con férulas personalizadas para usar en casa.
+              </p>
+              <p className="text-slate-700 leading-relaxed mt-3">
+                <Link href="/tratamientos/blanqueamiento-dental-viladecans" className="underline font-semibold text-black">
+                  Más información sobre blanqueamiento dental en Viladecans
+                </Link>
               </p>
             </div>
 

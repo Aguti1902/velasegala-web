@@ -3,6 +3,7 @@ import Link from "next/link";
 import Image from "next/image";
 import { Breadcrumbs } from "@/components/layout/Breadcrumbs";
 import { FAQSchema } from "@/components/seo/FAQSchema";
+import { ServiceSchema } from "@/components/seo/ServiceSchema";
 import { CLINIC_INFO } from "@/lib/constants";
 import { Moon, CheckCircle, Clock, Shield, Award, Heart, AlertTriangle, Smile, ChevronRight, Phone, MapPin } from "lucide-react";
 
@@ -65,6 +66,11 @@ export default function BruxismoPage() {
   return (
     <>
       <FAQSchema faqs={TREATMENT_FAQS} />
+      <ServiceSchema
+        name="Tratamiento del Bruxismo en Viladecans"
+        description={String(metadata.description ?? "")}
+        path="/tratamientos/bruxismo-viladecans"
+      />
 
       {/* Hero */}
       <section className="section-padding page-hero">

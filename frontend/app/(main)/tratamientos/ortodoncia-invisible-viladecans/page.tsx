@@ -3,6 +3,7 @@ import Link from "next/link";
 import Image from "next/image";
 import { Breadcrumbs } from "@/components/layout/Breadcrumbs";
 import { FAQSchema } from "@/components/seo/FAQSchema";
+import { ServiceSchema } from "@/components/seo/ServiceSchema";
 import { CLINIC_INFO } from "@/lib/constants";
 import { Smile, CheckCircle, Clock, Shield, Award, Calendar, Users, Eye, ChevronRight, Phone, MapPin, Star, Sparkles, Heart } from "lucide-react";
 
@@ -45,7 +46,7 @@ export const metadata: Metadata = {
   },
   title: { absolute: "Ortodoncia en Viladecans | Invisible y Brackets | Vela-Segalà" },
   description:
-    `Ortodoncia en Viladecans para adultos y niños. Ortodoncia invisible con Invisalign y Spark, y brackets tradicionales. Ortodoncistas certificados con +25 años de experiencia. Financiación sin intereses. Llama al ${CLINIC_INFO.phoneDisplay}`,
+    "Ortodoncia invisible en Viladecans con Invisalign y Spark, y brackets para adultos y niños. Ortodoncistas con más de 25 años de experiencia.",
   keywords: [
     "ortodoncia viladecans",
     "ortodoncia invisible viladecans",
@@ -69,6 +70,11 @@ export default function OrtodonciaInvisiblePage() {
   return (
     <>
       <FAQSchema faqs={TREATMENT_FAQS} />
+      <ServiceSchema
+        name="Ortodoncia en Viladecans"
+        description={String(metadata.description ?? "")}
+        path="/tratamientos/ortodoncia-invisible-viladecans"
+      />
 
       {/* Hero */}
       <section className="section-padding page-hero">

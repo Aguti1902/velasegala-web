@@ -3,6 +3,7 @@ import Link from "next/link";
 import Image from "next/image";
 import { Breadcrumbs } from "@/components/layout/Breadcrumbs";
 import { FAQSchema } from "@/components/seo/FAQSchema";
+import { ServiceSchema } from "@/components/seo/ServiceSchema";
 import { CLINIC_INFO } from "@/lib/constants";
 import { Zap, CheckCircle, Clock, Shield, Award, AlertTriangle, Heart, Phone, ChevronRight, MapPin } from "lucide-react";
 
@@ -65,6 +66,11 @@ export default function UrgenciasDentalesPage() {
   return (
     <>
       <FAQSchema faqs={TREATMENT_FAQS} />
+      <ServiceSchema
+        name="Urgencias Dentales en Viladecans"
+        description={String(metadata.description ?? "")}
+        path="/tratamientos/urgencias-dentales-viladecans"
+      />
 
       {/* Hero */}
       <section className="section-padding page-hero">

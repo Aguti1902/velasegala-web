@@ -13,6 +13,7 @@ const staticPages: { path: string; priority: number; changeFreq: MetadataRoute.S
   { path: '/tratamientos/implantes-dentales-viladecans',             priority: 0.85, changeFreq: 'weekly'  },
   { path: '/tratamientos/ortodoncia-invisible-viladecans',           priority: 0.85, changeFreq: 'weekly'  },
   { path: '/tratamientos/estetica-dental-viladecans',                priority: 0.85, changeFreq: 'weekly'  },
+  { path: '/tratamientos/carillas-dentales-viladecans',              priority: 0.85, changeFreq: 'weekly'  },
   { path: '/tratamientos/blanqueamiento-dental-viladecans',          priority: 0.85, changeFreq: 'weekly'  },
   { path: '/tratamientos/limpieza-dental-viladecans',                priority: 0.85, changeFreq: 'weekly'  },
   { path: '/tratamientos/periodoncia-viladecans',                    priority: 0.85, changeFreq: 'weekly'  },
