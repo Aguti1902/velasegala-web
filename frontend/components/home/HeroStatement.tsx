@@ -67,17 +67,17 @@ export function HeroStatement() {
 
   let idx = 0;
   return (
-    <section ref={wrapRef} className="relative bg-neutral-950 text-white h-[200vh]">
+    <section ref={wrapRef} className="relative bg-neutral-950 text-white h-[200vh] overflow-clip">
       <div className="sticky top-[120px] h-[calc(100svh-120px)] lg:top-[120px] flex items-center">
         <div className="container-custom">
-          <div className="max-w-4xl mx-auto space-y-6 md:space-y-8">
+          <div className="max-w-4xl mx-auto space-y-[clamp(0.75rem,2.6vh,2rem)]">
             {PARAGRAPHS.map((para, pi) => (
               <p
                 key={pi}
                 className={
                   pi === PARAGRAPHS.length - 1
-                    ? "text-xl md:text-3xl lg:text-4xl font-semibold leading-tight tracking-tight pt-2"
-                    : "text-lg md:text-2xl lg:text-3xl font-medium leading-snug tracking-tight"
+                    ? "text-[clamp(1.15rem,min(4.2vh,2.8vw+0.7rem),2.25rem)] font-semibold leading-tight tracking-tight pt-1"
+                    : "text-[clamp(1rem,min(3.5vh,2.4vw+0.6rem),1.875rem)] font-medium leading-snug tracking-tight"
                 }
               >
                 {para.map((seg, si) =>

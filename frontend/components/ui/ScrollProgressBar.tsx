@@ -22,7 +22,7 @@ export function ScrollProgressBar() {
   }, []);
   return (
     <div className="fixed inset-x-0 top-0 z-[70] h-[3px] pointer-events-none" aria-hidden="true">
-      <div ref={ref} className="h-full w-full origin-left bg-white mix-blend-difference" style={{ transform: "scaleX(0)" }} />
+      <div ref={ref} className="h-full w-full origin-left bg-white" style={{ transform: "scaleX(0)" }} />
     </div>
   );
 }

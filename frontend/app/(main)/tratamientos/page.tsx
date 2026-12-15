@@ -124,7 +124,7 @@ export default function TratamientosPage() {
                 <div className="absolute inset-0 bg-gradient-to-t from-black via-black/60 to-black/10" />
 
                 {/* Icono */}
-                <div className="absolute left-6 top-6 p-3 rounded-2xl border border-white/40 backdrop-blur-sm transition-all duration-500 group-hover:bg-white group-hover:text-black [&_svg]:w-7 [&_svg]:h-7">
+                <div className="absolute left-6 top-6 p-3 rounded-2xl border border-white/40 transition-all duration-500 group-hover:bg-white group-hover:text-black [&_svg]:w-7 [&_svg]:h-7">
                   {treatmentIcons[treatment.slug] || <ToothIcon className="w-12 h-12" />}
                 </div>
 

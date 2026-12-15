@@ -120,7 +120,7 @@ export function TreatmentsGrid() {
               <span className="absolute left-7 top-6 text-sm font-semibold tracking-[0.2em] text-white/70">
                 {String(i + 1).padStart(2, "0")} / {String(items.length).padStart(2, "0")}
               </span>
-              <span className="absolute right-6 top-5 flex h-12 w-12 items-center justify-center rounded-full border border-white/40 backdrop-blur-sm transition-all duration-500 group-hover:bg-white group-hover:text-black group-hover:rotate-45">
+              <span className="absolute right-6 top-5 flex h-12 w-12 items-center justify-center rounded-full border border-white/40 transition-all duration-500 group-hover:bg-white group-hover:text-black group-hover:rotate-45">
                 <ArrowUpRight className="h-5 w-5" />
               </span>
               <div className="absolute inset-x-0 bottom-0 p-7">

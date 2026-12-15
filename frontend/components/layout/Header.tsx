@@ -64,10 +64,8 @@ export function Header() {
 
   return (
     <header
-      className={`fixed top-0 z-[60] w-full text-white transition-all duration-500 ${
-        scrolled || mobileMenuOpen
-          ? "bg-neutral-950/90 backdrop-blur-xl shadow-[0_10px_40px_-10px_rgba(0,0,0,0.6)]"
-          : "bg-neutral-950"
+      className={`fixed top-0 z-[60] w-full bg-neutral-950 text-white transition-shadow duration-500 ${
+        scrolled || mobileMenuOpen ? "shadow-[0_10px_40px_-10px_rgba(0,0,0,0.6)]" : ""
       }`}
     >
       {/* Barra superior con datos de contacto */}
@@ -140,7 +138,7 @@ export function Header() {
 
                   {treatmentsMenuOpen && (
                     <div className="absolute left-1/2 top-full -translate-x-1/2 pt-5 w-[720px]">
-                      <div className="animate-slide-up grid grid-cols-[1fr_250px] gap-3 rounded-3xl border border-white/10 bg-neutral-950/95 p-3 shadow-2xl backdrop-blur-xl">
+                      <div className="animate-slide-up grid grid-cols-[1fr_250px] gap-3 rounded-3xl border border-white/10 bg-neutral-950 p-3 shadow-2xl">
                         <div className="grid grid-cols-2 gap-1 p-2">
                           {MAIN_TREATMENTS.slice(0, 8).map((treatment, i) => (
                             <Link

@@ -27,7 +27,7 @@ export function Hero() {
       <div className="container-custom relative z-10 flex-1 flex items-center pt-32 pb-10 lg:pt-14 lg:pb-10 hero-parallax">
         <div className="max-w-5xl">
           <div
-            className="hero-in inline-block border border-white/60 text-white px-4 py-1.5 rounded-full text-xs font-semibold tracking-[0.18em] mb-6 backdrop-blur-sm"
+            className="hero-in inline-block border border-white/60 text-white px-4 py-1.5 rounded-full text-xs font-semibold tracking-[0.18em] mb-6"
             style={{ animationDelay: "100ms" }}
           >
             CENTRO DE REFERENCIA INTERNACIONAL
@@ -61,7 +61,7 @@ export function Hero() {
             </Link>
             <Link
               href="/clinica-dental-viladecans"
-              className="inline-flex items-center justify-center px-8 py-3.5 text-[15px] font-semibold tracking-wide text-white border border-white/70 rounded-full backdrop-blur-sm hover:bg-white hover:text-black hover:-translate-y-0.5 transition-all duration-300"
+              className="inline-flex items-center justify-center px-8 py-3.5 text-[15px] font-semibold tracking-wide text-white border border-white/70 rounded-full hover:bg-white hover:text-black hover:-translate-y-0.5 transition-all duration-300"
             >
               Conocer la Clínica
             </Link>
@@ -70,7 +70,7 @@ export function Hero() {
       </div>
 
       {/* Barra de cifras */}
-      <div className="hero-in relative z-10 border-t border-white/20 bg-black/35 backdrop-blur-md" style={{ animationDelay: "1250ms" }}>
+      <div className="hero-in relative z-10 border-t border-white/20 bg-black/60" style={{ animationDelay: "1250ms" }}>
         <div className="container-custom">
           <div className="grid grid-cols-3 divide-x divide-white/20">
             {stats.map((s) => (
