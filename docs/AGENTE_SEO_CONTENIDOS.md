@@ -105,15 +105,14 @@ funda dental precio
 funda-dental-precio, endodoncia-que-es-precio, invisalign-precio, flemon-dental,
 carillas-dentales-precio, implantes-dentales-precio, implantes-dentales-sin-tornillos,
 periodontitis-piorrea-tratamiento, diastema-separacion-dientes, empaste-dental-precio,
-encias-retraidas-tratamiento, blanqueamiento-dental-precio (20/11), alveolitis-seca (23/11), sonrisa-gingival (25/11), mordida-cruzada (27/11), limpieza-dental-precio (30/11), composite-dental (02/12), mal-aliento-causas (04/12), dientes-amarillos-causas (07/12), lengua-geografica (09/12), puente-dental-precio (11/12), mucocele (14/12), ferula-de-descarga-precio (16/12), tonsilolitos (18/12), colutorios-tipos-cual-usar (21/12),
+encias-retraidas-tratamiento, blanqueamiento-dental-precio (20/11), alveolitis-seca (23/11), sonrisa-gingival (25/11), mordida-cruzada (27/11), limpieza-dental-precio (30/11), composite-dental (02/12), mal-aliento-causas (04/12), dientes-amarillos-causas (07/12), lengua-geografica (09/12), puente-dental-precio (11/12), mucocele (14/12), ferula-de-descarga-precio (16/12), tonsilolitos (18/12), colutorios-tipos-cual-usar (21/12), cuantos-dientes-tenemos (23/12),
 además de los 9 canónicos antiguos.
 
-**Prioridad alta:** cuantos-dientes-tenemos y hongos-en-la-boca (ver abajo).
+**Prioridad alta:** hongos-en-la-boca y boca-seca-xerostomia (ver abajo).
 
 Para comprobar un artículo en la API: `GET /api/posts/slug/<slug>` (200 = publicado; 404 = programado o inexistente).
 
 **Nuevos temas (auditoría 02/12/2026, gap frente a Abaden, Puigdemasa y Baldrich):**
-cuantos-dientes-tenemos (6.600; enlazar con odontopediatría) ·
 hongos-en-la-boca (5.400; candidiasis oral) · boca-seca-xerostomia (4.400; "componentes de la saliva") ·
 aftas-bucales (investigar) · cuando-se-caen-los-dientes-de-leche (investigar) · sensibilidad-dental (investigar).
 Descartados por canibalización: profilaxis (= limpieza-dental-precio), pericoronaritis (= muela-del-juicio-infectada),
