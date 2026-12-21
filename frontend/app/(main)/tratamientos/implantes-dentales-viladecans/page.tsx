@@ -109,9 +109,9 @@ export default function ImplantesDentalesPage() {
                 Recupera tus dientes perdidos con el mejor tratamiento de implantes dentales en Viladecans
               </p>
               <p className="text-lg text-slate-600 mb-6 leading-relaxed">
-                La <strong>implantología</strong> es la mejor opción para reemplazar las piezas dentales perdidas y 
-                <strong> no perder la función y la estética dental</strong>. En Clínicas Vela-Segalà, el <strong>Dr. Xavier Vela</strong>, 
-                reconocido especialista en implantología, y su equipo médico te ayudarán a recuperar tu sonrisa.
+                Un <strong>implante dental</strong> hace de raíz del diente que falta y sobre él se fija una corona, de
+                modo que vuelves a <strong>masticar y sonreír con normalidad</strong>. En Clínica Dental Vela-Segalà, el{" "}
+                <strong>Dr. Xavier Vela</strong> y su equipo llevan más de 25 años dedicados a la implantología en Viladecans.
               </p>
               
               <div className="bg-gradient-to-br from-black to-gray-800 rounded-2xl p-5 shadow-xl mb-6 text-white">
@@ -187,7 +187,8 @@ export default function ImplantesDentalesPage() {
               No es sólo estética
             </h2>
             <p className="text-lg text-slate-600 leading-relaxed">
-              Queremos ayudarte a <strong>recuperar la funcionalidad total de tu boca y frenar la degeneración de hueso</strong>.
+              Un implante no solo rellena un hueco: te devuelve <strong>la mordida y ayuda a conservar el hueso</strong> que
+              sujeta tus dientes.
             </p>
           </div>
 
@@ -223,11 +224,15 @@ export default function ImplantesDentalesPage() {
 
           <div className="mt-12 text-center">
             <p className="text-lg text-slate-700 mb-6">
-              Con el tiempo, la falta de dientes te provocará <strong>dificultades al masticar o al pronunciar palabras con claridad</strong> y 
-              la reabsorción ósea avanzará inevitablemente.
+              Cuando falta un diente durante mucho tiempo, cuesta más <strong>masticar bien y pronunciar con claridad</strong>, y
+              el hueso de esa zona se va perdiendo poco a poco.
             </p>
             <p className="text-xl font-bold text-black mb-6">
-              Podemos solucionar esto con un tratamiento de implantes dentales en Viladecans.
+              En nuestra clínica de Viladecans estudiamos tu caso y te proponemos la solución con implantes y{" "}
+              <Link href="/tratamientos/protesis-dentales-viladecans" className="underline">
+                prótesis dentales
+              </Link>{" "}
+              que mejor se adapta a ti.
             </p>
             <Link
               href="/pedir-cita"
@@ -303,19 +308,19 @@ export default function ImplantesDentalesPage() {
               {
                 number: "1",
                 title: "Estudio previo en profundidad",
-                description: "Diagnóstico dirigido por el Dr. Vela, eminencia en implantología. Realizamos un escáner 3D completo para visualizar la forma y tamaño del hueso.",
+                description: "El Dr. Xavier Vela dirige el diagnóstico. Con un escáner 3D vemos la forma y la cantidad de hueso disponible antes de planificar la intervención.",
                 icon: Microscope,
               },
               {
                 number: "2",
                 title: "Colocación del implante",
-                description: "Es un proceso quirúrgico rutinario e indoloro con anestesia local. Duración: 30-60 minutos por implante.",
+                description: "Se coloca con anestesia local, sin dolor durante la intervención. Suele durar entre 30 y 60 minutos por implante.",
                 icon: Drill,
               },
               {
                 number: "3",
                 title: "Cicatrización y cuidados",
-                description: "Osteointegración del tornillo implantado con el hueso. Proceso natural que tarda 2-4 meses.",
+                description: "El implante se une al hueso de forma natural (osteointegración). Este proceso tarda entre 2 y 4 meses.",
                 icon: Clock,
               },
               {
@@ -369,14 +374,16 @@ export default function ImplantesDentalesPage() {
                 Análisis Previo al Tratamiento
               </h2>
               <p className="text-lg text-slate-700 mb-4 leading-relaxed">
-                Nuestra clínica cuenta con la más novedosa tecnología, que permite realizar un correcto{" "}
-                <strong>diagnóstico con tecnología 3D</strong>. De esta forma podemos visualizar tanto la forma, 
-                como el tamaño del hueso y de las futuras piezas.
+                Antes de colocar un implante hacemos un <strong>estudio con escáner 3D</strong>. Nos permite ver con
+                precisión la forma y el volumen del hueso y decidir la posición de cada implante y de los futuros dientes.
               </p>
               <p className="text-lg text-slate-700 mb-6 leading-relaxed">
-                En <strong>Clínica Dental Vela-Segalà</strong>, el <strong>Dr. Vela</strong>, reconocido especialista en 
-                implantología, analiza cada caso para ofrecer a nuestros pacientes el mejor tratamiento, siempre basándose 
-                en numerosos estudios y aplicando las técnicas más innovadoras.
+                El <strong>Dr. Vela</strong> revisa personalmente cada caso en <strong>Clínica Dental Vela-Segalà</strong> y
+                plantea el tratamiento más adecuado. Si falta hueso, valoramos técnicas de{" "}
+                <Link href="/tratamientos/cirugia-oral-viladecans" className="underline font-semibold text-black">
+                  cirugía oral
+                </Link>{" "}
+                como el injerto de hueso o la elevación de seno.
               </p>
               <div className="bg-white rounded-2xl p-6 shadow-lg border border-gray-200">
                 <h3 className="font-bold text-lg mb-4">Incluye en tu primera visita:</h3>
@@ -433,13 +440,16 @@ export default function ImplantesDentalesPage() {
                 Recupera tus Dientes en Menos de 24 Horas
               </h2>
               <p className="text-lg text-slate-700 mb-4 leading-relaxed">
-                <strong>Reemplazar uno o varios dientes de manera inmediata</strong> y recuperar la sonrisa en el día es posible 
-                gracias a los <strong>implantes de carga inmediata</strong>, un proceso donde el implante dental se coloca en la 
-                misma cita en la que se extrae el diente que se debe reemplazar.
+                Con los <strong>implantes de carga inmediata</strong> es posible <strong>salir de la clínica con dientes
+                fijos el mismo día</strong>: en una sola cita se extrae el diente dañado, se coloca el implante y, en
+                los casos adecuados, una prótesis provisional.
               </p>
               <p className="text-lg text-slate-700 mb-6 leading-relaxed">
-                En nuestras clínicas dentales de Viladecans somos <strong>especialistas en implantes dentales inmediatos</strong>, 
-                pudiendo colocar la prótesis el mismo día gracias a la cirugía orientada por ordenador.
+                En nuestra clínica dental de Viladecans somos <strong>especialistas en implantes inmediatos</strong> y
+                planificamos la intervención con cirugía guiada por ordenador.{" "}
+                <Link href="/tratamientos/implantes-carga-inmediata-viladecans" className="underline font-semibold text-black">
+                  Más información sobre implantes de carga inmediata en Viladecans
+                </Link>
               </p>
 
               <div className="bg-gradient-to-br from-gray-50 to-white rounded-2xl p-6 shadow-lg mb-6">
@@ -497,17 +507,17 @@ export default function ImplantesDentalesPage() {
                 Sedación Consciente
               </h2>
               <p className="text-lg text-slate-700 mb-4 leading-relaxed">
-                Como especialistas en el cuidado y la atención médica, comprendemos que este proceso pueda generar 
-                miedo en algunas personas. Por eso ofrecemos la posibilidad de utilizar <strong>sedación intravenosa 
-                para que el paciente esté relajado</strong> en todo momento.
+                Sabemos que a muchas personas les impone pasar por una cirugía. Por eso, además de la anestesia local,
+                ofrecemos <strong>sedación consciente por vía intravenosa</strong>, con la que el paciente permanece
+                tranquilo y relajado durante toda la intervención.
               </p>
               <p className="text-lg text-slate-700 mb-6 leading-relaxed">
-                La sedación se lleva a cabo mediante fármacos sedantes que se introducen por vía intravenosa para{" "}
-                <strong>controlar la ansiedad</strong> y que el paciente no sienta ningún tipo de miedo ni malestar.
+                La medicación sedante ayuda a <strong>controlar la ansiedad</strong>, de forma que el tratamiento se
+                vive sin miedo ni malestar.
               </p>
               <p className="text-lg text-slate-700 mb-6 leading-relaxed">
-                En las clínicas dentales Vela-Segalà de Viladecans contamos con <strong>expertos anestesistas</strong> que 
-                harán que tu <strong>experiencia con nosotros sea agradable y satisfactoria</strong>.
+                De la sedación se encargan <strong>anestesistas con experiencia</strong>, que acompañan al paciente en
+                todo momento en nuestra clínica de Viladecans.
               </p>
 
               <div className="bg-white rounded-2xl p-6 shadow-lg border border-gray-200">
@@ -684,8 +694,8 @@ export default function ImplantesDentalesPage() {
             ¿Por Qué Retrasar Más Tu Nueva Sonrisa?
           </h2>
           <p className="text-xl mb-4 text-gray-200 max-w-2xl mx-auto">
-            Queremos ponerte fácil la decisión. Pide tu <strong>primera visita</strong> en nuestra clínica dental 
-            de Viladecans y te haremos un estudio completo con escáner 3D, planificación digital y presupuesto detallado.
+            Pide tu <strong>primera visita</strong> en nuestra clínica dental de Viladecans: te haremos un estudio
+            completo con escáner 3D, una planificación digital y un presupuesto detallado.
           </p>
           <p className="text-base mb-8 text-gray-300 max-w-2xl mx-auto">
             <strong>Especialistas en implantes dentales en Viladecans</strong> con más de 25 años de experiencia. 

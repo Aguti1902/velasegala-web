@@ -349,6 +349,13 @@ export default function EndodonciaPage() {
               </details>
             ))}
           </div>
+          <p className="text-center text-slate-600 mt-8">
+            También te puede interesar:{" "}
+            <Link href="/tratamientos/urgencias-dentales-viladecans" className="underline font-semibold text-black">urgencias dentales</Link>,{" "}
+            <Link href="/tratamientos/protesis-dentales-viladecans" className="underline font-semibold text-black">coronas y prótesis dentales</Link>{" "}
+            y{" "}
+            <Link href="/tratamientos/limpieza-dental-viladecans" className="underline font-semibold text-black">limpieza dental</Link>.
+          </p>
         </div>
       </section>
 

@@ -3,6 +3,7 @@ import Link from "next/link";
 import { CLINIC_INFO } from "@/lib/constants";
 
 export const metadata: Metadata = {
+  alternates: { canonical: '/aviso-legal' },
   title: "Aviso Legal y Política de Privacidad | Vela-Segalà",
   description:
     "Aviso legal y política de privacidad de Clínica Dental Vela-Segalà, Viladecans. Información sobre responsable, finalidad del tratamiento y derechos del usuario.",

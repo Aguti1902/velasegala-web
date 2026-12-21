@@ -395,6 +395,13 @@ export default function CirugiaOralPage() {
               </details>
             ))}
           </div>
+          <p className="text-center text-slate-600 mt-8">
+            También te puede interesar:{" "}
+            <Link href="/tratamientos/implantes-dentales-viladecans" className="underline font-semibold text-black">implantes dentales</Link>,{" "}
+            <Link href="/tratamientos/implantes-carga-inmediata-viladecans" className="underline font-semibold text-black">implantes de carga inmediata</Link>{" "}
+            y{" "}
+            <Link href="/tratamientos/urgencias-dentales-viladecans" className="underline font-semibold text-black">urgencias dentales</Link>.
+          </p>
         </div>
       </section>
 

@@ -328,6 +328,13 @@ export default function PeriodonciaPage() {
               </details>
             ))}
           </div>
+          <p className="text-center text-slate-600 mt-8">
+            También te puede interesar:{" "}
+            <Link href="/tratamientos/limpieza-dental-viladecans" className="underline font-semibold text-black">limpieza dental profesional</Link>,{" "}
+            <Link href="/tratamientos/implantes-dentales-viladecans" className="underline font-semibold text-black">implantes dentales</Link>{" "}
+            y{" "}
+            <Link href="/tratamientos/cirugia-oral-viladecans" className="underline font-semibold text-black">cirugía oral</Link>.
+          </p>
         </div>
       </section>
 

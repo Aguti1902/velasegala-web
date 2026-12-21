@@ -637,6 +637,13 @@ export default function BlanqueamientoDentalPage() {
               </details>
             ))}
           </div>
+          <p className="text-center text-slate-600 mt-8">
+            También te puede interesar:{" "}
+            <Link href="/tratamientos/limpieza-dental-viladecans" className="underline font-semibold text-black">limpieza dental profesional</Link>,{" "}
+            <Link href="/tratamientos/carillas-dentales-viladecans" className="underline font-semibold text-black">carillas dentales</Link>{" "}
+            y{" "}
+            <Link href="/tratamientos/estetica-dental-viladecans" className="underline font-semibold text-black">estética dental</Link>.
+          </p>
         </div>
       </section>
 

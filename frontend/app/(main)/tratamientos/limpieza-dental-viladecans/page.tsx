@@ -381,6 +381,13 @@ export default function LimpiezaDentalPage() {
               </details>
             ))}
           </div>
+          <p className="text-center text-slate-600 mt-8">
+            También te puede interesar:{" "}
+            <Link href="/tratamientos/periodoncia-viladecans" className="underline font-semibold text-black">periodoncia y tratamiento de encías</Link>,{" "}
+            <Link href="/tratamientos/blanqueamiento-dental-viladecans" className="underline font-semibold text-black">blanqueamiento dental</Link>{" "}
+            y{" "}
+            <Link href="/tratamientos/odontopediatria-viladecans" className="underline font-semibold text-black">odontopediatría</Link>.
+          </p>
         </div>
       </section>
 

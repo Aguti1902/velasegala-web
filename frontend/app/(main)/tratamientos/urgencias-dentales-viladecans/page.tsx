@@ -377,6 +377,13 @@ export default function UrgenciasDentalesPage() {
               </details>
             ))}
           </div>
+          <p className="text-center text-slate-600 mt-8">
+            También te puede interesar:{" "}
+            <Link href="/tratamientos/endodoncia-viladecans" className="underline font-semibold text-black">endodoncia</Link>,{" "}
+            <Link href="/tratamientos/cirugia-oral-viladecans" className="underline font-semibold text-black">cirugía oral y muelas del juicio</Link>{" "}
+            y{" "}
+            <Link href="/tratamientos/odontopediatria-viladecans" className="underline font-semibold text-black">odontopediatría</Link>.
+          </p>
         </div>
       </section>
 

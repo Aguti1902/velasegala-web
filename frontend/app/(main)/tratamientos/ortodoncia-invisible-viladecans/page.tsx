@@ -610,6 +610,13 @@ export default function OrtodonciaInvisiblePage() {
               </details>
             ))}
           </div>
+          <p className="text-center text-slate-600 mt-8">
+            También te puede interesar:{" "}
+            <Link href="/tratamientos/estetica-dental-viladecans" className="underline font-semibold text-black">estética dental</Link>,{" "}
+            <Link href="/tratamientos/blanqueamiento-dental-viladecans" className="underline font-semibold text-black">blanqueamiento dental</Link>{" "}
+            y{" "}
+            <Link href="/tratamientos/odontopediatria-viladecans" className="underline font-semibold text-black">odontopediatría</Link>.
+          </p>
         </div>
       </section>
 

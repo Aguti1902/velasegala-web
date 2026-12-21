@@ -24,9 +24,13 @@ export function CountUp({ end, decimals = 0, suffix = "", duration = 1600 }: Cou
     const io = new IntersectionObserver(([entry]) => {
       if (!entry.isIntersecting) return;
       io.disconnect();
-      const start = performance.now();
+      // El inicio se toma del primer fotograma (mismo reloj que los siguientes) y el avance
+      // se limita a 0-1: así el número nunca puede salir negativo (pasaba en algunos
+      // navegadores automáticos, como los que usan los buscadores para leer la página).
+      let start: number | null = null;
       const tick = (now: number) => {
-        const t = Math.min((now - start) / duration, 1);
+        if (start === null) start = now;
+        const t = Math.min(Math.max((now - start) / duration, 0), 1);
         const eased = 1 - Math.pow(1 - t, 3);
         setValue(end * eased);
         if (t < 1) raf = requestAnimationFrame(tick);

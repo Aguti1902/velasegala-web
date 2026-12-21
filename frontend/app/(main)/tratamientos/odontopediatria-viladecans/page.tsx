@@ -319,6 +319,13 @@ export default function OdontopediatriaPage() {
               </details>
             ))}
           </div>
+          <p className="text-center text-slate-600 mt-8">
+            También te puede interesar:{" "}
+            <Link href="/tratamientos/ortodoncia-invisible-viladecans" className="underline font-semibold text-black">ortodoncia</Link>,{" "}
+            <Link href="/tratamientos/limpieza-dental-viladecans" className="underline font-semibold text-black">limpieza dental</Link>{" "}
+            y{" "}
+            <Link href="/tratamientos/urgencias-dentales-viladecans" className="underline font-semibold text-black">urgencias dentales</Link>.
+          </p>
         </div>
       </section>
 

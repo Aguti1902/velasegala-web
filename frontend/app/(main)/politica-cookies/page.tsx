@@ -3,6 +3,7 @@ import Link from "next/link";
 import { CLINIC_INFO } from "@/lib/constants";
 
 export const metadata: Metadata = {
+  alternates: { canonical: '/politica-cookies' },
   title: "Política de Cookies | Clínica Dental Vela-Segalà",
   description:
     "Política de cookies de Clínica Dental Vela-Segalà, Viladecans. Tipos de cookies, finalidad, duración y cómo configurar o desactivar su uso.",

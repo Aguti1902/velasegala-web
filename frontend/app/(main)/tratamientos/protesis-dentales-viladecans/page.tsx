@@ -335,6 +335,13 @@ export default function ProtesisDentalesPage() {
               </details>
             ))}
           </div>
+          <p className="text-center text-slate-600 mt-8">
+            También te puede interesar:{" "}
+            <Link href="/tratamientos/implantes-dentales-viladecans" className="underline font-semibold text-black">implantes dentales</Link>,{" "}
+            <Link href="/tratamientos/implantes-carga-inmediata-viladecans" className="underline font-semibold text-black">dientes fijos en un día</Link>{" "}
+            y{" "}
+            <Link href="/tratamientos/estetica-dental-viladecans" className="underline font-semibold text-black">estética dental</Link>.
+          </p>
         </div>
       </section>
 
