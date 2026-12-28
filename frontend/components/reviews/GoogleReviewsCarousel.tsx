@@ -73,14 +73,6 @@ const GOOGLE_REVIEWS: Review[] = [
     text: "Llevo 10 años viniendo a esta clínica y nunca me han defraudado. Los doctores Vela y Segalà son excelentes profesionales. Trato humano excepcional, instalaciones impecables y resultados de primera calidad. Gracias por cuidar tan bien de mi salud dental.",
     photoUrl: "https://lh3.googleusercontent.com/a/ACg8ocB2C3D4E5F6G7H8I9J0K1L2M3N4O5P6Q7R8S9T0U=s120-c-rp-mo-br100",
   },
-  {
-    id: "8",
-    author: "Miguel Ángel Romero",
-    rating: 5,
-    date: "Hace 2 semanas",
-    text: "Primera visita gratuita y sin compromiso. Me explicaron todo el tratamiento con mucha claridad y paciencia. Precios justos y facilidades de pago. Me hicieron un tratamiento de periodoncia y quedé muy contento. Clínica seria y profesional.",
-    photoUrl: "https://lh3.googleusercontent.com/a/ACg8ocC3D4E5F6G7H8I9J0K1L2M3N4O5P6Q7R8S9T0U1V=s120-c-rp-mo-br100",
-  },
 ];
 
 export function GoogleReviewsCarousel() {

@@ -160,6 +160,12 @@ export default function TratamientosPage() {
               </Link>
             ))}
           </div>
+          <p className="text-center text-slate-600 mt-10">
+            También realizamos{" "}
+            <Link href="/tratamientos/carillas-dentales-viladecans" className="underline font-semibold text-black">carillas dentales de porcelana y composite</Link>{" "}
+            e{" "}
+            <Link href="/tratamientos/implantes-carga-inmediata-viladecans" className="underline font-semibold text-black">implantes de carga inmediata</Link>.
+          </p>
         </div>
       </section>
 

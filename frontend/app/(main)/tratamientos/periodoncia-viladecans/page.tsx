@@ -46,7 +46,7 @@ export const metadata: Metadata = {
   },
   title: { absolute: "Periodoncia en Viladecans | Tratamiento de Encías y Piorrea" },
   description:
-    "Periodoncia en Viladecans. Tratamiento de encías, gingivitis y periodontitis. Especialistas en salud periodontal.",
+    "Periodoncia en Viladecans: tratamiento de encías que sangran, gingivitis y periodontitis (piorrea). Curetaje, cirugía periodontal y mantenimiento.",
   keywords: [
     "periodoncia viladecans",
     "tratamiento encías viladecans",

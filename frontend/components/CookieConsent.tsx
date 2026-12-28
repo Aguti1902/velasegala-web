@@ -63,6 +63,25 @@ const COOKIE_CATEGORIES: CookieCategory[] = [
   },
 ];
 
+// Algunos navegadores (modo privado estricto, cookies bloqueadas, lectores automáticos)
+// no dejan usar localStorage y lanzan un error. Sin esta protección ese error tumbaba
+// toda la página ("Application error").
+function readConsent(): string | null {
+  try {
+    return window.localStorage.getItem("cookie-consent");
+  } catch {
+    return null;
+  }
+}
+
+function saveConsent(value: string) {
+  try {
+    window.localStorage.setItem("cookie-consent", value);
+  } catch {
+    // Sin almacenamiento disponible: el aviso se cierra igualmente
+  }
+}
+
 export function CookieConsent() {
   const [isVisible, setIsVisible] = useState(false);
   const [showConfig, setShowConfig] = useState(false);
@@ -70,7 +89,7 @@ export function CookieConsent() {
   const [analyticsEnabled, setAnalyticsEnabled] = useState(false);
 
   useEffect(() => {
-    const consent = localStorage.getItem("cookie-consent");
+    const consent = readConsent();
     if (!consent) {
       setTimeout(() => {
         setIsVisible(true);
@@ -79,20 +98,17 @@ export function CookieConsent() {
   }, []);
 
   const handleAcceptAll = () => {
-    localStorage.setItem("cookie-consent", "accepted");
+    saveConsent("accepted");
     setIsVisible(false);
   };
 
   const handleRejectAll = () => {
-    localStorage.setItem("cookie-consent", "rejected");
+    saveConsent("rejected");
     setIsVisible(false);
   };
 
   const handleSaveConfig = () => {
-    localStorage.setItem(
-      "cookie-consent",
-      JSON.stringify({ essential: true, analytics: analyticsEnabled })
-    );
+    saveConsent(JSON.stringify({ essential: true, analytics: analyticsEnabled }));
     setIsVisible(false);
   };
 

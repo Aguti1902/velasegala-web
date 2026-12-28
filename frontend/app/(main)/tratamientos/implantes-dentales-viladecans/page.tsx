@@ -44,6 +44,16 @@ const TREATMENT_FAQS = [
     answer:
       "Sí, somos especialistas en implantes de carga inmediata en Viladecans. En casos adecuados, podemos colocar el implante y la prótesis provisional el mismo día, para que salgas de la clínica con dientes. Esto es posible gracias a la cirugía guiada por ordenador y nuestra experiencia de más de 25 años en implantología.",
   },
+  {
+    question: "¿Se pueden poner implantes dentales si tengo poco hueso?",
+    answer:
+      "En muchos casos sí. Cuando falta hueso para sujetar el implante, lo habitual es regenerarlo antes con un injerto de hueso o, en la zona de las muelas superiores, con una elevación de seno maxilar. En nuestra clínica de Viladecans estudiamos cada caso con un escáner 3D para saber cuánto hueso hay y qué técnica es la más adecuada.",
+  },
+  {
+    question: "¿Qué es la cirugía guiada por ordenador en implantes?",
+    answer:
+      "Es una forma de planificar la intervención de manera virtual antes de realizarla. A partir del escáner 3D decidimos en el ordenador la posición de cada implante y la trasladamos a la boca con precisión. Aporta más exactitud, acorta el tiempo de la cirugía y facilita la recuperación.",
+  },
 ];
 
 export const metadata: Metadata = {
@@ -550,6 +560,35 @@ export default function ImplantesDentalesPage() {
                 className="object-cover"
               />
             </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Poco hueso y casos complejos */}
+      <section className="section-padding bg-white">
+        <div className="container-custom">
+          <div className="max-w-3xl mx-auto">
+            <h2 className="text-3xl md:text-4xl font-bold text-black mb-6 text-center">
+              Implantes con poco hueso y casos complejos
+            </h2>
+            <p className="text-lg text-slate-700 mb-4 leading-relaxed">
+              Que te hayan dicho que <strong>no tienes hueso suficiente</strong> no significa que no puedas llevar
+              implantes. Después de perder un diente, el hueso de esa zona se va reduciendo con los años, y es
+              frecuente llegar a la consulta con menos hueso del necesario.
+            </p>
+            <p className="text-lg text-slate-700 mb-4 leading-relaxed">
+              En estos casos lo primero es el <strong>escáner 3D</strong>, que nos muestra la cantidad y la forma del
+              hueso disponible. Con esa información planificamos la intervención con{" "}
+              <strong>cirugía guiada por ordenador</strong> y, cuando hace falta, recuperamos el hueso perdido con un{" "}
+              <strong>injerto óseo</strong> o una <strong>elevación de seno maxilar</strong> antes de colocar el
+              implante.
+            </p>
+            <p className="text-lg text-slate-700 leading-relaxed">
+              Te explicamos estas técnicas con detalle en la página de{" "}
+              <Link href="/tratamientos/cirugia-oral-viladecans" className="underline font-semibold text-black">cirugía oral</Link>.
+              Y si te faltan todos los dientes de una arcada, consulta cómo trabajamos los{" "}
+              <Link href="/tratamientos/implantes-carga-inmediata-viladecans" className="underline font-semibold text-black">implantes de carga inmediata</Link>.
+            </p>
           </div>
         </div>
       </section>

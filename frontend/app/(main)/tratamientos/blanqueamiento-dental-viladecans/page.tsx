@@ -97,13 +97,13 @@ export default function BlanqueamientoDentalPage() {
                 Blanqueamiento Dental en Viladecans
               </h1>
               <p className="text-xl text-slate-700 mb-4 leading-relaxed font-semibold">
-                ¿Sabías que cuando sonríes reduces el nivel de estrés y contagias tu felicidad? 
-                No dejes que el color de tus dientes te impida sonreír.
+                ¿Evitas sonreír en las fotos porque no te gusta el color de tus dientes?
+                Tiene solución, y es más sencilla de lo que parece.
               </p>
               <p className="text-lg text-slate-600 mb-4 leading-relaxed">
-                El <strong>blanqueamiento dental profesional en Viladecans</strong> es uno de los mejores tratamientos 
-                para <strong>mejorar el aspecto de tu sonrisa</strong>. En poco tiempo, aclaramos la tonalidad de tus 
-                dientes para que luzcas <strong>una sonrisa más blanca</strong> sin perder su naturalidad.
+                Con el <strong>blanqueamiento dental profesional en Viladecans</strong> aclaramos el tono de tus
+                dientes de forma controlada y en poco tiempo. El objetivo es <strong>una sonrisa más blanca</strong>
+                que siga pareciendo <strong>natural</strong>.
               </p>
               <p className="text-lg text-slate-600 mb-6 leading-relaxed">
                 Utilizamos la tecnología <strong>ZOOM</strong>, el sistema de blanqueamiento con lámpara líder en 
@@ -193,8 +193,8 @@ export default function BlanqueamientoDentalPage() {
                 ¿Por Qué Mis Dientes Han Perdido Su Color Blanco?
               </h2>
               <p className="text-lg text-slate-700 mb-6 leading-relaxed">
-                El <strong>esmalte de nuestros dientes puede oscurecerse</strong> por diferentes motivos. 
-                Conocer las causas es fundamental para prevenir la decoloración dental.
+                Los dientes <strong>se van oscureciendo con el tiempo</strong> y no siempre por la misma razón.
+                Saber qué hay detrás de cada caso nos ayuda a elegir el tratamiento y a evitar que las manchas vuelvan.
               </p>
               
               <div className="space-y-3 mb-6">
@@ -237,8 +237,8 @@ export default function BlanqueamientoDentalPage() {
               </div>
 
               <p className="text-lg text-slate-700 font-semibold">
-                Con el blanqueamiento dental podemos aclarar varios tonos el color del esmalte y mejorar 
-                significativamente la estética de tu sonrisa.
+                Un blanqueamiento profesional permite aclarar el esmalte varios tonos y devolver luminosidad
+                a la sonrisa.
               </p>
             </div>
           </div>
@@ -253,9 +253,9 @@ export default function BlanqueamientoDentalPage() {
               Tipos de Blanqueamiento Dental en Viladecans
             </h2>
             <p className="text-lg text-slate-700 mb-4 leading-relaxed max-w-3xl mx-auto">
-              En <strong>Clínicas Vela-Segalà de Viladecans</strong> ofrecemos dos tipos de blanqueamiento dental 
-              profesional adaptados a tus necesidades. Nuestro objetivo es velar por tu bienestar y conseguir que 
-              vuelvas a <strong>disfrutar de tu sonrisa sin complejos</strong>.
+              En la <strong>Clínica Vela-Segalà de Viladecans</strong> trabajamos con dos modalidades de blanqueamiento
+              profesional, que pueden combinarse. Elegimos una u otra según el estado de tus dientes, tu
+              sensibilidad y <strong>el resultado que buscas</strong>.
             </p>
           </div>
 
@@ -316,14 +316,14 @@ export default function BlanqueamientoDentalPage() {
                 Blanqueamiento Dental en Casa
               </h2>
               <p className="text-lg text-slate-700 mb-4 leading-relaxed">
-                Tras el <strong>blanqueamiento en la clínica</strong>, proporcionamos al paciente un <strong>kit de 
-                blanqueamiento para aplicar en casa</strong>. Este kit contiene unas <strong>cubetas fabricadas a 
-                medida</strong> y gel blanqueador profesional.
+                Después de <strong>la sesión en la clínica</strong> te entregamos un <strong>kit para continuar
+                el blanqueamiento en casa</strong>, con <strong>férulas hechas a la medida de tu boca</strong> y
+                gel blanqueador profesional.
               </p>
               <p className="text-lg text-slate-700 mb-6 leading-relaxed">
-                Esta segunda fase del <strong>blanqueamiento dental a domicilio está supervisada por nuestros 
-                especialistas</strong> y ayuda a complementar los resultados del tratamiento en la clínica para 
-                obtener un resultado óptimo y duradero.
+                En esta fase <strong>nuestro equipo te indica cuánto tiempo llevar las férulas y revisa la
+                evolución</strong>. Sirve para reforzar lo conseguido en la clínica y que el resultado sea
+                más uniforme y estable.
               </p>
 
               <div className="bg-gradient-to-br from-gray-50 to-white rounded-2xl p-6 shadow-lg mb-6">
@@ -349,9 +349,9 @@ export default function BlanqueamientoDentalPage() {
               </div>
 
               <p className="text-base text-slate-600 leading-relaxed">
-                En las clínicas Vela-Segalà también ofrecemos <strong>consejos de higiene y cuidado dental</strong> 
-                para que realices un buen mantenimiento tras el blanqueamiento y los resultados se mantengan durante 
-                el mayor tiempo posible.
+                Al terminar te explicamos <strong>cómo cuidar tus dientes en casa</strong>: qué alimentos y bebidas
+                conviene limitar los primeros días y qué rutina de higiene seguir para que el tono conseguido
+                te dure más.
               </p>
             </div>
             <div className="aspect-[4/3] bg-gradient-to-br from-gray-100 to-gray-50 rounded-3xl overflow-hidden shadow-xl relative">
@@ -382,31 +382,31 @@ export default function BlanqueamientoDentalPage() {
                 step: "1",
                 title: "Diagnóstico y Limpieza Dental Profesional",
                 description:
-                  "El primer paso es comentar con el paciente sus expectativas y analizar qué factores han causado la decoloración del esmalte. Realizamos una revisión de su salud oral y, si es necesario, una limpieza dental profesional previa para eliminar el exceso de sarro acumulado y asegurarnos de que el blanqueamiento se ejecuta sobre una boca sana.",
+                  "Empezamos hablando contigo sobre el resultado que esperas y valorando por qué se han oscurecido tus dientes. Revisamos dientes y encías y, si hay sarro, hacemos antes una limpieza profesional: el blanqueamiento debe aplicarse siempre sobre una boca sana y limpia.",
               },
               {
                 step: "2",
                 title: "Protección y Aislamiento de Encías",
                 description:
-                  "Antes de empezar, protegemos y aislamos las encías. Aplicamos una resina protectora fotopolimerizable sobre las encías para aislarlas y evitar que el gel blanqueador las irrite. También protegemos los labios y la lengua para garantizar tu comodidad y seguridad durante todo el tratamiento.",
+                  "Cubrimos las encías con una barrera de resina fotopolimerizable para que el gel blanqueador solo entre en contacto con los dientes. Los labios y la lengua también quedan protegidos, de modo que estés cómodo durante toda la sesión.",
               },
               {
                 step: "3",
                 title: "Aplicación del Gel Blanqueador con Moléculas Activas",
                 description:
-                  "El blanqueamiento se realiza aplicando un gel que contiene moléculas blanqueadoras de peróxido de hidrógeno al 25-35%. Extendemos el gel sobre la superficie de los dientes. El gel actúa de forma interna en el esmalte y elimina las partículas que han provocado su decoloración.",
+                  "Repartimos sobre los dientes un gel de peróxido de hidrógeno al 25-35%. Sus moléculas penetran en el esmalte y descomponen los pigmentos responsables del tono oscuro, sin desgastar el diente.",
               },
               {
                 step: "4",
                 title: "Activación con Lámpara LED de Última Generación",
                 description:
-                  "Utilizamos una lámpara de luz LED que activa la liberación de estas moléculas blanqueadoras. La luz acelera la reacción química del blanqueamiento para obtener resultados más rápidos y efectivos. Repetimos este proceso en 3-4 ciclos de 15 minutos cada uno. Duración total: 45-60 minutos.",
+                  "Una lámpara LED activa el gel y acelera su efecto, lo que permite ver el cambio en la misma visita. Hacemos 3-4 ciclos de 15 minutos cada uno, renovando el gel entre ellos. Duración total: 45-60 minutos.",
               },
               {
                 step: "5",
                 title: "Tratamiento de Desensibilización",
                 description:
-                  "Aunque es un tratamiento completamente indoloro, puede provocar algo de sensibilidad dental temporal. Por ello, en nuestra clínica llevamos a cabo un tratamiento de desensibilización con flúor, potasio y calcio que ayuda a mitigar estos efectos con mayor rapidez y remineraliza el esmalte.",
+                  "El blanqueamiento no duele, pero algunos pacientes notan los dientes más sensibles durante unas horas. Para reducirlo, terminamos la sesión aplicando un gel con flúor, potasio y calcio, que calma esa sensibilidad y ayuda a remineralizar el esmalte.",
               },
             ].map((step) => (
               <div
@@ -442,17 +442,16 @@ export default function BlanqueamientoDentalPage() {
             </div>
             <div>
               <h2 className="text-3xl md:text-4xl font-bold text-black mb-6">
-                Sonreír Mejora Tu Autoestima e Inspira Confianza
+                Una Sonrisa Más Blanca También Se Nota en Tu Confianza
               </h2>
               <p className="text-lg text-slate-700 mb-4 leading-relaxed">
-                <strong>Cuando sonríes reduces el nivel de estrés</strong> y contagias tu felicidad a las personas 
-                que te rodean. Aunque sonreír es algo que muchas veces hacemos de forma mecánica como reacción ante 
-                un estado de ánimo, hay veces que lo evitamos.
+                <strong>Sonreír sienta bien</strong>, a ti y a quien tienes delante. Lo hacemos sin pensar
+                cuando estamos a gusto, pero muchas personas acaban conteniendo la sonrisa o tapándose la boca al reír.
               </p>
               <p className="text-lg text-slate-700 mb-6 leading-relaxed">
-                Especialmente <strong>si no nos gusta nuestra sonrisa o nos avergüenza el color de nuestros dientes</strong>. 
-                El blanqueamiento dental es uno de los mejores tratamientos que puedes hacerte para mejorar el aspecto 
-                de tu sonrisa.
+                Suele pasar <strong>cuando los dientes se han ido oscureciendo o amarilleando con los años</strong>.
+                Un blanqueamiento profesional es una forma sencilla y conservadora de recuperar un tono más claro,
+                sin tocar la forma de tus dientes.
               </p>
 
               <div className="bg-gradient-to-br from-black to-gray-800 text-white rounded-2xl p-6 shadow-xl mb-6">
@@ -655,8 +654,8 @@ export default function BlanqueamientoDentalPage() {
             ¿Por Qué Esperar Más para Lucir una Sonrisa Radiante?
           </h2>
           <p className="text-xl mb-4 text-gray-200 max-w-2xl mx-auto leading-relaxed">
-            En <strong>Clínicas Vela-Segalà de Viladecans</strong> queremos que vuelvas a <strong>disfrutar de tu 
-            sonrisa sin complejos</strong>. Pide tu primera visita y te explicaremos cómo podemos ayudarte.
+            En la <strong>Clínica Vela-Segalà de Viladecans</strong> te ayudamos a <strong>sonreír con tranquilidad</strong>.
+            Pide tu primera visita: revisaremos tu caso y te diremos qué resultado puedes esperar.
           </p>
           <p className="text-base mb-8 text-gray-300 max-w-2xl mx-auto">
             <strong>Blanqueamiento dental profesional en Viladecans</strong>. Tecnología LED avanzada. Resultados 

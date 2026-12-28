@@ -46,7 +46,7 @@ export const metadata: Metadata = {
   },
   title: { absolute: "Odontopediatría en Viladecans | Dentista para Niños" },
   description:
-    "Odontopediatría en Viladecans. Dentista para niños y bebés. Ambiente adaptado, prevención de caries y técnicas gentiles.",
+    "Odontopediatría en Viladecans: dentista para bebés, niños y adolescentes. Revisiones, prevención de caries y trato adaptado para que vengan sin miedo.",
   keywords: [
     "odontopediatría viladecans",
     "dentista infantil viladecans",
