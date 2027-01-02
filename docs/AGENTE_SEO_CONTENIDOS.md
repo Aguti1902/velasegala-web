@@ -108,9 +108,22 @@ periodontitis-piorrea-tratamiento, diastema-separacion-dientes, empaste-dental-p
 encias-retraidas-tratamiento, blanqueamiento-dental-precio (20/11), alveolitis-seca (23/11), sonrisa-gingival (25/11), mordida-cruzada (27/11), limpieza-dental-precio (30/11), composite-dental (02/12), mal-aliento-causas (04/12), dientes-amarillos-causas (07/12), lengua-geografica (09/12), puente-dental-precio (11/12), mucocele (14/12), ferula-de-descarga-precio (16/12), tonsilolitos (18/12), colutorios-tipos-cual-usar (21/12), cuantos-dientes-tenemos (23/12), hongos-en-la-boca (25/12), boca-seca-xerostomia (28/12), aftas-bucales (30/12), cuando-se-caen-los-dientes-de-leche (01/01), caries-dental (04/01), frenillo-lingual-anquiloglosia (06/01),
 además de los 9 canónicos antiguos.
 
-**Prioridad alta:** herpes labial vs. afta (investigar), tipos-de-caries / caries interdental (solo si no canibaliza caries-dental), diente roto (320/mes) y sensibilidad-dental (volumen bajo, unas 170/mes; cuidado con canibalizar blanqueamiento).
+**Prioridad alta:** herpes-labial, brackets-precio, mewing y fluor-dental (ver la lista de la auditoría del 02/01/2027).
 
 Para comprobar un artículo en la API: `GET /api/posts/slug/<slug>` (200 = publicado; 404 = programado o inexistente).
+
+**Nuevos temas (auditoría 02/01/2027, volumen mensual en España):**
+1. herpes-labial (40.500; "herpes labial causas" 4.400, "tratamiento" 2.900). Enfocar en diferencias con aftas y cuándo consultar; sin fármacos ni dosis.
+2. mewing (12.100; dentalq.es es el 1.º). Qué es, qué dice la evidencia y riesgos; enlazar a ortodoncia.
+3. fluor-dental (6.600 "flúor"). Para qué sirve, pastas y barnices, en niños y adultos; sin marcas.
+4. queilitis-angular (3.600; Abaden 11.º). Boqueras: causas y cuándo acudir.
+5. brackets-precio (1.600 + "brackets invisibles" 2.900 + "autoligables" 1.600 + "zafiro" 880). GSC ya da impresiones para "brackets viladecans". Rango orientativo de mercado; enlazar a ortodoncia-invisible e invisalign-precio.
+6. extraccion-muela-del-juicio (2.400 + "precio" 480). Cómo es, recuperación y cuidados; no repetir muela-del-juicio-infectada, enlazarla.
+7. precios-dentista-guia (720 "lista precios dentistas"). Guía que enlaza todos los artículos de precio (hub interno).
+8. diente-roto (320 + "cómo arreglar un diente roto" 260). Urgencia: qué hacer y opciones.
+9. hipersalivacion (unas 700 en total con variantes como "mucha saliva en la boca"). Pareja de boca-seca-xerostomia.
+10. sensibilidad-dental (unas 170 por variante). Solo si no canibaliza blanqueamiento.
+Descartados por canibalización: prótesis removible (= protesis-dentales-tipos-ventajas), carillas de composite (= composite-dental / carillas-dentales-precio), halitosis (= mal-aliento-causas), tipos de caries (= caries-dental).
 
 **Nuevos temas (auditoría 02/12/2026, gap frente a Abaden, Puigdemasa y Baldrich):**
 aftas-bucales (investigar) · cuando-se-caen-los-dientes-de-leche (investigar) · sensibilidad-dental (investigar).
